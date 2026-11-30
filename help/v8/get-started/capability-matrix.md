@@ -52,9 +52,9 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
+source-git-commit: edf7c06a791d6b41622ff1dd93aa02cac7b94b33
 workflow-type: tm+mt
-source-wordcount: '2498'
+source-wordcount: '2491'
 ht-degree: 94%
 ---
 # Campaign Web 및 Campaign 클라이언트 콘솔 {#capabilities-matrix}
@@ -192,7 +192,7 @@ Adobe Campaign Web 사용자 인터페이스에서 만든 게재를 통해 오�
 다음 통합 기능은 Adobe Campaign 클라이언트 콘솔에서 사용할 수 있으며 Campaign Web 사용자 인터페이스에서는 아직 사용할 수 없습니다. Campaign v8(클라이언트 콘솔) 설명서를 찾아보고 이 통합에 대해 자세히 알아보려면 제공된 링크를 사용하십시오.
 
 * Adobe Analytics 데이터 사용 및 KPI 공유. [자세히 알아보기](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aa.html?lang=ko){target="_blank"}
-* [!DNL Adobe CX Enterprise]&#x200B;(Adobe Audience Manager)과(와) 공유하는 대상. [자세히 알아보기](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/audience-sharing/sharing-audiences-with-adobe-experience-cloud.html?lang=ko){target="_blank"}
+* [!DNL Adobe CX Enterprise]&#x200B;(Adobe Audience Manager)과(와) 공유하는 대상. [자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}
 * Adobe Target과 통합. [자세히 알아보기](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-at.html?lang=ko){target="_blank"}
 * Adobe Experience Cloud 트리거와 통합. [자세히 알아보기](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-triggers.html?lang=ko){target="_blank"}
 

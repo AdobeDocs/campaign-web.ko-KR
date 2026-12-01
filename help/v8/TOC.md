@@ -6,10 +6,10 @@ title: Adobe Campaign Web 설명서
 description: Campaign Web 설명서
 breadcrumb-title: Campaign Web 사용자 인터페이스
 nudge: true
-source-git-commit: b1159f7f6d255f739c8344037f1ff1ffa6dc50fa
+source-git-commit: fac753687b4d21f2b691ec3b1d30a839b2818eb9
 workflow-type: tm+mt
-source-wordcount: '1082'
-ht-degree: 98%
+source-wordcount: '1085'
+ht-degree: 97%
 ---
 
 # Adobe Campaign Web 설명서 {#v8}
@@ -34,6 +34,7 @@ ht-degree: 98%
   + [속성을 선택하여 즐겨찾기에 추가](get-started/attributes.md)
   + [권한](get-started/permissions.md)
   + [Campaign Web 및 클라이언트 콘솔](get-started/capability-matrix.md)
+  + {hide-from-toc}[AI로 작업](get-started/ai-features.md)
   + [Campaign Standard에서 v8로의 전환](rn/acs-migration.md)
   + {hide-from-toc}[AI 기반 상황별 도움말](get-started/using-ai.md)
   + [FAQ](get-started/faq.md)

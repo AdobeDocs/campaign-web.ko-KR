@@ -12,14 +12,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '138'
-ht-degree: 100%
+source-wordcount: '167'
+ht-degree: 83%
 ---
 # 설명서 업데이트 {#latest-updates}
 
 이 페이지에는 Adobe Campaign Web의 모든 설명서 업데이트 정보가 기재되어 있습니다.
+
+## 2026년 11월 {#november-2026}
+
+* 비활성화된 활동에 메모를 추가했습니다. 활성화된 활동에 비활성화된 활동의 데이터가 필요한 경우 워크플로우를 시작할 수 없습니다. 대신 활동을 일시 중지합니다. [자세히 보기](../workflows/orchestrate-activities.md#manage)
 
 ## 2026년 6월 {#june-2026}
 

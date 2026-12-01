@@ -6,7 +6,7 @@ title: Adobe Campaign Web 설명서
 description: Campaign Web 설명서
 breadcrumb-title: Campaign Web 사용자 인터페이스
 nudge: true
-source-git-commit: f41a821a373d3711a01e96519bad4bf5b8908f79
+source-git-commit: fac753687b4d21f2b691ec3b1d30a839b2818eb9
 workflow-type: tm+mt
 source-wordcount: '1085'
 ht-degree: 97%
@@ -34,7 +34,7 @@ ht-degree: 97%
   + [속성을 선택하여 즐겨찾기에 추가](get-started/attributes.md)
   + [권한](get-started/permissions.md)
   + [Campaign Web 및 클라이언트 콘솔](get-started/capability-matrix.md)
-  + [AI 작업](get-started/ai-features.md)
+  + {hide-from-toc}[AI로 작업](get-started/ai-features.md)
   + [Campaign Standard에서 v8로의 전환](rn/acs-migration.md)
   + {hide-from-toc}[AI 기반 상황별 도움말](get-started/using-ai.md)
   + [FAQ](get-started/faq.md)
@@ -310,7 +310,7 @@ ht-degree: 97%
     + [스키마 만들기 및 게시](administration/schemas-create-publish.md)
     + [사용자 정의 양식 작업](administration/schemas-custom-forms.md)
   + {hide-from-toc}[사용자 정의 필드 구성](administration/custom-fields.md)
-  + [&#x200B; [!DNL Campaign] 옵션 구성](administration/options.md)
+  + [ [!DNL Campaign] 옵션 구성](administration/options.md)
   + [시간대 관리](administration/timezone-management.md)
   + 외부 계정 {#external-accounts}
     + [외부 계정 만들기](administration/create-external-account.md)

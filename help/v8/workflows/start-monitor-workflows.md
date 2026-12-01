@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '567'
+source-wordcount: '583'
 ht-degree: 5%
 ---
 # 워크플로 시작 및 모니터링 {#start-monitor}
@@ -23,6 +23,8 @@ ht-degree: 5%
 ## 워크플로 시작 {#start}
 
 워크플로를 시작하려면 **[!UICONTROL 워크플로]** 메뉴 또는 관련 캠페인으로 이동한 다음 캔버스의 오른쪽 상단에 있는 **[!UICONTROL 시작]** 단추를 클릭하십시오.
+
+활성화된 활동에 비활성화된 활동의 데이터가 필요한 경우 워크플로우를 시작할 수 없습니다. [자세히 알아보기](orchestrate-activities.md#manage)
 
 워크플로우가 실행되면 캔버스의 각 활동은 워크플로우 끝에 도달할 때까지 순차적으로 실행됩니다.
 

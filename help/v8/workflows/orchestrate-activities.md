@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '1791'
+source-wordcount: '1827'
 ht-degree: 9%
 ---
 # 활동 조율 {#orchestrate}
@@ -74,6 +74,10 @@ ht-degree: 9%
 * **활동 및 모든 하위 노드를 다른 전환으로 이동**&#x200B;합니다. [이 섹션](#move)을 참조하십시오.
 * 활동의 **실행 옵션**&#x200B;에 액세스합니다.
 * 활동의 **로그 및 작업**&#x200B;에 액세스합니다.
+
+>[!NOTE]
+>
+>비활성화된 활동은 데이터를 생성하지 않으므로 활성화된 활동에 이 데이터가 필요한 경우 또는 그 사이에 다른 활동이 있더라도 워크플로우를 시작할 수 없습니다. 활동에서 워크플로우를 중지하려면 활동을 대신 일시 중지합니다.
 
 **결합** 또는 **중복 제거**&#x200B;와 같은 여러 **타깃팅** 활동을 사용하면 나머지 모집단을 처리하고 추가 아웃바운드 전환에 포함할 수 있습니다. 예를 들어, **Split** 활동을 사용하는 경우, 보수는 이전에 정의된 하위 집합과 일치하지 않는 모집단으로 구성됩니다. 이 기능을 사용하려면 **보조 항목 생성** 옵션을 활성화하세요.
 

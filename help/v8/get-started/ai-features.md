@@ -67,8 +67,8 @@ Coworker는 비즈니스 애플리케이션과 통합되어 Adobe 애플리케�
 
 Coworker 설명서에서 자세히 알아보십시오.
 
-* [동료 채팅 시작](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} - 동료 채팅에 액세스하고 탐색하는 방법, 각 경험을 사용할 수 있는 위치.
-* [동료 채팅 사용 사례](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 모든 캠페인 기술, 도구 및 샘플 프롬프트.
+* [동료 채팅 시작](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/ui-guide){target="_blank"} - 동료 채팅에 액세스하고 탐색하는 방법, 각 경험을 사용할 수 있는 위치.
+* [동료 채팅 사용 사례](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 모든 캠페인 기술, 도구 및 샘플 프롬프트.
 
 ## 동료 액세스 {#access-coworker}
 
@@ -113,7 +113,7 @@ Coworker 설명서에서 자세히 알아보십시오.
 | **탐색** | 새 채팅을 시작하고 패널을 확장한 다음 닫는 패널 컨트롤 | **[!UICONTROL 새 채팅]**, **[!UICONTROL 홈]**, **[!UICONTROL 채팅]**, **[!UICONTROL 아티팩트]** 및 **[!UICONTROL 사용자 지정]**&#x200B;이 포함된 탐색 레일과 최근 대화 |
 | **캠페인 기술** | 동일한 스킬 | 동일한 스킬 |
 
-액세스 옵션 및 사용 가능 여부에 대한 자세한 내용은 [동료 채팅 시작](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}을 참조하세요.
+액세스 옵션 및 사용 가능 여부에 대한 자세한 내용은 [동료 채팅 시작](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/ui-guide){target="_blank"}을 참조하세요.
 
 ## 작동 방법 {#how-it-works}
 
@@ -419,6 +419,6 @@ Campaign 인터페이스의 페이지에서 Coworker를 열면 해당 페이지�
 
 +++**Campaign 스킬 및 도구의 전체 목록은 어디에서 찾을 수 있습니까?**
 
-[동료 채팅 사용 사례: Campaign](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}을(를) 참조하십시오.
+[동료 채팅 사용 사례: Campaign](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}을(를) 참조하십시오.
 
 +++

@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 21%
+ht-degree: 42%
 ---
 # 글로벌 보고서 시작하기 {#global-report-gs}
 
@@ -69,24 +69,24 @@ ht-degree: 21%
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_deliveries_overview"
 >title="LINE 게재 개요"
->abstract="LINE에 대해 게재할 메시지, 게재된 메시지 및 게재 오류를 봅니다."
+>abstract="LINE에 게재할 메시지, 게재된 메시지 및 게재 오류를 볼 수 있습니다."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_targeted_audience"
->title="LINE 타겟팅된 대상"
->abstract="LINE 게재의 타겟팅 대상자 및 결과 게재 결과를 봅니다."
+>title="LINE 타기팅된 대상자"
+>abstract="LINE 게재의 타깃 대상자와 해당 게재의 결과를 볼 수 있습니다."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_delivery_stats"
 >title="LINE 게재 통계"
->abstract="게재할 메시지, 게재된 메시지 및 게재 오류를 포함하여 LINE 메시지에 대한 주요 게재 결과를 봅니다."
+>abstract="게재할 메시지, 게재된 메시지 및 게재 오류를 포함하여 LINE 메시지에 대한 주요 게재 결과를 볼 수 있습니다."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_exclusions"
->title="제외의 LINE 원인"
->abstract="자격, 유효성 검사 또는 구성 규칙과 같이 타깃팅된 프로필이 LINE 게재에서 제외된 이유를 확인합니다."
+>title="LINE 제외 이유"
+>abstract="자격, 유효성 검사 또는 구성 규칙과 같이 타기팅된 프로필이 LINE 게재에서 제외된 이유를 확인하세요."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_throughput_line"
 >title="LINE 게재 처리량"
->abstract="시간 경과에 따른 LINE 메시지 전송 속도를 봅니다."
+>abstract="시간 경과에 따른 LINE 메시지 전송 속도를 볼 수 있습니다."

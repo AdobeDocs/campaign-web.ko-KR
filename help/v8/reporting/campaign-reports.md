@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 9%
+ht-degree: 23%
 ---
 # 캠페인 보고서 시작하기 {#campaign-reports}
 
@@ -68,12 +68,12 @@ ht-degree: 9%
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_deliveries_overview"
 >title="게재 개요"
->abstract="LINE에 대해 게재할 메시지, 게재된 메시지 및 게재 오류를 봅니다."
+>abstract="LINE에 게재할 메시지, 게재된 메시지 및 게재 오류를 볼 수 있습니다."
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_target"
 >title="초기 타깃 대상자 통계"
->abstract="LINE 게재를 실행하기 전에 초기 대상 모집단과 제외된 프로필을 검토합니다."
+>abstract="LINE 게재가 실행되기 전에 제외된 프로필과 초기 타깃 모집단을 검토합니다."
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_exec_stats"
@@ -83,4 +83,4 @@ ht-degree: 9%
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_click_streams"
 >title="생성된 클릭스트림"
->abstract="LINE 게재 수신자가 생성한 추적된 링크 활동을 봅니다."
+>abstract="LINE 게재 수신자의 링크 활동 추적 데이터를 볼 수 있습니다."

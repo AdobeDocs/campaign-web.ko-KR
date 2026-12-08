@@ -28,7 +28,7 @@ ht-degree: 27%
 >id="acw_homepage_welcome_rn3"
 >title="외부 데이터베이스 보강"
 >abstract="이제 데이터 보강 또는 대상자 작성 활동에서 외부 데이터베이스의 데이터를 보강할 수 있습니다."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html" text="릴리스 정보 참조"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ko" text="릴리스 정보 참조"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"

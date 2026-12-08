@@ -51,7 +51,7 @@ ht-degree: 11%
 
 >[!NOTE]
 >
->고급 사용 사례에 사용되는 **전환에 지정됨** 및 **스크립트로 계산됨** 옵션은 클라이언트 콘솔에서만 구성할 수 있습니다. [Campaign v8 설명서](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/wf-activities/action-activities/delivery){target="_blank"}를 참조하세요.
+>고급 사용 사례에 사용되는 **전환에 지정됨** 및 **스크립트로 계산됨** 옵션은 클라이언트 콘솔에서만 구성할 수 있습니다. [Campaign v8 설명서](https://experienceleague.adobe.com/ko/docs/campaign/automation/workflows/wf-activities/action-activities/delivery){target="_blank"}를 참조하세요.
 
 ## 수행할 작업 선택 {#action-to-execute}
 

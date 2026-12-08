@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 100%
+source-wordcount: '707'
+ht-degree: 89%
 ---
 # Adobe Campaign Web 사용자 인터페이스 설명서 {#campaign-documentation}
 
@@ -66,13 +66,13 @@ Adobe Campaign Web 제품 및 설명서의 최신 개선 사항을 한눈에 확
 >[!BEGINTABS]
 
 
->[!TAB 2026년 3월 릴리스]
+>[!TAB 26년 9월 릴리스]
 
-3월 릴리스가 공개되었습니다. 이제 Campaign Web 사용자 인터페이스에서 새로운 기능과 향상된 기능을 사용할 수 있습니다. 주요 특장점:
+9월 릴리스가 공개되었습니다. 이제 Campaign Web 사용자 인터페이스에서 새로운 기능과 향상된 기능을 사용할 수 있습니다. 주요 특장점:
 
-* **스키마 작성(GA)** - Campaign Web UI에서 직접 스키마를 만들고 관리합니다.
-* **이메일 디자이너 테마(LA)** - 재사용 가능한 테마 스타일 및 변수를 적용하여 이메일 콘텐츠를 브랜드와 일관되게 유지합니다.
-* **워크플로 개선 사항** - 이제 **자동 게재** 및 **시작** 활동을 사용할 수 있으며 **조인**&#x200B;에서 이제 OR 옵션을 지원합니다. 이제 워크플로에 여러 분기를 추가할 수도 있습니다.
+* **LINE 채널** - 다른 채널과 함께 독립 실행형 게재 또는 워크플로에서 텍스트, 이미지 또는 비디오 콘텐츠를 사용하여 LINE 메시지를 만들고 보냅니다.
+* **추가 승인 유형** - 이제 콘텐츠 및 대상 승인 외에 캠페인 게재에 대한 예산 및 게재 시작 승인이 필요할 수 있습니다.
+* **외부 데이터베이스 보강** - 이제 **보강** 또는 **대상 작성** 활동에서 외부 데이터베이스의 데이터를 보강할 수 있습니다.
 
 전체 개요는 릴리스 정보를 살펴보십시오.
 
@@ -153,5 +153,5 @@ Campaign Web 사용자 인터페이스에 대한 자주 묻는 질문은 새로�
 ## 추가 리소스
 
 * [Adobe Campaign 제품 설명서](https://helpx.adobe.com/kr/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"}
-* [Adobe Campaign v8 설명서](https://experienceleague.adobe.com/docs/campaign-v8.html?lang=ko){target="_blank"}
+* [Adobe Campaign v8 설명서](https://experienceleague.adobe.com/docs/campaign-v8.html){target="_blank"}
 * [이메일 추적 픽셀 및 CNIL 지침](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/new/cnil-pixel-tracking){target="_blank"}

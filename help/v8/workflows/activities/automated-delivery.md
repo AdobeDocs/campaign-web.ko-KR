@@ -10,18 +10,12 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '643'
-ht-degree: 18%
+source-wordcount: '593'
+ht-degree: 11%
 ---
 # 자동화된 게재 {#automated-delivery}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn4"
->title="자동화된 게재 활동"
->abstract="이제 워크플로 팔레트에서 자동화된 게재 워크플로 활동을 사용할 수 있습니다. 이를 워크플로 내에서 바로 사용하여 게재 액션(준비, 교정쇄 보내기, 준비 및 시작 등)을 만들거나 실행할 수 있습니다."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ko" text="릴리스 정보 참조"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_automated-delivery"

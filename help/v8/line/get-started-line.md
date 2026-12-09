@@ -36,7 +36,7 @@ ht-degree: 17%
 >id="acw_homepage_welcome_rn1"
 >title="LINE 채널"
 >abstract="Adobe Campaign은 이제 LINE 채널을 지원합니다. 텍스트, 이미지 또는 비디오 콘텐츠를 사용하여 독립 실행형 게재 또는 워크플로우에서 다른 채널과 함께 LINE 메시지를 만들고 보낼 수 있습니다."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ko" text="릴리스 정보 참조"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html" text="릴리스 정보 참조"
 
 LINE은 모든 모바일 디바이스와 PC에서 사용할 수 있는 무료 인스턴트 메시지, 음성 및 영상 통화용 애플리케이션입니다. Adobe Campaign을 사용하여 LINE 메시지를 보낼 수 있습니다. 독립 실행형 게재 또는 워크플로우에서 다른 채널과 함께 LINE을 사용합니다.
 

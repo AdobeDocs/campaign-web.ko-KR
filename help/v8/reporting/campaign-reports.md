@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 23%
+ht-degree: 24%
 ---
 # 캠페인 보고서 시작하기 {#campaign-reports}
 
@@ -82,5 +82,5 @@ ht-degree: 23%
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_click_streams"
->title="생성된 클릭스트림"
+>title="생성된 클릭 스트림"
 >abstract="LINE 게재 수신자의 링크 활동 추적 데이터를 볼 수 있습니다."

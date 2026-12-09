@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 19%
+ht-degree: 44%
 ---
 # 게재 보고서 시작하기 {#reports}
 
@@ -72,24 +72,24 @@ Adobe Campaign은 각 게재에 대해 액세스할 수 있는 여러 유형의 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
 >title="LINE 게재 개요"
->abstract="LINE 게재에 대한 게재 메시지, 게재된 메시지 및 게재 오류를 봅니다."
+>abstract="LINE 게재의 게재할 메시지, 게재된 메시지 및 게재 오류를 확인하세요."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_targeted_population"
->title="LINE 타겟팅된 모집단"
->abstract="**대상 모집단** 그래프 및 표는 LINE 대상자를 기준으로 데이터를 표시합니다. 전달할 메시지 및 제외."
+>title="LINE 타깃 모집단"
+>abstract="**타깃 모집단** 그래프와 테이블에는 LINE 대상자와 관련된 데이터인 게재할 메시지와 제외 항목이 표시됩니다."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_overall_stats"
 >title="LINE 전체 통계"
->abstract="**전체 통계** 보고서는 보낸 LINE 메시지에 대한 데이터를 제공합니다(성공 및 오류)."
+>abstract="**전체 통계** 보고서에는 전송된 LINE 메시지의 성공 및 오류 데이터가 표시됩니다."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_exclusions"
 >title="LINE 제외"
->abstract="**제외** 그래프 및 표에는 제외된 프로필에서 LINE 메시지를 받지 못하게 하는 이유가 표시됩니다."
+>abstract="**제외** 그래프와 테이블에는 제외된 프로파일이 LINE 메시지를 수신하지 못한 이유가 표시됩니다."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
 >title="LINE 게재 처리량"
->abstract="**게재 처리량** 보고서는 지정된 기간 내에 LINE 메시지의 게재 속도를 제공합니다."
+>abstract="**게재 처리량** 보고서에는 지정된 시간 범위 내에서 LINE 메시지의 게재 속도가 표시됩니다."

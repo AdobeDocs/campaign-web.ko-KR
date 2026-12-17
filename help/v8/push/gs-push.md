@@ -14,7 +14,7 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '206'
 ht-degree: 98%
@@ -31,7 +31,7 @@ ht-degree: 98%
 
 * **독립 실행형 게재**: 워크플로나 캠페인 없이도 개별 푸시 알림 게재를 사용하여 고객을 직접 또는 즉시 참여시킵니다.
 
-![](../assets/do-not-localize/book.png) [Campaign v8 (클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/push.html?lang=ko){target="_blank"}에서 푸시 알림 채널을 구성하는 방법에 대해 알아봅니다.
+![](../assets/do-not-localize/book.png) [Campaign v8 (클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/push.html){target="_blank"}에서 푸시 알림 채널을 구성하는 방법에 대해 알아봅니다.
 
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>

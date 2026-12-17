@@ -6,9 +6,9 @@ title: Adobe Campaign Web 설명서
 description: Campaign Web 설명서
 breadcrumb-title: Campaign Web 사용자 인터페이스
 nudge: true
-source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
+source-git-commit: df4469c72d42165c5edc7cfe60d59a556322f2f4
 workflow-type: tm+mt
-source-wordcount: '1085'
+source-wordcount: '1099'
 ht-degree: 97%
 ---
 
@@ -34,10 +34,14 @@ ht-degree: 97%
   + [속성을 선택하여 즐겨찾기에 추가](get-started/attributes.md)
   + [권한](get-started/permissions.md)
   + [Campaign Web 및 클라이언트 콘솔](get-started/capability-matrix.md)
-  + [AI 작업](get-started/ai-features.md)
   + [Campaign Standard에서 v8로의 전환](rn/acs-migration.md)
   + {hide-from-toc}[AI 기반 상황별 도움말](get-started/using-ai.md)
   + [FAQ](get-started/faq.md)
++ Coworker {#coworker}
+  + [Campaign 웹의 동료](get-started/coworker.md)
+  + [동료 액세스 및 시작](get-started/coworker-access.md)
+  + [수행 가능한 작업](get-started/coworker-what-you-can-do.md)
+  + [보호 기능 및 FAQ](get-started/coworker-guardrails.md)
 + 메시지 {#msg}
   + [메시지 시작](msg/gs-messages.md)
   + [게재에 액세스하기](msg/gs-deliveries.md)

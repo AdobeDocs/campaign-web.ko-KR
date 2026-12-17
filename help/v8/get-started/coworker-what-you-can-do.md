@@ -1,11 +1,11 @@
 ---
-title: AI 작업
-description: Campaign 웹의 Adobe Coworker를 사용하여 자연어로 Adobe Campaign 인스턴스를 탐색, 빌드 및 모니터링합니다
+title: 수행 가능한 작업
+description: 샘플 프롬프트, 각 페이지에 표시되는 프롬프트 및 예제를 사용하여 Adobe 동료가 Adobe Campaign에서 수행할 수 있는 작업을 알아봅니다
 feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
-exl-id: e2a28ef3-b673-40db-b554-386f112d2d01
+exl-id: 5a2eb212-5bd7-48db-9631-849e7920d7e2
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -34,117 +34,32 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
+source-git-commit: df4469c72d42165c5edc7cfe60d59a556322f2f4
 workflow-type: tm+mt
-source-wordcount: '2485'
-ht-degree: 0%
+source-wordcount: '1507'
+ht-degree: 1%
 ---
-# AI 작업 {#ai-features}
+# 수행 가능한 작업 {#what-you-can-do}
 
 >[!BEGINSHADEBOX]
 
-**이 페이지에서:** Campaign 웹에서 Adobe Coworker를 여는 방법, Adobe Campaign 인스턴스에서 수행할 작업을 알아보고, 시작하라는 메시지를 표시하고, 사용자가 제어하게 하는 보호 기능에 대해 알아봅니다.
+**이 페이지에서:** Adobe Campaign에서 Coworker에게 요청할 수 있는 작업, 시작을 알리는 메시지 및 아이디어 대화에서 오퍼 이메일로 이동하는 방법에 대해 알아봅니다.
 
 >[!ENDSHADEBOX]
 
-Adobe Coworker는 고객 경험 작업을 위한 Adobe의 대화 경험입니다. Campaign 웹에서는 일상적인 언어로 필요한 사항을 설명하고 동료는 워크플로우, 게재, 보고서 및 데이터 모델과 같은 실제 Campaign 개체에 대해 찾고, 빌드하고, 확인하고, 보고합니다. 변경하기 전에 승인을 요청합니다.
-
-동료는 Campaign MCP 서버를 통해 Campaign 인스턴스에 연결하며 항상 고유한 Adobe 로그인 및 Campaign 권한과 함께 작동합니다.
-
-## 빠른 탐색 {#quick-navigation}
-
-다음 그룹화된 링크를 사용하여 필요한 항목으로 이동합니다.
-
-* **대화형 AI 및 동료:** [동료에 대하여](#about-cx-coworker), [동료에 액세스](#access-coworker), [작동 방법](#how-it-works), [시작](#get-started)
-* **스킬:** [수행할 수 있는 작업](#what-you-can-do), [제안 프롬프트](#suggested-prompts), [예제: 아이디어부터 이메일 제공](#example)
-* **제어 및 안전:** [기본 제공 보호](#guardrails), [현재 범위](#scope)
-* **도움말:** [FAQ](#faq)
-
-## 동료 기본 정보 {#about-cx-coworker}
-
-Coworker는 비즈니스 애플리케이션과 통합되어 Adobe 애플리케이션 전반에서 고객 경험 및 마케팅 워크플로우를 자동화하고 보다 효율적으로 작업할 수 있는 Adobe의 대화형 경험입니다. 수동 구성 단계를 한 번에 하나씩 실행하는 대신 비즈니스 목표를 자연어로 설명하고 동료가 작업을 계획, 실행 및 검증합니다.
-
-Coworker 설명서에서 자세히 알아보십시오.
-
-* [동료 채팅 시작](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/ui-guide){target="_blank"} - 동료 채팅에 액세스하고 탐색하는 방법, 각 경험을 사용할 수 있는 위치.
-* [동료 채팅 사용 사례](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 모든 캠페인 기술, 도구 및 샘플 프롬프트.
-
-## 동료 액세스 {#access-coworker}
-
-다음 두 가지 방법으로 Adobe Campaign과 Coworker를 사용할 수 있습니다.
-
-* **Campaign 웹에서:** 오른쪽 패널의 Campaign 웹 인터페이스에서 직접 Coworker를 엽니다.
-* **Coworker 응용 프로그램에서:** Coworker를 독립 실행형 전체 페이지 환경으로 엽니다.
-
-두 옵션 모두 연결된 Campaign 인스턴스로 작업합니다.
-
-### Campaign 웹에서 동료 열기 {#access-campaign-web}
-
-1. Campaign 웹의 상단 표시줄에서 **[!UICONTROL 동료에게 묻기]** 아이콘을 클릭합니다.
-
-   ![](assets/coworker-ask-icon.png){width="100%"}
-
-1. **[!UICONTROL 동료에게 묻기]** 패널이 화면 오른쪽에 열립니다. 제안 프롬프트 중 하나를 선택하거나 **[!UICONTROL 동료에게 무엇이든 묻기]** 필드에 자신의 요청을 입력합니다.
-
-   ![](assets/coworker-side-panel.png){width="100%"}
-
-제안 프롬프트는 현재 사용 중인 페이지에 따라 다릅니다. [추천 프롬프트](#suggested-prompts)를 참조하십시오.
-
-### Coworker 애플리케이션을 엽니다. {#access-coworker-app}
-
-1. Adobe ID을 사용하여 Adobe CX Enterprise에 로그인합니다.
-
-1. **[!UICONTROL 빠른 액세스]** 섹션에서 **[!UICONTROL 동료]**&#x200B;을(를) 클릭합니다.
-
-   ![](assets/coworker-quick-access.png){width="100%"}
-
-1. 제안 프롬프트 중 하나를 선택하거나 **[!UICONTROL 동료에게 무엇이든 묻기]** 필드에 자신의 요청을 입력합니다.
-
-   ![](assets/coworker-app.png){width="100%"}
-
-### 두 옵션 비교 {#compare-access}
-
-| | Campaign 웹에서 직접 | Coworker 애플리케이션에서 |
-|---|---|---|
-| **여는 위치** | Campaign 웹 오른쪽의 패널에 **[!UICONTROL 동료에게 묻기]** 아이콘이 있음 | CX Enterprise **[!UICONTROL 빠른 액세스]** 섹션에서 전체 페이지 경험으로 |
-| **시작 지점** | 진행 중인 Campaign 웹 페이지 | **[!UICONTROL 검색]** 제안 프롬프트가 있는 Coworker 홈 페이지 |
-| **추천 프롬프트** | 진행 중인 Campaign 웹 페이지와 관련되어 있습니다. | 일반 제안 프롬프트 |
-| **탐색** | 새 채팅을 시작하고 패널을 확장한 다음 닫는 패널 컨트롤 | **[!UICONTROL 새 채팅]**, **[!UICONTROL 홈]**, **[!UICONTROL 채팅]**, **[!UICONTROL 아티팩트]** 및 **[!UICONTROL 사용자 지정]**&#x200B;이 포함된 탐색 레일과 최근 대화 |
-| **캠페인 기술** | 동일한 스킬 | 동일한 스킬 |
-
-액세스 옵션 및 사용 가능 여부에 대한 자세한 내용은 [동료 채팅 시작](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/ui-guide){target="_blank"}을 참조하세요.
-
-## 작동 방법 {#how-it-works}
-
-Campaign MCP 서버는 Coworker와 같은 AI 도우미를 Adobe Campaign 인스턴스에 직접 연결합니다.
-
-1. 질문을 하거나 일상적인 언어로 작업을 묘사합니다.
-1. 동료가 Campaign MCP 서버에 요청을 보내면 안전한 Campaign 동작으로 바뀝니다.
-1. Campaign MCP 서버는 Campaign 인스턴스(워크플로우, 게재, 보고서, 데이터 모델)에서 이러한 작업을 실행하고 결과를 Coworker에 반환합니다.
-
-모든 것이 자체 인스턴스에서 실행됩니다. 모든 작업은 Adobe 로그인 및 고유한 Campaign 권한으로 수행되므로 Campaign에서 이미 보고 수행할 수 있는 작업만 보고 수행할 수 있습니다.
-
-## 시작하기 {#get-started}
-
-1. **연결:** 동료가 액세스할 수 있는 Campaign 인스턴스를 표시합니다.
-1. **탐색:** 질문 시작: 무엇이 실행 중인지, 무엇이 실패했는지, 어떻게 수행했습니까?
-1. **초안 워크플로 및 게재를 빌드하고 각 변경 내용을 승인합니다.**
-
-## 수행 가능한 작업 {#what-you-can-do}
-
 Adobe Campaign에서 Coworker는 다음과 같은 다양한 기능을 제공합니다.
 
-* **검색:** 캠페인, 워크플로우, 게재 및 템플릿을 찾고 하나의 개체에 대한 전체 세부 정보를 얻습니다.
-* **워크플로 빌드:** 워크플로를 설명하고 검토하기 위해 유효성이 확인된 초안을 가져옵니다.
-* **실행 및 모니터링:** 워크플로우를 제어하고 실행이 실패한 이유를 이해합니다.
-* **게재 및 콘텐츠:** 이메일, SMS, iOS 푸시 및 Android 푸시 게재를 만들고 업데이트합니다.
-* **Assets:** 이미지와 파일을 업로드하고 게시하고 첨부합니다.
-* **성능 보고:** Campaign의 기본 제공 게재 보고서 18개를 데이터로 가져옵니다.
-* **데이터 모델:** 스키마를 탐색하고 사용자 지정 테이블로 데이터 모델을 확장합니다.
+* **[검색](#discover):** 캠페인, 워크플로우, 게재 및 템플릿을 찾고 하나의 개체에 대한 전체 세부 정보를 얻습니다.
+* **[워크플로 빌드](#build-workflows):** 워크플로를 설명하고 검토하기 위해 유효성이 확인된 초안을 가져옵니다.
+* **[실행 및 모니터링](#run-monitor):** 제어 워크플로우를 제어하고 실행이 실패한 이유를 이해합니다.
+* **[게재 및 콘텐츠](#deliveries):** 이메일, SMS, iOS 푸시 및 Android 푸시 게재를 만들고 업데이트합니다.
+* **[Assets](#assets):** 이미지와 파일을 업로드하고 게시하고 첨부합니다.
+* **[성능 보고](#reporting):** Campaign의 기본 제공 게재 보고서 18개를 데이터로 가져옵니다.
+* **[데이터 모델](#data-model):** 스키마를 탐색하고 사용자 지정 테이블로 데이터 모델을 확장합니다.
 
 다음은 사용할 수 있는 프롬프트 예와 함께 각 기능에 대해 설명합니다.
 
-### 검색 {#discover}
+## 검색 {#discover}
 
 콘솔에서 쿼리를 작성하는 대신 비즈니스 용어로 검색하십시오.
 
@@ -162,7 +77,7 @@ Adobe Campaign에서 Coworker는 다음과 같은 다양한 기능을 제공합�
 
 +++
 
-### 워크플로우 구축 {#build-workflows}
+## 워크플로우 구축 {#build-workflows}
 
 필요한 워크플로우를 설명하고 검토할 초안을 얻습니다. 초안을 승인할 때까지 Campaign에 아무 것도 기록되지 않습니다.
 
@@ -182,7 +97,7 @@ Adobe Campaign에서 Coworker는 다음과 같은 다양한 기능을 제공합�
 
 +++
 
-### 워크플로우 실행 및 모니터링 {#run-monitor}
+## 워크플로우 실행 및 모니터링 {#run-monitor}
 
 워크플로우가 계속 실행되고 워크플로우가 중지되는 이유를 파악합니다.
 
@@ -209,7 +124,7 @@ Adobe Campaign에서 Coworker는 다음과 같은 다양한 기능을 제공합�
 
 +++
 
-### 게재 및 콘텐츠 {#deliveries}
+## 게재 및 콘텐츠 {#deliveries}
 
 템플릿에서 이메일, SMS, iOS 푸시 및 Android 푸시 게재를 만들고 튜닝합니다.
 
@@ -231,7 +146,7 @@ Adobe Campaign에서 Coworker는 다음과 같은 다양한 기능을 제공합�
 
 +++
 
-### 자산 {#assets}
+## 자산 {#assets}
 
 메시지에 이미지와 파일을 가져옵니다.
 
@@ -246,7 +161,7 @@ Adobe Campaign에서 Coworker는 다음과 같은 다양한 기능을 제공합�
 
 +++
 
-### 성능 보고 {#reporting}
+## 성능 보고 {#reporting}
 
 Campaign의 기본 제공 게재 보고서 18개를 한 번의 게재, 게재 목록 또는 전체 캠페인에 대한 데이터로 가져옵니다. 실제 합계에서 비율이 다시 계산되므로 결합된 보고서가 정확하게 유지됩니다.
 
@@ -264,7 +179,7 @@ Campaign의 기본 제공 게재 보고서 18개를 한 번의 게재, 게재 �
 
 +++
 
-### 데이터 모델 {#data-model}
+## 데이터 모델 {#data-model}
 
 데이터 모델을 이해하고 확장합니다.
 
@@ -290,7 +205,7 @@ Campaign의 기본 제공 게재 보고서 18개를 한 번의 게재, 게재 �
 
 +++
 
-## 추천 프롬프트 {#suggested-prompts}
+## 제안된 프롬프트 {#suggested-prompts}
 
 Campaign 인터페이스의 페이지에서 Coworker를 열면 해당 페이지와 관련된 프롬프트가 표시됩니다. 그대로 사용하거나 자체 질문의 시작점으로 사용할 수 있습니다.
 
@@ -367,57 +282,3 @@ Campaign 인터페이스의 페이지에서 Coworker를 열면 해당 페이지�
 1. **보고서:** 게재를 보낸 후 열기, 클릭, 바운스를 가져옵니다.
 
 변경하는 각 단계를 승인하고 Campaign에서 게재를 전송합니다.
-
-## 내장 보호 기능 {#guardrails}
-
-동료는 강력하고, 당신은 통제력을 유지합니다.
-
-* **모든 변경 내용을 승인합니다.** Campaign에 쓰는 모든 내용이 먼저 승인을 요청합니다.
-* **미리 보기 우선:** 초안, 시뮬레이션 및 데이터베이스 미리 보기는 실제 미리 보기보다 먼저 표시됩니다.
-* **사용 권한 적용:** Adobe 로그인 및 Campaign 권한에 따라 허용되는 사용 권한이 결정됩니다.
-* **보호된 개체:** 기본 제공 템플릿과 워크플로 및 실행 중인 워크플로는 편집할 수 없습니다. 초안 게재 및 중지된 워크플로우만 편집할 수 있습니다.
-* **우발적 전송 없음:** 동료가 게재를 준비할 수 있지만, 보내거나 예약할 수 없습니다. 보내는 것은 Campaign에서 유지됩니다.
-* **안전한 편집:** 개체를 덮어쓰면 백업이 유지되며 그 사이에 다른 사람이 개체를 변경하면 편집이 거부됩니다.
-* **쓰기 전 유효성 검사:** 링크, 참조, 채널 및 스키마 정의를 저장하기 전에 확인합니다.
-* **데이터 최소화:** 로그 텍스트는 고객 데이터를 인용할 수 있으므로 로그 샘플은 기본적으로 사용되지 않습니다.
-
-## 현재 범위 {#scope}
-
-**오늘 지원됨**
-
-* 이메일, SMS, iOS 푸시 및 Android 푸시 게재.
-* 마케팅 게재 및 템플릿.
-* 액세스할 수 있는 모든 Campaign 인스턴스
-
-**아직 지원되지 않거나 디자인별로 지원되지 않음**
-
-* Campaign에서 전송 및 유지 예약.
-* DM 및 소셜 채널은 아직 지원되지 않습니다.
-* 트랜잭션(메시지 센터) 메시지가 곧 표시됩니다.
-* AI에서 생성된 초안 검토: 복잡한 필터는 Campaign에서 최종 조정이 필요할 수 있습니다.
-
-## FAQ {#faq}
-
-+++**Coworker에서 지원하는 Campaign 버전은 무엇입니까?**
-
-동료 기술은 Adobe Campaign v8에서 작동합니다. Campaign Classic v7 및 Campaign Standard은 지원되지 않습니다.
-
-+++
-
-+++**동료가 게재를 보낼 수 있습니까?**
-
-아니요. 동료는 게재를 만들고 준비할 수 있습니다. 게재는 타겟팅 및 개인화만 확인하고 전송 및 예약은 Campaign에 유지합니다.
-
-+++
-
-+++**동료가 승인 없이 내 데이터를 변경할 수 있습니까?**
-
-아니요. Campaign에 쓰는 모든 내용은 먼저 승인을 요청하고 Campaign 권한은 모든 작업에 적용됩니다.
-
-+++
-
-+++**Campaign 스킬 및 도구의 전체 목록은 어디에서 찾을 수 있습니까?**
-
-[동료 채팅 사용 사례: Campaign](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}을(를) 참조하십시오.
-
-+++

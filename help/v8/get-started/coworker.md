@@ -66,8 +66,8 @@ Coworker는 비즈니스 애플리케이션과 통합되어 Adobe 애플리케�
 
 Coworker 설명서에서 자세히 알아보십시오.
 
-* [동료 채팅 시작](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} - 동료 채팅에 액세스하고 탐색하는 방법, 각 경험을 사용할 수 있는 위치.
-* [동료 채팅 사용 사례](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 모든 캠페인 기술, 도구 및 샘플 프롬프트.
+* [동료 채팅 시작](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/ui-guide){target="_blank"} - 동료 채팅에 액세스하고 탐색하는 방법, 각 경험을 사용할 수 있는 위치.
+* [동료 채팅 사용 사례](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 모든 캠페인 기술, 도구 및 샘플 프롬프트.
 
 ## 작동 방법 {#how-it-works}
 

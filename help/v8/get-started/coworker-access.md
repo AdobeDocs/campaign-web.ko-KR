@@ -88,4 +88,4 @@ ht-degree: 0%
 | **탐색** | 새 채팅을 시작하고 패널을 확장한 다음 닫는 패널 컨트롤 | **[!UICONTROL 새 채팅]**, **[!UICONTROL 홈]**, **[!UICONTROL 채팅]**, **[!UICONTROL 아티팩트]** 및 **[!UICONTROL 사용자 지정]**&#x200B;이 포함된 탐색 레일과 최근 대화 |
 | **캠페인 기술** | 동일한 스킬 | 동일한 스킬 |
 
-액세스 옵션 및 사용 가능 여부에 대한 자세한 내용은 [동료 채팅 시작](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}을 참조하세요.
+액세스 옵션 및 사용 가능 여부에 대한 자세한 내용은 [동료 채팅 시작](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/ui-guide){target="_blank"}을 참조하세요.

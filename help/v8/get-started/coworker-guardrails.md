@@ -91,4 +91,4 @@ ht-degree: 0%
 
 * **Campaign 스킬 및 도구의 전체 목록은 어디에서 찾을 수 있습니까?**
 
-  [동료 채팅 사용 사례: Campaign](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}을(를) 참조하십시오.
+  [동료 채팅 사용 사례: Campaign](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}을(를) 참조하십시오.

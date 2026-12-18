@@ -9,9 +9,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '777'
 ht-degree: 12%
 ---
 # 사용자 정의 필드 편집 {#fields}
@@ -21,6 +21,12 @@ ht-degree: 12%
 >title="세부 정보 화면 구성"
 >abstract="세부 정보 화면에 표시되는 사용자 정의 필드를 구성하고 섹션으로 구성합니다. 컬렉션 목록을 추가하여 프로필 화면에 관련 데이터를 표시합니다."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/conf/schemas/schemas-collection-lists.html?lang=ko" text="컬렉션 목록 추가"
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자 지정 필드의 설정 및 가시성을 구성하고, 결과를 미리 보고, 세부 정보 화면에 표시할 특성을 제어할 수 있도록 필드를 하위 섹션으로 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 사용자 지정 필드는 Adobe Campaign 콘솔을 통해 기본 스키마에 추가된 추가 속성입니다. 조직의 요구 사항에 맞게 새 속성을 포함하여 스키마를 사용자 지정할 수 있습니다.
 
@@ -34,7 +40,7 @@ ht-degree: 12%
 
 1. 목록에서 스키마 이름을 선택하여 열고 스키마 세부 정보 보기에서 **[!UICONTROL 화면 편집]** 단추를 클릭하여 화면 정의에 액세스합니다.
 
-1. **[!UICONTROL 사용자 지정 필드 목록]** 표 위에 있는 줄임표 아이콘을 클릭하고 **[!UICONTROL 특성 선택]**&#x200B;을 선택하여 인터페이스에 표시할 하나 이상의 사용자 지정 필드를 선택합니다.
+1. **[!UICONTROL 사용자 지정 필드 목록]** 표 위에 있는 줄임표 아이콘을 클릭하고 **[!UICONTROL 특성 선택]**을 선택하여 인터페이스에 표시할 하나 이상의 사용자 지정 필드를 선택합니다.
    ![편집 가능한 특성을 표시하는 사용자 지정 필드 화면](assets/schemas-custom5.png)
 1. 추가하고 확인할 사용자 정의 필드를 선택합니다.
 

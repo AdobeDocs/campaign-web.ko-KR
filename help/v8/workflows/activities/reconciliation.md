@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '850'
-ht-degree: 42%
+source-wordcount: '887'
+ht-degree: 40%
 ---
 # 조정 {#reconciliation}
 
@@ -37,6 +37,12 @@ ht-degree: 42%
 >id="acw_orchestration_reconciliation_complement"
 >title="조정 생성 여집합"
 >abstract="조정 생성 여집합"
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 기존 워크플로를 사용하기 전에 클라이언트 콘솔 호환성을 확인하면서 미확인 데이터를 기존 리소스에 연결하는 조정 모범 사례를 적용하고, 활동을 구성하고, 가져온 파일 예제를 따르는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **조정** 활동은 외부 파일에서 로드한 데이터와 같이 Adobe Campaign 데이터베이스의 데이터와 작업 테이블의 데이터 간의 연결을 정의하는 **타깃팅** 활동입니다.
 
@@ -66,7 +72,7 @@ ht-degree: 42%
 >id="acw_orchestration_reconciliation_targeting_selection"
 >title="타기팅 차원 선택"
 >abstract="조정할 인바운드 데이터의 타기팅 차원을 선택합니다."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/audiences/gs-audiences-recipients.html?lang=ko#targeting-dimensions" text="타기팅 차원"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/audiences/gs-audiences-recipients.html#targeting-dimensions" text="타기팅 차원"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_keep_unreconciled_data"

@@ -1,6 +1,6 @@
 ---
 audience: end-user
-title: LINE 메시지 시작
+title: LINE 메시지 시작하기
 description: Adobe Campaign 웹 사용자 인터페이스를 사용하여 LINE 메시지를 만들고 보내는 방법 알아보기
 feature: Line App
 topic: Content Management
@@ -28,14 +28,14 @@ level_v2:
 source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '213'
-ht-degree: 17%
+ht-degree: 35%
 ---
-# LINE 메시지 시작 {#get-started-line}
+# LINE 메시지 시작하기 {#get-started-line}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn1"
 >title="LINE 채널"
->abstract="Adobe Campaign은 이제 LINE 채널을 지원합니다. 텍스트, 이미지 또는 비디오 콘텐츠를 사용하여 독립 실행형 게재 또는 워크플로우에서 다른 채널과 함께 LINE 메시지를 만들고 보낼 수 있습니다."
+>abstract="이제 Adobe Campaign에서 LINE 채널을 지원합니다. 텍스트, 이미지 또는 비디오 콘텐츠로 독립 실행형 게재 또는 워크플로에서 다른 채널과 함께 LINE 메시지를 만들고 전송하세요."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ko" text="릴리스 정보 참조"
 
 LINE은 모든 모바일 디바이스와 PC에서 사용할 수 있는 무료 인스턴트 메시지, 음성 및 영상 통화용 애플리케이션입니다. Adobe Campaign을 사용하여 LINE 메시지를 보낼 수 있습니다. 독립 실행형 게재 또는 워크플로우에서 다른 채널과 함께 LINE을 사용합니다.

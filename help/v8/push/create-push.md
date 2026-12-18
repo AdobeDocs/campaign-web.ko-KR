@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '779'
-ht-degree: 32%
+source-wordcount: '815'
+ht-degree: 30%
 ---
 # 푸시 알림 게재 만들기 {#create-push}
 
@@ -22,12 +22,18 @@ ht-degree: 32%
 >id="acw_push_notification_template"
 >title="푸시 알림 템플릿"
 >abstract="푸시 게재를 시작하려면 푸시 알림 템플릿을 선택합니다. 게재 템플릿을 사용하면 캠페인과 게재 전반에 걸쳐 사용자 정의 콘텐츠와 설정을 쉽게 재사용할 수 있습니다."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/delivery-template.html?lang=ko" text="게재 템플릿 사용"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/delivery-template.html" text="게재 템플릿 사용"
 
 >[!CONTEXTUALHELP]
 >id="acw_deliveries_push_properties"
 >title="게재 속성 푸시"
 >abstract="푸시 게재 속성을 정의합니다. 푸시 레이블을 입력하고 **추가 옵션**&#x200B;을 사용하여 내부 이름, 게재 폴더 및 코드를 구성합니다. 사용자 정의 설명을 입력할 수도 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 모바일 앱 사용자에게 적시에 알릴 수 있도록 독립 실행형 푸시 게재를 만들고, 설정을 구성하고, 대상자를 선택하고, 콘텐츠를 정의하고, 전송 일정을 예약하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 독립형 푸시 알림 게재를 만들거나 캠페인 워크플로우의 컨텍스트에서 푸시 알림을 만들 수 있습니다. 아래 단계에서는 독립 실행형(일회성) 푸시 게재의 절차를 자세히 설명합니다. 캠페인 워크플로우의 컨텍스트에서 작업하는 경우 만들기 단계는 [이 섹션](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow)에 자세히 설명되어 있습니다.
 
@@ -67,7 +73,7 @@ ht-degree: 32%
 >id="acw_deliveries_push_audience"
 >title="푸시 알림 대상자 정의"
 >abstract="메시지의 대상자를 정의하려면 먼저 푸시 게재와 연결된 앱을 선택해야 합니다. 기본적으로 푸시 알림은 애플리케이션의 모든 구독자에게 전송됩니다. **대상자 선택** 버튼을 클릭하여 특정 대상자로 세분화할 수 있습니다. 필요한 경우 컨트롤 그룹을 추가하여 게재의 영향을 측정할 수 있습니다."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/audiences/target-audiences/control-group.html?lang=ko" text="컨트롤 그룹 설정"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/audiences/target-audiences/control-group.html" text="컨트롤 그룹 설정"
 
 먼저 앱을 선택해야 합니다. 그런 다음 아래에 설명된 대로 푸시 알림 대상을 세분화할 수 있습니다.
 

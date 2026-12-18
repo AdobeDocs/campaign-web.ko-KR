@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '229'
-ht-degree: 24%
+source-wordcount: '264'
+ht-degree: 21%
 ---
 # 미리보기 및 테스트 정보 {#about-preview-test}
 
@@ -25,8 +25,14 @@ ht-degree: 24%
 >id="acw_deliveries_simulate"
 >title="콘텐츠 미리보기 및 테스트"
 >abstract="콘텐츠가 정의되면 프로필 및 테스트 프로필을 사용하여 미리 보고 테스트할 수 있습니다."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html?lang=ko" text="교정쇄 보내기"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=ko#test-landing-page" text="랜딩 페이지 테스트"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html" text="교정쇄 보내기"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html#test-landing-page" text="랜딩 페이지 테스트"
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 메시지를 보내기 전에 정확성을 확보하고 오류를 제거할 수 있도록 [!DNL Adobe Campaign Web user interface]에서 메시지 내용 및 개인화를 미리 보고, 선택한 받는 사람에게 증명을 보내고, 인기 있는 클라이언트에서 전자 메일 렌더링을 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재 콘텐츠가 정의되면 프로필 및 테스트 프로필을 사용하여 메시지를 보내기 전에 미리 보고 테스트할 수 있습니다. 이 단계에서는 정확성을 보장하고 콘텐츠와 개인화 설정 모두에서 오류를 제거합니다.
 

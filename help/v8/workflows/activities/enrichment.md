@@ -17,9 +17,9 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2734'
+source-wordcount: '2770'
 ht-degree: 27%
 ---
 # 보강 {#enrichment}
@@ -27,13 +27,19 @@ ht-degree: 27%
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn3"
 >title="외부 데이터베이스 보강"
->abstract="이제 데이터 보강 또는 대상자 작성 활동에서 외부 데이터베이스의 데이터를 보강할 수 있습니다."
+>abstract="이제 보강 또는 대상자 작성 활동에서 외부 데이터베이스의 데이터를 보강할 수 있습니다."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ko" text="릴리스 정보 참조"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
 >title="보강 활동"
 >abstract="**보강** 활동을 통해 데이터베이스의 추가 정보로 타기팅 데이터를 보강할 수 있습니다. 일반적으로 워크플로에서 세분화 활동 이후 사용됩니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터 보강 활동을 추가하고, 작업 테이블과 데이터베이스 레코드 간의 연결을 만들고, 외부 데이터베이스 필드를 통합하는 방법을 배웁니다. 이를 통해 세분화 및 개인화에 대한 추가 정보를 통해 타겟팅된 모집단을 향상시킬 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 **보강** 활동은 **타겟팅** 활동입니다. 데이터베이스의 추가 정보로 타겟팅된 데이터를 향상시킵니다. 일반적으로 워크플로에서 세분화 활동 이후 사용됩니다.
 

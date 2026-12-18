@@ -30,9 +30,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1445'
+source-wordcount: '1481'
 ht-degree: 10%
 ---
 # 랜딩 페이지 사용 방법 {#lp-use-cases}
@@ -47,6 +47,12 @@ ht-degree: 10%
 >title="URL 복사 시 주의"
 >abstract="랜딩 페이지를 생성할 때 기본으로 제공되는 4가지 템플릿을 사용하면 Campaign 데이터베이스에 프로필을 추가 &#x200B;&#x200B;또는 업데이트하고, 고객을 서비스에 구독시키고, 고객의 서비스 구독을 취소하고, 사용자를 옵트아웃하는 등 다양한 사용 사례를 구현할 수 있습니다."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=ko#create-landing-page" text="랜딩 페이지 만들기"
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!DNL Adobe Campaign Web] 인터페이스의 랜딩 페이지 템플릿을 사용하여 프로필을 획득하거나 업데이트하고, 고객을 서비스에 초대하고, 각 사용 사례에 대해 동일한 기본 단계에 따라 구독 취소를 관리하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 랜딩 페이지를 적절하게 사용하려면 전용 옵션을 사용하여 메시지의 링크로 참조합니다. 게시된 게재 대시보드에 표시된 링크를 게재 또는 웹 페이지에 직접 복사하여 붙여넣을 수 없습니다. 대신 **콘텐츠 시뮬레이션** 기능을 사용하여 테스트하십시오.
 

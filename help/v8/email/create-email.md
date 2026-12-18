@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1695'
-ht-degree: 44%
+source-wordcount: '1735'
+ht-degree: 43%
 ---
 # 첫 이메일 만들기 {#first-email}
 
@@ -27,6 +27,12 @@ ht-degree: 44%
 >id="acw_homepage_learning_card3"
 >title="이메일 시작"
 >abstract="독립 실행형 이메일 게재를 만들거나 캠페인 워크플로의 컨텍스트에서 이메일을 작성할 수 있습니다. 게재를 만들고, 대상자를 선택하고, 이메일 콘텐츠를 디자인하는 방법에 대해 알아봅니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign에서 독립 실행형 전자 메일 배달을 만들고, 충성도 멤버의 기존 대상을 선택하고, 프로필 기반 콘텐츠로 미리 정의된 템플릿을 사용자 지정하여 첫 번째 대상 전자 메일을 예약하고 보내는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 첫 번째 타겟팅된 이메일을 작성하는 방법에 대해 알아봅니다. 이 사용 사례에서는 특정 일자에 실버 및 골드 충성도 회원에게 이메일을 전송하도록 예약합니다.
 

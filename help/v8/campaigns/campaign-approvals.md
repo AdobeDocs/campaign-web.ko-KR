@@ -23,18 +23,24 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '967'
-ht-degree: 9%
+source-wordcount: '1001'
+ht-degree: 11%
 ---
 # 승인 프로세스 관리 {#campaign-approvals}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn2"
 >title="추가 승인 유형"
->abstract="이제 콘텐츠 및 대상 승인 외에 캠페인 게재에 대한 예산 및 게재 시작 승인이 필요할 수 있습니다."
+>abstract="이제 Campaign 게재에 대해 콘텐츠 및 타깃 승인뿐 아니라 예산 및 게재 시작 승인도 필수로 설정할 수 있습니다."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=ko" text="릴리스 정보 참조"
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 캠페인 게재를 보내기 전에 품질 관리를 보장할 수 있도록 승인 설정을 구성하고, 승인할 콘텐츠 또는 대상을 제출하고, 제출을 승인 또는 거부하고, 상태를 추적하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

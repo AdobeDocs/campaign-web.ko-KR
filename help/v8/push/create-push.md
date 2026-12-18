@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '779'
-ht-degree: 32%
+source-wordcount: '815'
+ht-degree: 30%
 ---
 # 푸시 알림 게재 만들기 {#create-push}
 
@@ -28,6 +28,12 @@ ht-degree: 32%
 >id="acw_deliveries_push_properties"
 >title="게재 속성 푸시"
 >abstract="푸시 게재 속성을 정의합니다. 푸시 레이블을 입력하고 **추가 옵션**&#x200B;을 사용하여 내부 이름, 게재 폴더 및 코드를 구성합니다. 사용자 정의 설명을 입력할 수도 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 모바일 앱 사용자에게 적시에 알릴 수 있도록 독립 실행형 푸시 게재를 만들고, 설정을 구성하고, 대상자를 선택하고, 콘텐츠를 정의하고, 전송 일정을 예약하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 독립형 푸시 알림 게재를 만들거나 캠페인 워크플로우의 컨텍스트에서 푸시 알림을 만들 수 있습니다. 아래 단계에서는 독립 실행형(일회성) 푸시 게재의 절차를 자세히 설명합니다. 캠페인 워크플로우의 컨텍스트에서 작업하는 경우 만들기 단계는 [이 섹션](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow)에 자세히 설명되어 있습니다.
 

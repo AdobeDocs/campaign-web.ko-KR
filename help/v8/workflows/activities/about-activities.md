@@ -24,12 +24,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 18%
+source-wordcount: '655'
+ht-degree: 17%
 ---
 # 워크플로 활동 정보 {#workflow-activities}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 각 워크플로우에 적합한 빌딩 블록을 선택할 수 있도록 대상 작업을 위한 타기팅 활동, 모집단 데이터를 조작하기 위한 데이터 관리 활동, 메시징을 위한 채널 및 흐름 제어 활동 중에서 선택하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 워크플로 활동은 세 가지 카테고리로 그룹화됩니다. 컨텍스트에 따라 사용 가능한 활동이 다를 수 있습니다.
 

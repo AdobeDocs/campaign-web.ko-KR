@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3118'
-ht-degree: 100%
+source-wordcount: '3154'
+ht-degree: 98%
 ---
 # 2025년 릴리스 정보 {#2025-release}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 각 릴리스의 이점을 활용하기 위해 제한된 가용성의 다국어 메시징, 트랜잭션 프로필 강화, Adobe GenStudio 통합 및 이메일 Designer 다크 모드를 다루는 2025년 Adobe Campaign 웹 사용자 인터페이스 업데이트를 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 페이지에는 **2025년 릴리스**&#x200B;에서 제공되는 모든 변경 사항과 개선 사항이 나열되어 있습니다. 최신 릴리스 정보는 [이 페이지](release-notes.md)에서 확인할 수 있습니다.
 

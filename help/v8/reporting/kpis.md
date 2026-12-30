@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1204'
-ht-degree: 37%
+source-wordcount: '1238'
+ht-degree: 36%
 ---
 # 주요 성과 지표 {#kpis}
 
@@ -24,6 +24,12 @@ ht-degree: 37%
 >id="acw_homepage_kpi"
 >title="주요 성과 지표"
 >abstract="**주요 성과 지표** 섹션을 사용하면 공통 KPI를 통해 플랫폼 효율성을 확인할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 홈 페이지 표시기를 사용하여 배달된 메시지, 전자 메일 열기 및 클릭스루 비율을 이해하고 보고 기간 또는 채널을 조정하여 플랫폼의 성능을 검사하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 <!-- à enlever? -->
 

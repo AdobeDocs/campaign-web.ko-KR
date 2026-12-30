@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1072'
-ht-degree: 6%
+source-wordcount: '1115'
+ht-degree: 5%
 ---
 # 조건부 콘텐츠 작성 {#add-conditions}
 
@@ -40,6 +40,12 @@ ht-degree: 6%
 >id="acw_conditional_content"
 >title="조건부 콘텐츠 추가"
 >abstract="조건부 콘텐츠 필드를 구성하여 수신자 프로필 데이터를 기반으로 고급 동적 개인화를 만듭니다. 텍스트 블록, 링크, 제목 줄 및/또는 이미지는 특정 조건이 충족되면 메시지 콘텐츠에서 교체됩니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 프로필 데이터를 사용하여 조건부 콘텐츠를 유도하고, 식 편집기에서 언어 기반 조건을 만들고, 전용 빌더로 전자 메일 콘텐츠 변형을 정의하면 각 받는 사람에게 해당 텍스트 블록과 이미지가 자동으로 표시됩니다.
+
+>[!ENDSHADEBOX]
 
 ## 조건부 콘텐츠 시작 {#gs}
 

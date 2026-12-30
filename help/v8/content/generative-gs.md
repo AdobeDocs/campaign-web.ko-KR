@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 22%
+source-wordcount: '968'
+ht-degree: 21%
 ---
 # 콘텐츠 생성 작업 {#generative-gs}
 
@@ -36,6 +36,12 @@ ht-degree: 22%
 >title="Adobe 생성형 AI 약관"
 >abstract="이 기능에 대한 액세스 권한은 Adobe Experience Cloud 생성형 AI 사용자 가이드라인에 대한 사용자의 동의 여부에 따라 결정됩니다. 이 기능을 통해 생성된 모든 결과물의 정확성을 검토하고, 해당 내용이 사용자의 사용 사례에 적합한지 확인하십시오."
 >additional-url="https://www.adobe.com/kr/legal/licenses-terms/adobe-gen-ai-user-guidelines.html" text="Adobe 생성형 AI 사용자 가이드라인"
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 여러 언어로 효과적인 콘텐츠를 빠르게 만들 수 있도록 Adobe Campaign 웹에서 콘텐츠 생성에 액세스하고, 보호 기능 및 제한 사항을 적용하고, 기능을 사용하는 데 필요한 권한을 설정하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!INFO]
 >

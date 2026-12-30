@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '90'
-ht-degree: 4%
+source-wordcount: '124'
+ht-degree: 3%
 ---
 # 게재 처리량{#delivery-throughput}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign과 Adobe Campaign Enhanced MTA 간의 처리량 속도를 해석할 수 있도록 다시 시도하여 시간별 메시지 처리 볼륨 및 [!UICONTROL 상위 5개 게재]을(를) 읽는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 보고서에는 한 번 또는 여러 번의 전송을 통한 게재 처리량과 관련된 데이터가 포함되어 있습니다. 다음을 제공합니다.
 

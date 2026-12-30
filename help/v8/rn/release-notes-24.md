@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2577'
-ht-degree: 99%
+source-wordcount: '2612'
+ht-degree: 97%
 ---
 # 2024년 릴리스 정보 {#2024-release}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 외부 계정 관리 및 트랜잭션 메시지를 포함한 2024년 Adobe Campaign 웹 사용자 인터페이스 업데이트를 사용하는 방법과 각 릴리스에서 더 많은 정보를 얻기 위해 워크플로우 활동 및 데이터 보강 개선 사항을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 페이지에는 **2024년 릴리스**&#x200B;에서 제공되는 모든 변경 사항과 개선 사항이 나열되어 있습니다. 최신 릴리스 정보는 [이 페이지](release-notes.md)에서 확인할 수 있습니다.
 

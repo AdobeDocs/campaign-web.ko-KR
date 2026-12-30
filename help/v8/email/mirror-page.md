@@ -20,12 +20,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '397'
-ht-degree: 19%
+source-wordcount: '440'
+ht-degree: 17%
 ---
 # 페이지 미러링 {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 미러 페이지 개인화 블록에 기본 제공 링크를 삽입하여 전자 메일의 온라인 버전을 추가하는 방법과 Adobe Campaign에서 렌더링 문제가 발생할 때 받는 사람이 메시지를 계속 볼 수 있도록 미러 페이지 생성을 제어하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 미러 페이지는 이메일의 온라인 버전입니다. 이메일 마케팅에서 미러 페이지에 링크를 추가하는 것은 좋습니다. 예를 들어 받은 편지함에서 볼 때 렌더링 문제가 발생하거나 이미지가 손상된 경우 사용자는 이메일의 미러 페이지에 액세스할 수 있습니다. 또한 접근성이나 소셜 공유를 장려하기 위해 온라인 버전을 제공하는 것이 좋습니다.
 

@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1653'
+source-wordcount: '1685'
 ht-degree: 4%
 ---
 # iOS 리치 푸시 게재 디자인 {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** iOS에 대한 리치 푸시 템플릿을 선택하고 사운드, 배지, 색상 및 고급 옵션을 구성하여 이미지, 단추 및 더 풍부한 서식으로 알림을 전송하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

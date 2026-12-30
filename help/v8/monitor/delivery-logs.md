@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '456'
-ht-degree: 54%
+source-wordcount: '489'
+ht-degree: 50%
 ---
 # 게재 로그 모니터링 {#delivery-logs}
 
@@ -22,6 +22,12 @@ ht-degree: 54%
 >id="acw_deliveries_email_preparation_logs"
 >title="게재 로그"
 >abstract="게재 로그에는 전송 세부 정보가 표시됩니다. 여기에는 전송 세부 정보와 제외된 대상 및 그 이유와 함께 열람 및 클릭 등의 추적 정보가 표시됩니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전송 후 경고, 오류 및 상태를 확인할 수 있도록 게재 로그, 제외 및 그 원인, 추적된 URL 및 게재 대시보드의 추적 데이터에 액세스하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재가 준비되고 **보내기** 단추를 클릭하면 게재 로그를 찾아 경고, 오류, 상태, 제외 및 추적 데이터를 확인합니다. 메시지 대시보드에서 로그에 직접 액세스할 수 있습니다. 여기에는 전송 세부 정보와 제외된 대상 및 그 이유와 함께 열람 및 클릭 등의 추적 정보가 표시됩니다.
 

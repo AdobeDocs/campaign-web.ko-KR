@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '249'
-ht-degree: 7%
+source-wordcount: '290'
+ht-degree: 6%
 ---
 # 프로필 세부 정보 살펴보기 {#profile-view}
 
@@ -21,6 +21,12 @@ ht-degree: 7%
 >id="acw_recipients_subscription_list"
 >title="구독 목록"
 >abstract="이 탭에는 프로필에서 구독하는 모든 서비스가 나열됩니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 프로필을 열고, 기본 제공 또는 사용자 지정 특성을 검사 및 편집하고, 사용자 지정 탭에서 해당 서비스 구독 및 관련 데이터를 검토하여 프로필에 대해 알려진 모든 것을 한 곳에서 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 프로필의 세부 정보에 액세스하려면 **[!UICONTROL 고객 관리]** > **[!UICONTROL 프로필]**&#x200B;로 이동한 다음 액세스할 프로필을 클릭합니다.
 

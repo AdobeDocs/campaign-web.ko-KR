@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 47%
+source-wordcount: '224'
+ht-degree: 38%
 ---
 # 대기 {#wait}
 
@@ -22,6 +22,12 @@ ht-degree: 47%
 >id="acw_orchestration_wait"
 >title="대기 활동"
 >abstract="**대기** 활동을 사용하여 활동 간에 전환을 지연시킵니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [대기]를 사용하여 워크플로우 활동 사이에 지연 시간을 삽입하고, 해당 기간 및 시간 단위를 설정하고, 메시지가 적시에 수신자에게 도달하도록 이메일 초대 후에 SMS를 보내는 예제를 따르는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **대기** 활동은 **흐름 제어** 활동입니다. 두 활동의 실행 사이에 일정한 시간이 지나도록 한다. 예를 들어 이메일 게재 활동 후 며칠 동안 대기한 다음, 이 기간 동안 생성된 열기 및 클릭을 분석한 후 미리 알림을 보내거나 대상자를 만드는 등의 후속 작업을 수행하는 데 사용할 수 있습니다.
 

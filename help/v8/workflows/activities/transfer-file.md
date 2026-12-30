@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1266'
-ht-degree: 27%
+source-wordcount: '1301'
+ht-degree: 26%
 ---
 # 파일 전송 {#transfer-file}
 
@@ -47,6 +47,12 @@ ht-degree: 27%
 >id="acw_orchestration_transferfile_source"
 >title="파일 전송 소스"
 >abstract="원하는 파일 이름을 입력합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 파일 전송 프로토콜 및 작업을 선택하고, 원격 서버 대상을 정의하고, 파일 기록을 구성한 다음 고급 옵션 및 오류 관리를 검토하여 파일을 안전하게 받거나 보내는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **파일 전송** 활동은 **데이터 관리** 활동입니다. 파일을 받거나 보내고, 파일의 존재를 테스트하거나, 서버에 있는 파일을 나열할 수 있습니다. 사용되는 프로토콜은 서버 간 프로토콜 또는 HTTP 프로토콜일 수 있습니다.
 

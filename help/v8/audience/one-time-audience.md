@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '251'
-ht-degree: 13%
+source-wordcount: '289'
+ht-degree: 12%
 ---
 # 일회성 대상자 빌드 {#one-time}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 쿼리 모델러를 사용하여 데이터베이스 프로필을 쿼리하고, 게재 대상으로 결과 모집단을 확인하고, 선택적으로 컨트롤 그룹을 정의하여 재사용 가능한 대상을 저장하지 않고 게재를 타깃팅하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 섹션에서는 새 게재를 만들 때 대상을 구축하는 방법을 설명합니다. 이 시나리오에서는 쿼리 모델러를 사용하여 데이터베이스를 쿼리하여 게재 대상에 포함된 프로필을 타겟팅합니다. 결과 대상자는 이 게재에 한 번만 사용되며 대상자 목록에 저장되지 않습니다.
 

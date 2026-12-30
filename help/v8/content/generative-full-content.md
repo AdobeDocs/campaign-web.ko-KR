@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1620'
+source-wordcount: '1660'
 ht-degree: 2%
 ---
 # 전체 콘텐츠 생성 {#generative-full-content}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign 웹의 전자 메일 및 랜딩 페이지에 대한 텍스트 및 이미지를 생성하고, 결과 변형을 개선하고, 푸시 알림용 제목, 메시지 및 이미지를 만들어 채널 전체에 걸쳐 완전한 브랜드 콘텐츠 경험을 제공하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

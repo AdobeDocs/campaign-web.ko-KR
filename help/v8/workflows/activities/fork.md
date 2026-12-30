@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '184'
-ht-degree: 51%
+source-wordcount: '219'
+ht-degree: 42%
 ---
 # 포크 {#fork}
 
@@ -27,6 +27,12 @@ ht-degree: 51%
 >id="acw_orchestration_fork_transitions"
 >title="포크 활동 전환"
 >abstract="기본적으로 **포크** 활동을 통해 두 개의 전환을 만듭니다. **전환 추가** 버튼을 클릭하여 추가 아웃바운드 전환을 정의하고 해당 레이블을 입력합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 포크 활동을 사용하여 동시 워크플로우 분기를 만들고, 아웃바운드 전환을 추가하고 레이블을 지정하고, 쿼리를 실행하거나 전자 메일과 SMS를 동시에 보내는 예제에 따라 작업을 동시에 실행하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **포크** 활동은 **플로우 제어** 활동입니다. 아웃바운드 전환을 만들어서 여러 활동을 동시에 시작할 수 있습니다.
 

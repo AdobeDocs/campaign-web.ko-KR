@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '950'
-ht-degree: 66%
+source-wordcount: '984'
+ht-degree: 63%
 ---
 # 결합 {#combine}
 
@@ -22,6 +22,12 @@ ht-degree: 66%
 >id="acw_orchestration_combine"
 >title="활동 결합"
 >abstract="**결합** 활동을 통해 인바운드 모집단에 대한 세분화를 수행할 수 있습니다. 여러 모집단을 결합하거나, 일부를 제외하거나, 데이터를 여러 대상에 공통으로 유지할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 들어오는 모집단에 대한 Combine 활동을 구성하고, 통합, 교차 또는 제외 작업을 선택하고, 대상 그룹 결합의 예를 적용하여 워크플로우가 도달하는 사용자를 세분화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **결합** 활동은 **타깃팅** 활동입니다. 이 활동을 통해 인바운드 모집단에 대한 세분화를 수행할 수 있습니다. 여러 모집단을 결합하거나, 일부를 제외하거나, 데이터를 여러 대상에 공통으로 유지할 수 있습니다. 사용 가능한 세분화 유형은 다음과 같습니다.
 

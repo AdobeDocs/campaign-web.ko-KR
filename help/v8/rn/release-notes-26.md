@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2251'
-ht-degree: 100%
+source-wordcount: '2286'
+ht-degree: 98%
 ---
 # 2026년 릴리스 정보 {#2026-release}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 승인 워크플로 활동, 열린 추적 컨트롤 및 전용 프로그램 목록 보기부터 2026년 Adobe Campaign 웹 사용자 인터페이스 업데이트를 사용하여 각 릴리스의 이점을 활용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 페이지에는 **2026년 릴리스**&#x200B;에서 제공되는 모든 변경 사항과 개선 사항이 나열되어 있습니다. 최신 릴리스 정보는 [이 페이지](release-notes.md)에서 확인할 수 있습니다.
 

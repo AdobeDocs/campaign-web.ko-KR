@@ -14,10 +14,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '392'
-ht-degree: 29%
+source-wordcount: '431'
+ht-degree: 26%
 ---
 # 동적 JavaScript 페이지 작업 {#dynamic-javascript-pages}
 
@@ -30,6 +30,12 @@ ht-degree: 29%
 >id="acw_dynamic_javascript_pages_create"
 >title="동적 JavaScript 페이지 만들기"
 >abstract="동적 JavaScript 페이지에 대한 네임스페이스, 이름 및 레이블을 정의한 후, JavaScript 코드를 사용하여 콘텐츠를 작성합니다. 네임스페이스와 이름이 만들어진 후에는 수정할 수 없습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 동적 JavaScript 페이지를 사용하여 서버측 콘텐츠를 생성하고, 목록에서 기존 페이지를 관리하고, 사용자 지정 API를 빌드하거나 내보낼 수 있도록 해당 ID 및 JavaScript 콘텐츠로 페이지를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 동적 JavaScript 페이지 기본 정보 {#about}
 

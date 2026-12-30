@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '809'
-ht-degree: 10%
+source-wordcount: '846'
+ht-degree: 9%
 ---
 # 브랜드 구성 {#branding-configure}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 웹 UI에서 브랜드를 만들거나 편집하고, ID 및 전자 메일 추적 특성을 정의하고, 트랜잭션 메시지 및 실시간 인스턴스에 대한 브랜딩을 구성하여 브랜드 설정을 중앙에서 관리하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 기술 관리자는 웹 UI에서 직접 여러 브랜드를 만들고 관리할 수 있습니다. 이를 통해 로고 및 이메일 추적 설정을 포함하여 브랜드 정체성을 구성하는 모든 요소를 정의할 수 있습니다.
 

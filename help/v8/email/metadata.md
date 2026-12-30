@@ -14,10 +14,10 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5a231f1dc49379d1be5d36e1732660111f851649
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 26%
+source-wordcount: '358'
+ht-degree: 23%
 ---
 # 이메일 콘텐츠에 메타데이터 추가 {#email-metadata}
 
@@ -25,6 +25,12 @@ ht-degree: 26%
 >id="ac_edition_preheader"
 >title="프리헤더 정의"
 >abstract="프리헤더는 이메일 클라이언트에서 이메일을 표시할 때 제목 줄 뒤에 나오는 짧은 요약 텍스트입니다. 대부분의 경우 프리헤더는 이메일에 대한 간략한 요약을 제공하고 일반적으로 한 문장으로 구성됩니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 Designer 본문 설정에서 [!UICONTROL Preheader], [!UICONTROL 문서 제목] 및 [!UICONTROL 문서 언어]를 구성하는 방법에 대해 알아봅니다. 이를 통해 전자 메일의 가독성과 접근성을 높이고 화면 판독기에서 사용하는 언어를 지정할 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 이메일을 디자인할 때 가독성을 높이고 접근성을 개선하기 위해 콘텐츠에 대한 추가 메타 속성을 정의할 수 있습니다. [!DNL Journey Optimizer] [전자 메일 Designer](get-started-email-designer.md)을(를) 사용하면 다음 요소를 지정할 수 있습니다.
 

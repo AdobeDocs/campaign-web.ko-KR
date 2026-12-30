@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '395'
-ht-degree: 13%
+source-wordcount: '431'
+ht-degree: 12%
 ---
 # 데이터 소스 변경 {#change-data-source}
 
@@ -22,6 +22,12 @@ ht-degree: 13%
 >id="acw_orchestration_change_data_source"
 >title="데이터 소스 변경"
 >abstract="**데이터 소스 변경** 활동을 사용하면 워크플로의 작업 테이블에 대해 다른 데이터 소스를 선택할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터 원본 변경을 사용하여 다른 데이터베이스에서 워크플로 작업 테이블을 처리하고, 활동을 구성하고, VIP 고객을 대상으로 하는 예제에 따라 데이터베이스 전반의 데이터를 관리하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **데이터 원본 변경** 활동은 **타깃팅** 활동입니다. 이 활동을 사용하면 워크플로우의 작업 테이블에서 사용되는 데이터 소스를 변경할 수 있습니다. 이를 통해 다양한 데이터베이스에서 데이터를 관리하고 성능을 향상시킬 수 있으므로 보다 유연하게 작업할 수 있습니다.
 

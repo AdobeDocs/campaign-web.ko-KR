@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 36%
+source-wordcount: '869'
+ht-degree: 34%
 ---
 # 중복 제거 {#deduplication}
 
@@ -42,6 +42,12 @@ ht-degree: 36%
 >id="acw_orchestration_deduplication_settings"
 >title="중복 제거 설정"
 >abstract="수신 데이터에서 중복 요소를 삭제하려면 아래 필드에서 중복 제거 방법을 정의합니다. 기본적으로 하나의 레코드만 유지됩니다. 표현식 또는 속성을 기반으로 중복 제거 모드를 선택합니다. 기본적으로 중복 요소에서 제외할 레코드는 무작위로 선택됩니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 중복 제거를 사용하여 인바운드 모집단에서 중복 레코드를 제거하고, 중복을 식별하고 유지하는 방법을 구성하고, 제외된 프로필을 재사용 가능한 대상에 유지하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **중복 제거** 활동은 **타깃팅** 활동입니다. 이 활동은 수신자 목록의 중복된 프로필과 같은 인바운드 활동의 결과에서 중복을 삭제합니다. **중복 제거** 활동은 일반적으로 타깃팅 활동 후 타깃팅된 데이터를 사용하는 활동 전에 사용됩니다.
 

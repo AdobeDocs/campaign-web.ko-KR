@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1281'
-ht-degree: 36%
+source-wordcount: '1319'
+ht-degree: 35%
 ---
 # 파일 로드 {#load-file}
 
@@ -37,6 +37,12 @@ ht-degree: 36%
 >id="acw_orchestration_loadfile_outboundtransition_reject"
 >title="거부에 대한 관리 아웃바운드 전환 거부"
 >abstract="거부에 대한 관리 아웃바운드 전환 거부"
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 외부 파일 가져오기를 구성하는 방법에 대해 알아봅니다. 샘플을 업로드하여 해당 구조를 정의하고, 대상 파일 원본을 선택하고, 외부 데이터를 워크플로우로 가져오기 위해 로드 오류를 처리하는 방법을 지정합니다.
+
+>[!ENDSHADEBOX]
 
 **파일 로드** 활동은 **데이터 관리** 활동입니다. 이 활동을 사용하여 외부 파일에 저장된 프로필 및 데이터를 사용합니다. 프로필 및 데이터는 데이터베이스에 추가되지 않지만 입력 파일의 모든 필드는 [개인화](../../personalization/gs-personalization.md)에 사용하거나 프로필 또는 다른 테이블을 업데이트할 수 있습니다.
 

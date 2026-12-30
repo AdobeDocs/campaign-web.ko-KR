@@ -27,10 +27,10 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '562'
-ht-degree: 7%
+source-wordcount: '596'
+ht-degree: 6%
 ---
 # GenStudio for Performance Marketing 작업 {#genstudio}
 
@@ -38,6 +38,12 @@ ht-degree: 7%
 >id="ac_genstudio_button"
 >title="GenStudio에서 제작된 템플릿 사용하기"
 >abstract="Adobe GenStudio for Performance Marketing과의 원활한 통합 덕분에 Adobe AI 기술로 향상된 GenStudio 템플릿을 손쉽게 가져올 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 기술 및 성능 마케터가 브랜드 전자 메일에 대해 공동 작업할 수 있도록 [!DNL GenStudio for Performance Marketing]과의 통합을 사용하고, [!DNL Adobe Campaign]에서 HTML 템플릿을 내보내고, 생성된 전자 메일 변형을 게재로 가져오는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## GenStudio 시작 {#gs-genstudio}
 

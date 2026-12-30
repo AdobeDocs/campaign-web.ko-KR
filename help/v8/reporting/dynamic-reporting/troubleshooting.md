@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1255'
+source-wordcount: '1290'
 ht-degree: 3%
 ---
 # 문제 해결{#troubleshooting}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 동적 보고에 사용할 언어 가용성을 찾고, 고유한 지표 합계가 개별 행과 다른 이유를 해석하고, 보고서 열기 수와 데이터베이스 수 간의 불일치를 조사하여 일반적인 보고 문제를 해결하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 섹션에서는 동적 보고와 관련된 일반적인 질문을 확인할 수 있습니다.
 

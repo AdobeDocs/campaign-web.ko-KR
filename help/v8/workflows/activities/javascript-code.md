@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '966'
-ht-degree: 32%
+source-wordcount: '1003'
+ht-degree: 31%
 ---
 # JavaScript 코드 {#javascript-code}
 
@@ -45,6 +45,12 @@ ht-degree: 32%
 >id="acw_orchestration_javascript_processerrors"
 >title="오류 처리"
 >abstract="스크립트 실행 중에 발생하는 오류를 추가 출력 전환에서 유지하려면 **[!UICONTROL 오류 처리]** 옵션을 토글합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 워크플로우 내에서 JavaScript을 실행하고, 고급 코드 활동을 구성하고, 모집단 기반 변수를 초기화하거나 변수 값을 기반으로 전환을 활성화하여 사용자 지정 논리를 워크플로우에 추가하는 예제를 따르는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **JavaScript 코드** 활동은 **데이터 관리** 활동입니다. 이 활동을 사용하여 워크플로우 컨텍스트에서 JavaScript 스크립트를 실행합니다. 이렇게 하면 데이터베이스에서 정보를 수집하거나 다른 복잡한 작업을 수행할 수 있습니다.
 

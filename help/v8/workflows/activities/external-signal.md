@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: b12f6872-9271-4369-85e5-86969a0b99a2
     internal-label: APIs
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '408'
-ht-degree: 9%
+source-wordcount: '445'
+ht-degree: 8%
 ---
 # 외부 신호 {#external-signal}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 트리거를 기다리는 외부 신호 활동을 구성한 다음 PostEvent JavaScript 함수를 사용하여 워크플로우를 시작하고 다른 워크플로우 또는 API 호출에서 변수 값을 전달하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 <!--External Signal End-->
 

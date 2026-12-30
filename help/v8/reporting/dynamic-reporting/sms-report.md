@@ -13,12 +13,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '76'
-ht-degree: 5%
+source-wordcount: '110'
+ht-degree: 3%
 ---
 # SMS 보고서{#sms-report}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** SMS 요약 테이블, 그래프 및 요약 번호를 사용하여 SMS 게재 결과를 분석하여 보낸 메시지, 성공한 게재 및 배달되지 않은 메시지를 비교할 수 있는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **SMS** 보고서는 게재율 및 바운스 비율 등 SMS 게재에 대한 세부 정보를 제공합니다.
 

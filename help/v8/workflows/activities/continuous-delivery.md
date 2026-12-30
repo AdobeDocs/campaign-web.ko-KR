@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '242'
-ht-degree: 24%
+source-wordcount: '277'
+ht-degree: 21%
 ---
 # 지속적인 게재 {#continuous-delivery}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 연속 게재를 사용하여 기존 게재 하나에 수신자를 추가하고 게재 템플릿을 선택하여 전송 및 추적 로그를 간편하게 보고하기 위해 하나의 게재 인스턴스와 연결된 상태로 유지하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **연속 게재** 활동을 사용하면 기존 게재에 새 수신자를 추가할 수 있습니다. 이 게재 유형은 매번 새로운 게재를 만들 필요가 없으므로 필요에 따라 낮은 볼륨의 경고나 알림에 대해 더 효율적입니다.
 

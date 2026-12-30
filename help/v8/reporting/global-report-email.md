@@ -21,12 +21,18 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1689'
+source-wordcount: '1723'
 ht-degree: 25%
 ---
 # 이메일 채널에 대한 전역 보고서 {#global-report-direct}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 캠페인 및 게재 결과를 평가할 수 있도록 채널 수준에서 전자 메일 게재 요약을 분석하고, 게재 처리량을 검토하고, 오류 유형 및 도메인별로 비게재를 조사하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 글로벌 보고서는 채널 수준의 트래픽 및 참여 지표에 대한 포괄적인 개요를 사용자에게 제공합니다.
 

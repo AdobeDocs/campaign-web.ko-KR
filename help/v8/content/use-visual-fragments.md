@@ -12,12 +12,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '623'
-ht-degree: 14%
+source-wordcount: '661'
+ht-degree: 13%
 ---
 # 이메일에 비주얼 조각 추가 {#use-visual-fragments}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 Designer을 사용하여 전자 메일 또는 템플릿에 재사용 가능한 시각적 블록을 삽입하고, 읽기 전용 조각으로 작업하고, 상속을 중단하여 전자 메일이 필요할 때 조각 콘텐츠를 독립적으로 편집할 수 있는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

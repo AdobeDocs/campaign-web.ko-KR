@@ -26,12 +26,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '527'
-ht-degree: 4%
+source-wordcount: '564'
+ht-degree: 3%
 ---
 # Adobe Experience Manager을 사용하여 다국어 이메일 만들기 {#aem-multilingual}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Experience Manager 언어 사본에 대한 필수 구성 요소를 충족하고, 다국어 게재를 사용하도록 설정하고, Campaign 웹에서 콘텐츠 변형을 만들고, 기본 언어를 관리하여 다른 언어로 콘텐츠가 포함된 전자 메일을 보내는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Experience Manager 통합을 사용하면 Adobe Experience Manager 언어 사본을 사용하여 다국어 이메일 게재를 만들 수 있습니다. 이를 통해 다양한 언어로 콘텐츠 변형을 관리하고 수신자 언어 환경 설정에 따라 개인화된 이메일을 전달할 수 있습니다.
 

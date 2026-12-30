@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '601'
-ht-degree: 45%
+source-wordcount: '639'
+ht-degree: 43%
 ---
 # 프로필 만들기 {#profiles}
 
@@ -51,6 +51,12 @@ ht-degree: 45%
 >id="acw_recipients_creation_othersfields"
 >title="기타"
 >abstract="이 섹션에서는 기본 제공되는 추가 속성을 제공합니다. 정보를 수정하려면 해당 필드 내에서 직접 변경한 다음 화면 오른쪽 상단에 있는 **저장** 버튼을 클릭합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 기본 세부 정보, 연락처 정보 및 우편 주소를 입력한 다음 레코드를 저장하여 프로필이 데이터베이스에 저장되고 나중에 편집할 수 있도록 Campaign 웹에서 프로필을 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 프로필을 만들려면 다음 단계를 수행합니다.
 

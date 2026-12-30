@@ -35,12 +35,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3646'
-ht-degree: 40%
+source-wordcount: '3681'
+ht-degree: 39%
 ---
 # 게재 설정 구성 {#del-settings}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 유형화 규칙, 대상, 게재, 추적 및 다시 시도 옵션을 비롯한 기술 게재 설정을 구성하여 템플릿에 정의된 매개 변수와 각 게재가 오버로드될 수 있는 매개 변수를 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 배달 설정은 배달 템플릿에 정의된 **기술 배달 매개 변수**&#x200B;입니다. 각 게재에 대해 오버로드될 수 있습니다. 이러한 설정은 게재 또는 게재 템플릿을 편집할 때 사용할 수 있는 **설정** 단추에서 사용할 수 있습니다.
 

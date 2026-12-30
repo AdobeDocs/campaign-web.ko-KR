@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Metadata
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '198'
-ht-degree: 43%
+source-wordcount: '235'
+ht-degree: 36%
 ---
 # 이메일의 텍스트 버전 만들기 {#text-version-email}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!UICONTROL 일반 텍스트]를 HTML 콘텐츠와 전자 메일 Designer 동기화한 다음 [!UICONTROL HTML과 동기화]를 비활성화하여 HTML 콘텐츠를 표시할 수 없는 경우에 사용되는 텍스트 버전을 독립적으로 편집하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이메일 본문의 텍스트 버전을 만들어 두면 HTML 콘텐츠를 표시할 수 없을 때 사용할 수 있습니다.
 

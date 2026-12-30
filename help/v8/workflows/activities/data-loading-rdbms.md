@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '772'
-ht-degree: 16%
+source-wordcount: '808'
+ht-degree: 15%
 ---
 # 데이터 로딩(RDBMS) {#data-loading-rdbms}
 
@@ -24,6 +24,12 @@ ht-degree: 16%
 >id="acw_orchestration_data_loading_rdbms"
 >title="데이터 로드(RDBMS) 활동"
 >abstract="**데이터 로드(RDBMS)** 활동은 **데이터 관리** 활동입니다. 이 활동을 사용해 외부 관계형 데이터베이스에서 워크플로로 바로 데이터를 로드할 수 있습니다. 추출된 데이터는 워크플로 전체에서 사용 가능하며 타기팅, 보강 또는 추가 데이터 처리에 사용할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 외부 데이터를 워크플로우로 가져올 수 있도록 외부에서 로드된 데이터가 저장되는 위치를 선택하고, 원본 관계형 데이터베이스에 대한 액세스를 구성하고, 수집할 테이블 열을 선택하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **데이터 로드(RDBMS)** 활동은 **데이터 관리** 활동입니다. 이 활동을 사용해 외부 관계형 데이터베이스에서 워크플로로 바로 데이터를 로드할 수 있습니다. 추출된 데이터는 워크플로 전체에서 사용 가능하며 타기팅, 보강 또는 추가 데이터 처리에 사용할 수 있습니다.
 

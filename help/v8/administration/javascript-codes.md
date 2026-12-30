@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '535'
-ht-degree: 13%
+source-wordcount: '570'
+ht-degree: 12%
 ---
 # JavaScript 코드를 사용하여 작업하기 {#javascript-codes}
 
@@ -31,6 +31,12 @@ ht-degree: 13%
 >id="acw_javascript_codes_create"
 >title="JavaScript 코드 만들기"
 >abstract="JavaScript 코드의 네임스페이스, 이름 및 레이블을 정의한 후, 조건 및 날짜 형식에 사용할 수 있는 미리 정의된 함수를 사용하여 콘텐츠를 작성합니다. 네임스페이스와 이름이 만들어진 후에는 수정할 수 없습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** JavaScript 코드를 재사용 가능한 함수로 사용하고, 네임스페이스와 콘텐츠를 사용하여 코드를 만들고, 워크플로우에서 라이브러리와 참조 함수를 로드하여 워크플로우 전체에서 논리를 재사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## JavaScript 코드 정보 {#about}
 

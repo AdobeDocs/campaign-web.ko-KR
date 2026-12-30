@@ -14,9 +14,9 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3472'
+source-wordcount: '3506'
 ht-degree: 3%
 ---
 # Android 리치 푸시 게재 디자인 {#rich-push}
@@ -25,6 +25,12 @@ ht-degree: 3%
 >id="acw_deliveries_push_remind_later"
 >title="나중에 알림 버튼"
 >abstract="**나중에 알림** 버튼은 알림을 예약하는 옵션을 제공합니다. 타임스탬프 필드에는 에포크를 초 단위로 나타내는 값이 필요합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 대상자에게 더 풍부한 Android 알림을 보낼 수 있도록 Firebase Cloud Messaging 메시지 유형 중에서 선택하고, 리치 푸시 템플릿을 선택하고, 고급 알림 설정을 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

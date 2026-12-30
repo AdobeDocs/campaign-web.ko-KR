@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '800'
-ht-degree: 21%
+source-wordcount: '839'
+ht-degree: 20%
 ---
 # 컨트롤 그룹 설정 {#control-group}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 메시지를 받은 수신자에 대해 캠페인의 영향을 측정할 수 있도록 컨트롤 그룹을 사용하도록 설정하고, 기본 대상에서 프로필을 추출하거나, 추가 모집단을 추가하고, 결과를 비교하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 컨트롤 그룹은 게재에서 제외된 하위 모집단입니다. 대상자의 일부에 메시지를 보내지 않도록 컨트롤 그룹을 정의하고 게재 후 동작을 기본 대상과 비교할 수 있습니다. 이 옵션은 캠페인의 영향을 측정하는 데 도움이 됩니다.
 

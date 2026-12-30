@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '510'
-ht-degree: 23%
+source-wordcount: '547'
+ht-degree: 22%
 ---
 # 스케줄러 {#scheduler}
 
@@ -22,6 +22,12 @@ ht-degree: 23%
 >id="acw_orchestration_scheduler"
 >title="스케줄러 활동"
 >abstract="**스케줄러** 활동을 통해 워크플로가 시작될 시점을 예약할 수 있습니다. 이 활동은 예약된 시작 시점으로 간주해야 하고, 워크플로의 첫 번째 활동으로만 사용할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 일정 예약 모범 사례를 따르고, 스케줄러 활동을 첫 번째 워크플로우 활동으로 구성하고, 실행 빈도를 매일 반복 예제로 정의하면 필요할 때 워크플로우가 자동으로 시작됩니다.
+
+>[!ENDSHADEBOX]
 
 **스케줄러** 활동은 **흐름 제어** 활동입니다. 워크플로우가 시작되는 시기를 예약할 수 있습니다. 이 활동은 예약된 시작 시점으로 간주해야 하고, 워크플로의 첫 번째 활동으로만 사용할 수 있습니다.
 

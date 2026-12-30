@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1012'
-ht-degree: 18%
+source-wordcount: '1051'
+ht-degree: 17%
 ---
 # 파일에서 이메일 대상자 로드 {#audience-from-file}
 
@@ -40,6 +40,12 @@ ht-degree: 18%
 >id="acw_audience_fromfile_preview"
 >title="파일 미리보기"
 >abstract="외부 파일의 열 미리보기를 확인합니다. 이 화면에는 최대 30개까지의 레코드만 표시됩니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 파일에서 프로필을 로드하기 위한 요구 사항을 충족하고, TXT 또는 CSV 입력 파일을 선택 및 구성하고, 전자 메일을 미리 보고 테스트하여 외부 프로필로 안전하게 보낼 수 있는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 웹 사용자 인터페이스를 사용하면 외부 파일에 저장된 프로필을 타겟팅할 수 있습니다. 프로필이 로드되면 입력 파일의 모든 필드를 사용하여 게재를 개인화할 수 있습니다. [콘텐츠 개인화 방법 알아보기](../personalization/personalize.md).
 

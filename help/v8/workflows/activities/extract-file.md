@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '951'
-ht-degree: 17%
+source-wordcount: '987'
+ht-degree: 16%
 ---
 # 파일 추출 {#extract-file}
 
@@ -27,6 +27,12 @@ ht-degree: 17%
 >id="acw_orchestration_extractfile"
 >title="파일 추출"
 >abstract="**파일 추출** 활동을 사용하면 Adobe Campaign의 데이터를 외부 파일 형태로 내보낼 수 있습니다. 그런 다음 파일 전송 활동을 사용하여 SFTP, 클라우드 스토리지 또는 캠페인 서버와 같은 서버 위치로 데이터를 내보낼 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 추출된 파일의 데이터 및 속성을 정의하고, 출력 형식을 구성하고, 압축이나 암호화와 같은 선택적 처리 단계를 추가하여 타겟팅된 프로필을 내보내는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **파일 추출** 활동은 **데이터 관리** 활동입니다. 이 활동을 사용하여 Adobe Campaign의 데이터를 외부 파일 형태로 내보냅니다. 그런 다음 파일 전송 활동을 사용하여 SFTP, 클라우드 스토리지 또는 캠페인 서버와 같은 서버 위치로 데이터를 내보낼 수 있습니다.
 

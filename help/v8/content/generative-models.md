@@ -20,12 +20,18 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '515'
+source-wordcount: '554'
 ht-degree: 3%
 ---
 # 생성형 모델 만들기 및 관리 {#generative-models}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!UICONTROL 생성 모델] 탭에서 기본 제공, 사용자 지정 Firefly 및 서드파티 이미지 생성 모델을 관리하고 사용자 지정 모델을 추가하여 AI 이미지 생성 옵션을 확장하고 브랜드 정렬을 개선하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 내장된 모델, 맞춤형 Firefly 모델 및 서드파티 이미지 생성 공급자를 통해 AI 이미지 생성 기능을 확장하여 특정 요구 사항을 충족하고 브랜드 정렬을 개선합니다.
 

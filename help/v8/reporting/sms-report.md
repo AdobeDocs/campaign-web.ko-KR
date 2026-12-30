@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '620'
-ht-degree: 31%
+source-wordcount: '652'
+ht-degree: 30%
 ---
 # SMS 게재 보고서 {#sms-report}
 
@@ -27,6 +27,12 @@ ht-degree: 31%
 >id="acw_delivery_reporting_sending_sms"
 >title="보고 전송"
 >abstract="보고서 내의 **전송** 탭은 방문자와 게재 간의 상호 작용 및 방문자가 경험할 수 있는 잠재적인 오류에 대한 심층적인 인사이트를 제공합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** SMS 게재 개요 지표를 읽고, 대상 모집단을 분석하고, 전체 통계를 해석하여 개별 게재에 대해 보낸 메시지, 성공한 게재, 오류 및 격리를 따르는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **SMS 게재 개요**&#x200B;에서는 SMS 게재의 자세한 요약을 제공하여 광범위한 통찰력과 특정 데이터를 제공합니다. 여기에는 게재의 성능, 효율성 및 결과에 대한 포괄적인 정보가 포함됩니다.
 

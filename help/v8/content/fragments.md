@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '379'
-ht-degree: 58%
+source-wordcount: '417'
+ht-degree: 53%
 ---
 # 콘텐츠 조각 시작하기 {#gs-fragments}
 
@@ -27,6 +27,12 @@ ht-degree: 58%
 >id="acw_personalization_editor_fragments"
 >title="표현식 조각 추가"
 >abstract="표현식 조각은 특정 렌더링을 포함하는 미리 정의된 콘텐츠 블록으로, 게재에 삽입할 수 있습니다. 예를 들어 로고, 인사말 메시지 또는 메시지 미러 페이지에 대한 링크를 추가할 수 있습니다. 필요에 따라 자체 표현식 조각을 만들 수도 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 재사용 가능한 블록을 한 번 업데이트하고 이를 사용하는 모든 메시지에 변경 내용을 반영하도록 시각적 조각에서 식 조각을 구별하는 방법과 콘텐츠 조각을 만들고 삽입하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 콘텐츠 조각이란 무엇입니까? {#what}
 

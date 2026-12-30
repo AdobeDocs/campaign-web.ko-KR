@@ -36,12 +36,18 @@ level_v2:
 topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1690'
-ht-degree: 1%
+source-wordcount: '1728'
+ht-degree: 0%
 ---
 # 액세스 가능한 콘텐츠 디자인 {#accessible-content}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 장애가 있는 사용자가 전자 메일과 랜딩 페이지를 읽고, 이해하고, 상호 작용할 수 있도록 텍스트 가독성을 향상시키고, 시각적 접근성 기법을 적용하고, 이미지의 목적을 설명하는 대체 텍스트를 작성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 [유럽 접근성 법률](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019L0882){target="_blank"}은(는) 회원국 간에 국가 규칙이 서로 달라 발생하는 장벽을 제거하여 액세스 가능한 제품 및 서비스의 내부 시장을 개선하기 위해 고안된 지침입니다.
 

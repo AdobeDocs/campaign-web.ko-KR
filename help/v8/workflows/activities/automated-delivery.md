@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '593'
-ht-degree: 11%
+source-wordcount: '629'
+ht-degree: 10%
 ---
 # 자동화된 게재 {#automated-delivery}
 
@@ -21,6 +21,12 @@ ht-degree: 11%
 >id="acw_orchestration_automated-delivery"
 >title="자동화된 게재 활동"
 >abstract="**자동화된 게재** 활동은 자동화에 사용됩니다. 워크플로에서 게재를 만들거나 재사용한 다음 수행할 액션(준비, 준비 및 시작, 교정쇄 보내기 등)을 선택합니다. 워크플로 외부에서 만든 기존의 명시적 게재를 선택하거나 활동이 실행될 때마다 템플릿에서 새 게재를 만들 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 자동화된 게재 활동의 게재 소스를 선택하고 실행할 작업을 선택하고 아웃바운드 전환을 구성하는 방법에 대해 알아봅니다. 선택적 스크립트를 사용하여 해당 활동을 고유한 논리에 맞게 조정합니다.
+
+>[!ENDSHADEBOX]
 
 **자동화된 게재** 활동을 사용하면 워크플로우 내에서 직접 게재 작업을 만들고, 구성하고, 실행할 수 있습니다. 일정에 따라 또는 자동화된 흐름의 일부로 사전 정의된 게재를 실행하려는 경우 또는 활동이 실행될 때마다 템플릿에서 새 게재를 생성하려는 경우 사용합니다.
 

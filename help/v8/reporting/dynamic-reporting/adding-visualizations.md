@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '222'
+source-wordcount: '257'
 ht-degree: 1%
 ---
 # 시각화 추가{#adding-visualizations}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 시각화 항목을 보고서 패널로 드래그하고, 데이터를 제공하는 자유 형식 테이블을 선택하고, 그래프 유형, 백분율, 축, 범례 또는 표시 제한을 구성하여 결과를 그래픽으로 표시하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **시각화** 탭을 사용하여 영역, 도넛 및 그래프와 같은 시각화 항목을 끌어서 놓을 수 있습니다. 시각화는 데이터를 그래픽으로 표시합니다.
 

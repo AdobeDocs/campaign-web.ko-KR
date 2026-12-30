@@ -14,9 +14,9 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1215'
+source-wordcount: '1256'
 ht-degree: 13%
 ---
 # 교정쇄 보내기 {#send-test-deliveries}
@@ -30,6 +30,12 @@ ht-degree: 13%
 >id="acw_deliveries_additional_proof_target"
 >title="추가 교정쇄 대상"
 >abstract="이들 규칙은 클라이언트 콘솔에서만 변경할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 정의된 대상이 있는 게재를 위한 콘텐츠 시뮬레이션을 준비하고, 증명을 받을 테스트 프로필을 선택하고, 기존 프로필 데이터를 대체하여 대상 대상자에게 도달하기 전에 콘텐츠 또는 개인화의 오류를 감지하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 메시지 콘텐츠가 정의되면 테스트 프로필에 증명을 전송하여 미리 보고 테스트할 수 있습니다. 개인화된 콘텐츠를 삽입한 경우 테스트 프로필 데이터를 활용하여 이 콘텐츠가 메시지에 어떻게 표시되는지 확인할 수 있습니다.
 

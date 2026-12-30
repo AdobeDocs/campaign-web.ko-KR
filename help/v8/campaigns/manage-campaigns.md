@@ -14,9 +14,9 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1002'
+source-wordcount: '1039'
 ht-degree: 21%
 ---
 # 캠페인 액세스 및 관리 {#manage-campaigns}
@@ -25,6 +25,12 @@ ht-degree: 21%
 >id="acw_campaign_schedule"
 >title="캠페인 일정"
 >abstract="캠페인 일정을 설정하거나 수정합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 캠페인 인벤토리를 탐색 및 필터링하고, 캠페인 대시보드를 사용하고, 템플릿을 통해 캠페인을 삭제, 복제 또는 재사용하여 캠페인을 더 빨리 구성하고 새 캠페인을 설정하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 캠페인에 액세스하고 관리하려면 왼쪽 탐색에서 **[!UICONTROL 캠페인]** 메뉴를 클릭하십시오. 다음 두 가지 탭을 사용할 수 있습니다.
 

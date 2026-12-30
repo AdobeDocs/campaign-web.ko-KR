@@ -8,10 +8,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '423'
-ht-degree: 13%
+source-wordcount: '460'
+ht-degree: 11%
 ---
 # 데이터에 대한 작업 제어 {#action-data}
 
@@ -19,6 +19,12 @@ ht-degree: 13%
 >id="acw_schema_action_data"
 >title="작업 데이터"
 >abstract="스키마의 세부 정보 및 목록 화면에 대해 사용할 수 있는 작업을 구성합니다. 세부 정보 화면을 읽기 전용으로 설정하고 목록에서 작업을 제거하려면 **[!UICONTROL 읽기 전용]**&#x200B;을 활성화합니다. 세부 정보 및 목록 화면에서 삭제 작업을 제거하려면 **[!UICONTROL 삭제 허용 안 함]**&#x200B;을 활성화합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자가 변경할 수 있는 내용을 제어할 수 있도록 [!UICONTROL 읽기 전용]을 사용하도록 설정하고, 삭제 또는 복제를 허용하지 않도록 하고, 목록 및 세부 정보 화면에서 결과를 확인하여 사용자 지정 스키마 레코드에 대한 작업을 제한하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 작업 데이터]** 섹션을 사용하면 개별 폴더에 구성된 [보안 규칙](../get-started/work-with-folders.md)에 관계없이 사용자 지정 스키마 레코드에 사용할 수 있는 작업을 제한할 수 있습니다. 이 제한 사항은 관리자를 포함하여 모든 사용자에 대해 스키마 수준, 모든 폴더에 적용됩니다.
 

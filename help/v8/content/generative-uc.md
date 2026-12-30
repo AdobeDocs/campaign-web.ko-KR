@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1243'
+source-wordcount: '1282'
 ht-degree: 0%
 ---
 # 콘텐츠 생성 사용 사례 {#generative-uc}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [콘텐츠 생성]을 사용하여 기존 캠페인 콘텐츠에서 변형을 만들고, 프롬프트를 통해 생성된 텍스트를 세분화하고, 메시지, 대상, 전체 모양과 테마와 일관된 결과를 유지하면서 유사한 이미지를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >

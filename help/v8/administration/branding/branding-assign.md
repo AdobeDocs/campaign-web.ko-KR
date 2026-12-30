@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '667'
-ht-degree: 13%
+source-wordcount: '701'
+ht-degree: 12%
 ---
 # 브랜드 할당 {#branding-assign}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 메시지를 구성된 브랜드 데이터를 사용하도록 브랜딩을 게재 템플릿에 연결하고, 개별 게재에 브랜드를 할당하고, 브랜딩 트랜잭션 메시지를 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 템플릿에 브랜드 연결 {#linking-a-brand-to-a-template}
 

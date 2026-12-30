@@ -16,9 +16,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '592'
+source-wordcount: '623'
 ht-degree: 4%
 ---
 # [!DNL Campaign] 옵션 구성 {#options}
@@ -32,6 +32,12 @@ ht-degree: 4%
 >id="acw_options_create"
 >title="옵션 만들기"
 >abstract="옵션 만들기"
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 응용 프로그램을 요구 사항에 맞게 조정할 수 있도록 [!DNL Campaign] 기술 옵션에 액세스하고 필터링하고, 사용자 지정 옵션을 만들고, 게재에 대해 보낸 사람 전자 메일 주소를 제한하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 웹에는 애플리케이션을 보다 구체적으로 구성할 수 있는 기술 옵션이 포함되어 있습니다. 이러한 옵션 중 일부는 내장되어 있으며, 다른 옵션은 필요에 따라 수동으로 추가할 수 있습니다.
 

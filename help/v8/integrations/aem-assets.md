@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: d5ef99fa-df0c-4153-bf94-105ad0724167
     internal-label: Integrations
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '490'
+source-wordcount: '518'
 ht-degree: 3%
 ---
 # [!DNL Adobe Experience Manager Assets as a Cloud Service]&#x200B;(으)로 자산 관리{#aem-assets}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!DNL Adobe Experience Manager Assets as a Cloud Service]을(를) 사용하여 자산 관리를 중앙 집중화하고, 파일을 폴더에 업로드하고, 선택한 자산을 이메일 콘텐츠에 삽입하여 크리에이티브 워크플로를 간소화하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## [!DNL Adobe Experience Manager Assets as a Cloud Service] 시작 {#get-started-assets-essentials}
 

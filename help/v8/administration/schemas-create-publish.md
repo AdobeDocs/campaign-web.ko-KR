@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '537'
+source-wordcount: '573'
 ht-degree: 1%
 ---
 # 스키마 만들기 및 게시 {#create-publish}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자 지정 데이터가 데이터베이스와 동기화되어 Adobe Campaign에 연결할 수 있도록 스키마를 만들거나 확장하고, 화면 버전을 정의하고, 탐색 항목으로 스키마 변경 사항을 게시하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 스키마 만들기 및 관리 {#create-schemas}
 

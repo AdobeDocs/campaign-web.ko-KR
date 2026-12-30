@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '764'
+source-wordcount: '802'
 ht-degree: 1%
 ---
 # 구성 요소 목록 {#list-of-components}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보고 차원과 해당 정의를 사용하고, 배달 및 참여를 위해 전자 메일 지표를 적용하고, 연령 기반 세그먼트를 선택하는 방법에 대해 알아보세요. 그러면 동적 보고서에서 수신자 데이터를 필터링할 수 있는 올바른 구성 요소를 선택할 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 두 구성 요소가 호환되지 않으면 셀에 **없음** 값이 표시됩니다.
 

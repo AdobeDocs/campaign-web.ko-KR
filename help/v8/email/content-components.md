@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1517'
-ht-degree: 30%
+source-wordcount: '1556'
+ht-degree: 29%
 ---
 # 콘텐츠 구성 요소 사용 {#content-components}
 
@@ -40,6 +40,12 @@ ht-degree: 30%
 >id="ac_content_components_template"
 >title="콘텐츠 정보"
 >abstract="콘텐츠 구성 요소는 템플릿 레이아웃 제작에 사용할 수 있는 빈 콘텐츠 플레이스홀더입니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 Designer의 전자 메일 구조에 콘텐츠 구성 요소를 추가하고, 컨테이너를 사용하여 별도의 스타일을 적용하고, 받는 사람을 다른 페이지로 안내하는 단추를 구성하여 전자 메일의 각 요소를 사용자 지정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 전자 메일 콘텐츠를 만들 때 **[!UICONTROL 콘텐츠]** 구성 요소를 사용하면 전자 메일에 배치한 후 사용할 수 있는 비어 있는 원시 구성 요소로 전자 메일을 개인화할 수 있습니다.
 

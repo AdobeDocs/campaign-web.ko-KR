@@ -18,10 +18,10 @@ feature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: bc86048e548df4c551cde273c6100c6b5450fc5b
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '846'
-ht-degree: 14%
+source-wordcount: '882'
+ht-degree: 13%
 ---
 # 예약된 일괄 처리를 사용하여 보내기 {#send-using-waves}
 
@@ -34,6 +34,12 @@ ht-degree: 14%
 >id="acw_deliveries_waves_size"
 >title="각 예약된 일괄 처리의 크기 정의"
 >abstract="추가하는 모든 예약된 일괄 처리의 크기를 입력해야 합니다. 숫자 값(각 예약된 일괄 처리의 메시지 수) 또는 백분율(0~100%)을 입력하십시오."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 한 번에 많은 볼륨을 보내는 대신 로드 밸런스를 맞출 수 있도록 같은 크기의 예약된 웨이브를 사용하거나 캘린더를 따라 전자 메일 게재를 일괄 처리로 분할하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 로드 밸런싱을 위해 이메일 게재를 여러 배치로 나눌 수 있습니다. 두 예약된 일괄 처리 수와 전체 게재 대비 배치 수 및 배치 비율을 구성하고 예약된 일괄 처리 간격을 구성합니다.
 

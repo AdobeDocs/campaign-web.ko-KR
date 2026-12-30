@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '718'
-ht-degree: 24%
+source-wordcount: '752'
+ht-degree: 23%
 ---
 # 게재 알림 기준 {#delivery-alerting-criteria}
 
@@ -25,6 +25,12 @@ ht-degree: 24%
 >id="acw_delivery_alerting_criteria"
 >title="게재 경고 기준 대시보드"
 >abstract="Campaign Web 사용자 인터페이스는 대시보드에 추가할 수 있는 사전 정의된 경고 기준(처리량이 낮은 게재, 준비에 실패한 게재 등)을 제공합니다. 필요에 따라 자체 기준을 만들 수도 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 경고 대시보드에서 낮은 처리량이 있거나 준비 실패와 같은 문제에 플래그를 지정할 수 있도록 미리 정의된 경고 기준을 사용하고 고유한 기준을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign 웹 사용자 인터페이스는 처리량이 낮은 게재 또는 준비가 실패한 게재 등 미리 정의된 경고 기준을 제공하여 대시보드에 추가할 수 있습니다. 필요에 따라 자체 기준을 만들 수도 있습니다.
 

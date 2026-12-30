@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '689'
-ht-degree: 26%
+source-wordcount: '722'
+ht-degree: 25%
 ---
 # SMS 채널에 대한 전역 보고서 {#campaign-reports-sms}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign 인스턴스에서 성공적인 메시지, 오류 및 격리를 이해할 수 있도록 채널 수준 SMS 게재 요약을 읽고, 타깃팅된 대상 데이터를 분석하고, 게재 통계를 해석하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 글로벌 보고서는 채널 수준의 트래픽 및 참여 지표에 대한 포괄적인 개요를 사용자에게 제공합니다.
 

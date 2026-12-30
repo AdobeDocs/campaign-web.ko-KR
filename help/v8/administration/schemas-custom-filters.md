@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '451'
-ht-degree: 3%
+source-wordcount: '483'
+ht-degree: 2%
 ---
 # 사용자 정의 필터 추가 {#custom-filters}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자가 레코드를 더 빨리 찾을 수 있도록 스키마 특성을 목록 필터 창의 빠른 액세스 필드로 선택하고 링크 유형 사용자 지정 필터의 값을 제한하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 인벤토리 목록 구성]** > **[!UICONTROL 사용자 지정 필터]** 섹션에서 스키마 목록 보기의 [필터 창](../query/filter.md)에서 **[!UICONTROL 고급 필터]** 규칙 빌더 위에 빠른 액세스 필드로 표시되는 특성을 선택할 수 있습니다.
 

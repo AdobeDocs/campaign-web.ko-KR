@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '71'
-ht-degree: 16%
+source-wordcount: '102'
+ht-degree: 11%
 ---
 # 구독 취소 건수{#unsubscriptions}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 가장 많이 구독 해지된 게재를 찾고 [!UICONTROL 상위 5개 게재] 테이블 및 그래프를 사용하여 게재된 메시지를 구독 해지 링크를 클릭한 수신자와 비교하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 구독 해지]** 보고는 가장 많이 구독 해지된 게재 항목을 식별합니다.
 

@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '531'
+source-wordcount: '564'
 ht-degree: 3%
 ---
 # 스키마 액세스 및 구성 {#access}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign에서 스키마를 검색하고, 개요 및 데이터베이스 레코드를 검사하고, 인터페이스에 스키마 데이터가 표시되는 방식을 사용자 지정할 수 있도록 화면 정의를 여는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 관리]** > **[!UICONTROL 스키마]** 메뉴에서 스키마에 액세스할 수 있습니다.
 

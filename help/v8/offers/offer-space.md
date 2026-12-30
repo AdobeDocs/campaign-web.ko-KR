@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '921'
+source-wordcount: '958'
 ht-degree: 1%
 ---
 # 오퍼 스페이스 만들기 및 관리 {#offer-space}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 연락처에 대한 오퍼 노출 위치와 방법을 제어할 수 있도록 오퍼 공간을 만들거나 수정하고, 콘텐츠 필드와 렌더링 기능을 정의한 다음 배포하고 미리 보는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **오퍼 공간**&#x200B;은(는) 오퍼가 연락처에 노출되는 위치와 방법, 오퍼가 사용하는 채널(이메일, DM, SMS, 인바운드 웹 등), 오퍼가 사용할 수 있는 콘텐츠 필드, 최종 표시 작성 방법을 정의합니다. 단일 환경에는 각 노출 포인트에 대해 하나씩 여러 개의 오퍼 공간이 포함될 수 있습니다.
 

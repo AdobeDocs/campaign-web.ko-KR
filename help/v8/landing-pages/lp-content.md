@@ -17,9 +17,9 @@ feature_v2:
 subfeature_v2:
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1170'
+source-wordcount: '1211'
 ht-degree: 11%
 ---
 # 랜딩 페이지별 콘텐츠 정의 {#lp-content}
@@ -33,6 +33,12 @@ ht-degree: 11%
 >id="acw_landingpages_primarypage"
 >title="기본 페이지의 설정 정의"
 >abstract="사용자가 이메일 또는 웹 사이트 등 랜딩 페이지 링크를 클릭하면 기본 페이지가 바로 표시됩니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 랜딩 페이지에서 [!UICONTROL Form] 구성 요소를 구성하고, 전송 작업 및 확인 메시지를 정의하고, 스타일 설정을 통해 양식 요소를 사용자 지정하여 필요에 맞게 각 랜딩 페이지의 콘텐츠를 디자인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 랜딩 페이지의 모든 페이지 콘텐츠를 편집할 수 있습니다.
 

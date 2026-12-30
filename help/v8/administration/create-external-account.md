@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '213'
-ht-degree: 5%
+source-wordcount: '248'
+ht-degree: 4%
 ---
 # 외부 계정 만들기 {#create-external-account}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 레이블을 선택하고 형식을 선택하여 외부 계정을 만들고, 자격 증명 및 추가 옵션을 구성하고, 연결을 테스트하여 저장하기 전에 설정을 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 새 외부 계정을 만들려면 아래에 설명된 단계를 수행합니다. 특정 구성 설정은 만들고 있는 외부 계정 유형에 따라 다릅니다.
 

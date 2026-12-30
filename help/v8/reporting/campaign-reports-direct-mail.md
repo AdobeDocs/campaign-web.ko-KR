@@ -19,12 +19,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '576'
-ht-degree: 19%
+source-wordcount: '609'
+ht-degree: 18%
 ---
 # 외부 게재 채널용 캠페인 보고서 {#campaign-reports-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 개요 지표, 초기 대상 통계 및 실행 결과를 통해 DM 캠페인 성과를 분석하고, 콜 센터 및 사용자 지정 외부 채널에 대해 동일한 보고서를 다시 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 각 캠페인 보고서는 캠페인의 성공 및 오류를 자세히 설명하는 다양한 위젯으로 나뉩니다. 외부 게재 채널의 경우 아래에 보고서와 지표가 자세히 설명되어 있습니다. [이 페이지](campaign-reports.md)에서 캠페인 보고서에 액세스하는 방법을 알아보세요.
 

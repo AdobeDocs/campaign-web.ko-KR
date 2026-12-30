@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '258'
-ht-degree: 13%
+source-wordcount: '294'
+ht-degree: 11%
 ---
 # 트랜잭션 메시지 정보 {#transactional-messaging}
 
@@ -25,6 +25,12 @@ ht-degree: 13%
 >id="acw_transacmessages"
 >title="트랜잭션 메시지"
 >abstract="트랜잭션 메시지는 트리거 메시지 처리를 위해 설계된 Adobe Campaign의 특수 모듈입니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 정보 시스템의 이벤트를 사용하여 개인화된 메시지를 트리거하는 방법과 트랜잭션 메시지 목록, 템플릿 및 실행 기록을 찾는 위치에 대해 알아보고 주문 확인과 같은 알림을 보낼 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 <!--
 >[!CONTEXTUALHELP]

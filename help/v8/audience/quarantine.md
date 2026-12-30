@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '431'
-ht-degree: 2%
+source-wordcount: '469'
+ht-degree: 1%
 ---
 # 격리 관리 {#quarantines}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 배달 대상에서 잘못된 주소를 제외하는 격리를 사용하는 방법, 주소가 격리로 전송되는 이유, 격리된 전자 메일 주소, 전화 번호 및 장치 토큰을 찾아 보낸 사람의 평판을 보호하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign은 이메일, 푸시 및 SMS 채널에 대한 격리 주소를 관리합니다.
 

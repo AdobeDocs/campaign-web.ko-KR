@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '504'
-ht-degree: 18%
+source-wordcount: '537'
+ht-degree: 17%
 ---
 # 다이렉트 메일 게재 만들기 {#create-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 템플릿을 선택하고, 해당 속성을 입력하고, 추출 파일 콘텐츠를 디자인할 수 있도록 대상을 선택하여 독립 실행형 DM 게재를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 독립형 DM 게재를 만들거나 캠페인 워크플로우 컨텍스트에서 DM 게재를 만들 수 있습니다. 아래 단계에서는 독립 실행형(일회성) DM 게재 절차를 자세히 설명합니다. 캠페인 워크플로우의 컨텍스트에서 작업하는 경우 만들기 단계는 [이 섹션](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow)에 자세히 설명되어 있습니다.
 

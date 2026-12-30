@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '293'
+source-wordcount: '328'
 ht-degree: 1%
 ---
 # 트랜잭션 메시지 확인
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 선택한 채널이 재생되기 전에 개인화를 확인하고 메시지를 경험할 수 있도록 컨텍스트 샘플을 사용하여 트랜잭션 메시지 콘텐츠를 시뮬레이트하고 증명을 보내는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 트랜잭션 메시지를 만드는 동안 또는 만든 후에 데이터 샘플을 사용하여 콘텐츠의 유효성을 검사할 수 있습니다.
 

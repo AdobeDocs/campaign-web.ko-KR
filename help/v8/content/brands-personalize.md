@@ -24,12 +24,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1032'
 ht-degree: 1%
 ---
 # 브랜드 개인화 {#brands-personalize}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:**&#x200B;[!UICONTROL 브랜드 정보]에서 브랜드 정체성을 정의하고, [!UICONTROL 작성 스타일]에서 언어 표준을 설정하고, 이미지 및 색상에 대한 시각적 지침을 지정하여 채널에서 일관되게 콘텐츠를 유지하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 모든 콘텐츠와 채널에서 일관성을 보장하는 포괄적인 브랜드 키트를 만들려면 브랜드 정체성의 다른 측면에 초점을 맞춰 다음 4개의 탭을 구성합니다.
 
@@ -110,7 +116,7 @@ ht-degree: 1%
       <td>제품 기능을 너무 많이 약속하지 마십시오.</td>
     </tr>
     <tr>
-      <td>태그 사용</td>
+      <td>태그라인 사용</td>
       <td>모든 디지털 마케팅 에셋의 로고 아래에 타깃을 놓습니다.</td>
       <td>타깃줄을 수정하거나 번역하지 마십시오.</td>
     </tr>

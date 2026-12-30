@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '113'
-ht-degree: 26%
+source-wordcount: '146'
+ht-degree: 20%
 ---
 # 보고서 내보내기 {#export-reports}
 
@@ -25,6 +25,12 @@ ht-degree: 26%
 >id="acw_reporting_email_exportation"
 >title="보고서 내보내기"
 >abstract="**내보내기** 버튼을 클릭하면 이러한 지표를 PDF 또는 CSV 포맷으로 내보내어 공유하거나 인쇄할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!UICONTROL 내보내기]에서 PDF 또는 CSV 출력을 선택하고, 대상 폴더 및 파일 이름을 선택하고, 보고, 공유 또는 인쇄할 수 있는 보고서 복사본을 저장하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 보고서를 공유, 조작 또는 인쇄할 수 있는 PDF 또는 CSV 형식으로 내보낼 수 있습니다.
 

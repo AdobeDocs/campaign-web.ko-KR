@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '370'
+source-wordcount: '403'
 ht-degree: 1%
 ---
 # 워크플로 이벤트 변수 {#event-variables}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 워크플로우 스크립팅 개체 및 이벤트 변수를 사용한 다음 표현식 편집기에서 이를 사용하여 이전 활동, 빌드 조건 또는 계산 파일 이름에서 데이터를 검색하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 일부 워크플로우 활동을 사용하면 표현식 편집기에서 스크립트를 편집하여 이전 활동에서 데이터 검색, 조건 작성 또는 이벤트 변수를 기반으로 파일 이름 계산과 같은 특정 작업을 수행할 수 있습니다.
 

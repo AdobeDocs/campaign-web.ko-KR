@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Reporting
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b4c02b038a1cb398f61d30a601b0df61f23f0432
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '569'
-ht-degree: 97%
+source-wordcount: '602'
+ht-degree: 92%
 ---
 # Campaign Standard에서 Campaign v8로의 전환 {#acs-to-ac}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign Standard에서 Adobe Campaign Managed Cloud Services v8로 전환할 때의 이점을 평가하고 웹 인터페이스 기능을 사용하며 전환을 지원하는 기능을 적용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이제 Adobe Campaign Standard 사용자가 Adobe Campaign Managed Cloud Services v8로 전환할 수 있습니다. 이러한 전환은 다음과 같은 여러 가지 이점을 제공합니다.
 

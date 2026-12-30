@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '359'
+source-wordcount: '390'
 ht-degree: 0%
 ---
 # 구독자 관리 {#manage-subscribers}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 기존 구독 서비스에 프로필을 추가하고 확인 메시지를 보낸 다음 구독자를 수동 또는 자동으로 제거하여 구독자 목록을 정확하게 유지하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 [서비스를 만든](manage-services.md#create-service)후에는 구독자를 추가하고, 수신자의 구독을 취소하며, 해당 서비스의 구독자에게 메시지를 보낼 수 있습니다.
 

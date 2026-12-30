@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '158'
+source-wordcount: '197'
 ht-degree: 2%
 ---
 # 지표 추적{#tracking-indicators}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 준비 중 추적을 사용하도록 설정한 다음 게재 지표 및 열기, 클릭, 구독 취소 및 스팸 선언을 포함한 상위 5개 게재 그래프를 통해 수신자 동작을 검토하여 고객이 전자 메일에 어떻게 반응하는지 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 추적 표시기]** 보고서에는 전자 메일 메시지를 받은 후 추적 동작에 대한 주요 지표가 포함되어 있습니다.
 

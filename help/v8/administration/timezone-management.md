@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '374'
+source-wordcount: '411'
 ht-degree: 3%
 ---
 # 표준 시간대 관리 {#timezone-management}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 브라우저, 연산자, 서버 및 워크플로 시간대를 해석하고, 예제를 통해 표시된 타임스탬프를 비교하고, 이러한 차이가 미치는 영향을 평가하여 인터페이스 간에 날짜와 시간을 올바르게 읽는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web UI는 사용자 웹 브라우저의 **로컬 시간대**&#x200B;에 따라 모든 날짜 및 시간 값을 표시합니다. 이 동작으로 인해 웹 UI와 클라이언트 콘솔 간의 타임스탬프를 비교할 때 차이가 발생할 수 있습니다.
 

@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1660'
-ht-degree: 25%
+source-wordcount: '1699'
+ht-degree: 24%
 ---
 # 랜딩 페이지 만들기 및 게시 {#create-lp}
 
@@ -33,6 +33,12 @@ ht-degree: 25%
 >id="acw_landingpages_menu"
 >title="랜딩 페이지 만들기 및 관리"
 >abstract="Adobe Campaign을 사용하면 기본 제공된 템플릿을 기반으로 확보, 구독/구독 취소 및 차단 목록 사용 사례를 관리할 수 있는 온라인 웹 페이지로 이동하는 랜딩 페이지를 생성, 디자인 및 공유할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 랜딩 페이지 인벤토리에 액세스하고, [!DNL Adobe Campaign]에서 사용 가능한 템플릿에서 페이지를 만들고, captcha 보호를 구성한 다음 테스트 및 게시하여 게재에서 양식에 대한 링크를 삽입하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign 웹 사용자 인터페이스를 사용하면 랜딩 페이지를 만들고 디자인하고 게시할 수 있습니다. 게시 후 게재에 양식에 대한 링크를 삽입할 수 있습니다. 수신자가 해당 링크를 클릭하면 해당 랜딩 페이지로 이동합니다.
 

@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '319'
-ht-degree: 5%
+source-wordcount: '355'
+ht-degree: 4%
 ---
 # 오퍼 환경 설정 검토 {#offer-environment}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 오퍼 환경에 액세스하고 새 환경을 만들고 속성, 자격, 오퍼 가중치 및 보안 설정을 구성하여 오퍼 카탈로그를 구성하고 오퍼 배포 방법을 제어할 수 있는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **오퍼 환경**&#x200B;은(는) 오퍼 카탈로그 및 관련 오퍼 공간을 구성하는 컨테이너입니다. 환경에는 두 가지 유형이 있습니다.
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 35%
+source-wordcount: '416'
+ht-degree: 32%
 ---
 # 테스트 {#test}
 
@@ -30,6 +30,12 @@ ht-degree: 35%
 >id="acw_orchestration_test_conditions"
 >title="조건"
 >abstract="**테스트** 활동에는 여러 개의 출력 전환이 있을 수 있습니다. 워크플로 실행 중에 각 조건은 그 중 하나가 충족될 때까지 순차적으로 테스트됩니다. 어떤 조건도 충족되지 않으면 워크플로는 **[!UICONTROL 기본 조건]** 경로를 따라 계속됩니다. 기본 조건이 활성화되어 있지 않으면 워크플로는 이 지점에서 멈춥니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 테스트 활동을 사용하여 조건부 워크플로 전환을 구성하고, 이벤트 변수 또는 함수를 사용하여 식을 정의하고, 타깃팅된 프로필 수에 따라 분기 예제를 따르는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **테스트** 활동은 **플로우 제어** 활동입니다. 이를 통해 지정된 조건에 따라 전환을 활성화할 수 있습니다.
 

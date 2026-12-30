@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '682'
 ht-degree: 1%
 ---
 # 감사 추적 {#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign Web User Interface에서 [!UICONTROL 감사 추적]을 사용하여 기록된 엔터티 변경 사항 및 수정 기록을 검토하여 각 작업을 수행한 사람과 시기를 확인하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 웹 사용자 인터페이스에서 **[!UICONTROL 감사 추적]** 기능은 사용자가 인스턴스 내의 중요한 엔터티(일반적으로 인스턴스의 원활한 작업에 상당한 영향을 주는 엔터티)에 대한 모든 수정 사항을 완전히 볼 수 있도록 합니다.
 

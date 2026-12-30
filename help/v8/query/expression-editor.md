@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2205'
+source-wordcount: '2246'
 ht-degree: 36%
 ---
 # 표현식 편집 {#expression}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자 지정 쿼리 조건에서 식 편집기를 열고, 데이터베이스 특성 및 값을 사용하여 식을 작성하고, 계산 및 데이터 조작을 위해 도우미 함수를 사용하는 방법에 대해 알아봅니다. 이렇게 하면 특정 쿼리를 수행하기 위해 고급 규칙을 작성할 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 표현식을 편집하려면 수동으로 조건을 입력하여 규칙을 형성해야 합니다. 이 모드에서는 날짜, 문자열, 숫자 필드 및 정렬과 같은 특정 쿼리를 수행하는 데 사용되는 값을 조작할 수 있는 고급 함수를 사용할 수 있습니다.
 
@@ -261,7 +267,7 @@ ht-degree: 36%
 <td>MonthsOld(&lt;날짜&gt;)</td>
 </tr>
 <tr>
-<td><strong>가장 오래된</strong></td>
+<td><strong>오래된 순</strong></td>
 <td>범위에서 가장 오래된 날짜 반환</td>
 <td>Oldest(&lt;날짜, 날짜&gt;)</td>
 </tr>

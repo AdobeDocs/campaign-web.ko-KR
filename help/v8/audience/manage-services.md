@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1130'
-ht-degree: 28%
+source-wordcount: '1164'
+ht-degree: 27%
 ---
 # 구독 서비스 만들기 및 관리 {#manage-services}
 
@@ -22,6 +22,12 @@ ht-degree: 28%
 >id="acw_subscriptions_list"
 >title="서비스 만들기 및 관리"
 >abstract="Adobe Campaign을 사용하면 뉴스레터와 같은 서비스를 생성 및 모니터링하고 이러한 서비스에 대한 구독 또는 구독 취소를 확인할 수 있습니다. 구독은 이메일 및 SMS 게재에만 적용됩니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 구독 서비스에 액세스하고, 전자 메일 또는 SMS용 서비스를 만들고, 확인 메시지를 설정하여 뉴스레터 및 경고에 대한 구독 및 구독 취소를 모니터링하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 웹을 사용하여 뉴스레터와 같은 서비스를 관리 및 생성하고, 이러한 서비스의 구독 또는 구독 취소를 확인하십시오.
 

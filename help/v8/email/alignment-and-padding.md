@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '204'
-ht-degree: 35%
+source-wordcount: '244'
+ht-degree: 29%
 ---
 # 수직 정렬 및 패딩 조정 {#alignment-and-padding}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 Designer의 전자 메일 구조 내에서 열을 선택하고 세로 맞춤을 조정하고 [!UICONTROL 스타일] 탭에서 위쪽, 왼쪽 및 오른쪽 패딩을 설정하여 각 열에 있는 내용을 제어하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 예에서는 3개의 열로 구성된 구조 구성 요소 내에서 패딩 및 수직 정렬을 조정합니다.
 

@@ -27,9 +27,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1096'
+source-wordcount: '1133'
 ht-degree: 14%
 ---
 # 콘텐츠 템플릿으로 작업하기 {#content-templates}
@@ -38,6 +38,12 @@ ht-degree: 14%
 >id="acw_contenttemplate_menu"
 >title="콘텐츠 템플릿"
 >abstract="디자인 프로세스를 가속화하고 개선하기 위해 독립 실행형 이메일 템플릿을 만들어 Adobe Campaign에서 사용자 정의 콘텐츠를 쉽게 재사용할 수 있습니다. 이러한 콘텐츠 템플릿은 기본 제공 또는 사용자 정의 템플릿을 기반으로 처음부터 디자인하거나, 기존 콘텐츠에서 생성하거나, 콘텐츠 템플릿 편집기에서 가져올 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 마케팅 사용자가 자신의 이메일 내에서 디자인을 재사용하고 조정할 수 있도록 콘텐츠 템플릿에 액세스하고, 처음부터 또는 기존 이메일 콘텐츠에서 콘텐츠를 만들고, 수정, 삭제 또는 복제하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 디자인 프로세스를 가속화하고 개선하기 위해 독립 실행형 템플릿을 만들어 [!DNL Adobe Campaign]에서 사용자 지정 콘텐츠를 쉽게 재사용할 수 있습니다. 이러한 콘텐츠 템플릿은 기본 제공 또는 사용자 지정 템플릿을 기반으로 처음부터 디자인되거나, 기존 콘텐츠에서 만들어지거나, 콘텐츠 템플릿 편집기에서 가져올 수 있습니다.
 

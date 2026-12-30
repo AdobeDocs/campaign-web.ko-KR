@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2481'
-ht-degree: 38%
+source-wordcount: '2514'
+ht-degree: 37%
 ---
 # 이메일 게재 보고서 {#email-report}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보고 대시보드에서 각 메시지가 수행되는 방식을 이해할 수 있도록 전자 메일 게재 요약을 읽고, 지정된 기간 동안 게재 처리량을 분석하고, 브로드캐스트 통계를 해석하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **전자 메일 게재 보고서**&#x200B;는 전자 메일 채널과 관련된 포괄적인 통찰력과 데이터를 제공합니다. 개별 게재의 성과, 효율성 및 결과에 대해 자세한 정보와 함께 포괄적인 개요를 제공합니다.
 

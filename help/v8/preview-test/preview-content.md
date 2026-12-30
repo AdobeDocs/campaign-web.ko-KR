@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 1%
+source-wordcount: '401'
+ht-degree: 0%
 ---
 # 메시지 콘텐츠 미리보기 {#preview-content}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!UICONTROL 콘텐츠 시뮬레이션]에서 프로필, 테스트 프로필 또는 구독자를 푸시하고, 개인화된 게재 미리 보기를 검토하고, 전자 메일 메시지를 보내기 전에 콘텐츠를 확인할 수 있도록 데스크톱 또는 모바일 표시를 조정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 [!DNL Campaign] 콘텐츠 시뮬레이션 기능을 사용하여 메시지를 보내기 전에 메시지 콘텐츠를 미리 봅니다. 이 기능을 사용하면 개인화를 제어하고 메시지가 수신자에게 표시되는 방식을 확인할 수 있습니다.
 

@@ -15,12 +15,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '517'
+source-wordcount: '554'
 ht-degree: 2%
 ---
 # 프로필 차원 만들기{#creating-a-custom-profile-dimension}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자 지정 필드로 받는 사람 및 게재 로그 스키마를 확장하고 해당 필드를 보고 차원에 연결하고 차원을 사용하여 사용자 프로필 데이터로 동적 보고서를 분류하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 수신자 스키마 확장 중에 생성된 프로필 데이터를 기반으로 보고서를 만들고 관리할 수도 있습니다.
 

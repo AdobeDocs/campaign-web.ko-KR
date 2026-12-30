@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '583'
+source-wordcount: '618'
 ht-degree: 5%
 ---
 # 워크플로 시작 및 모니터링 {#start-monitor}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 캔버스에서 워크플로우를 시작하고, 전환으로 전달되는 데이터를 검사하고, 활동 실행 표시기를 모니터링한 다음, 로그, 작업 및 실행 명령을 검사하여 워크플로우가 실행되는 방식을 따르는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 워크플로우를 만들고 캔버스에서 수행할 작업을 디자인하면 워크플로우를 시작하고 실행 방법을 모니터링할 수 있습니다.
 

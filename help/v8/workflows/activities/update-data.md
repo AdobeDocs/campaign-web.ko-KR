@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '480'
-ht-degree: 11%
+source-wordcount: '516'
+ht-degree: 10%
 ---
 # 데이터 업데이트 {#update-data}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터베이스의 데이터에 대한 대량 업데이트를 수행할 수 있도록 작업 유형을 선택하고, 대상 레코드를 식별하고, 필드 및 조건을 정의한 다음 중복 관리를 위한 고급 옵션을 검토하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **데이터 업데이트** 활동은 **데이터 관리** 활동입니다. 데이터베이스의 필드에 대한 대량 업데이트를 수행할 수 있습니다. 데이터 업데이트를 사용자 지정할 수 있는 몇 가지 옵션이 있습니다.
 

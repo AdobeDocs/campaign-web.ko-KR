@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 18%
+source-wordcount: '1367'
+ht-degree: 17%
 ---
 # 트랜잭션 메시지 만들기
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 트랜잭션 메시지 템플릿을 만들고, 이벤트 형식에 연결된 메시지를 만들고, 이벤트가 트리거될 때 개인화된 메시지가 자동으로 전송되도록 오퍼를 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 트랜잭션 메시지에서 이벤트는 개인화된 메시지 전송을 트리거합니다. 이를 활성화하려면 각 이벤트 유형에 대한 메시지 템플릿을 만듭니다. 이러한 템플릿에는 트랜잭션 메시지를 개인화하는 데 필요한 모든 정보가 포함되어 있습니다.
 

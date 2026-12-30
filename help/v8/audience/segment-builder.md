@@ -3,12 +3,18 @@ audience: end-user
 title: Campaign 규칙 빌더로 대상자 빌드
 description: 규칙 빌더로 작업하는 방법을 알아봅니다.
 exl-id: 167ad4ce-3760-413c-9949-9649245766e3
-source-git-commit: 8de6db4dc4aa20cfb72a9e9c997f4348fccb2c39
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '624'
-ht-degree: 24%
+source-wordcount: '658'
+ht-degree: 23%
 ---
 # 규칙 빌더를 사용하여 작업 {#segment-builder}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 규칙 빌더 팔레트, 캔버스 및 규칙 속성 창을 사용하여 데이터베이스 데이터를 필터링하고 게재를 대상으로 하는 모집단을 정의하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 규칙 빌더를 사용하면 데이터베이스에 포함된 데이터를 필터링하여 게재 대상의 모집단을 정의할 수 있습니다. **[!UICONTROL 대상자 작성]** 활동을 사용하는 워크플로우에서 대상자를 만들거나 게재를 만들 때 직접 작성하여 일회성 대상자를 만드는 데 사용합니다.
 

@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '213'
-ht-degree: 5%
+source-wordcount: '249'
+ht-degree: 4%
 ---
 # Adobe 솔루션 통합 외부 계정 {#integration-external-account}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe ID을 사용하여 Adobe Campaign 콘솔에 연결할 수 있도록 IMS 연결 설정, 클라이언트 자격 증명 및 조직 세부 정보를 정의하여 Adobe Experience Cloud 외부 계정을 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 선택한 Adobe 솔루션 통합 외부 계정의 유형에 따라 아래 단계에 따라 Adobe 서비스와의 원활한 통합을 위해 연결 및 계정 설정을 구성합니다.
 

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '545'
-ht-degree: 23%
+source-wordcount: '579'
+ht-degree: 22%
 ---
 # 푸시 채널에 대한 캠페인 보고서 {#campaign-reports-push-channel}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 요약 지표, 초기 대상 통계 및 실행 통계를 사용하여 푸시 캠페인 성과를 분석하여 성공적인 메시지, 오류 및 새로운 격리 상태를 한눈에 볼 수 있는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 각 캠페인 보고서는 캠페인의 성공 및 오류를 자세히 설명하는 다양한 위젯으로 나뉩니다. 푸시 채널의 경우 아래에 보고서와 지표가 자세히 설명되어 있습니다. [이 페이지](campaign-reports.md)에서 캠페인 보고서에 액세스하는 방법을 알아보세요.
 

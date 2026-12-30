@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1653'
-ht-degree: 37%
+source-wordcount: '1688'
+ht-degree: 36%
 ---
 # 푸시 게재 디자인 {#content-push}
 
@@ -27,6 +27,12 @@ ht-degree: 37%
 >id="acw_deliveries_push_ios_content"
 >title="iOS 콘텐츠 푸시"
 >abstract="iOS 디바이스에 대한 푸시 알림 내용을 정의합니다. 메시지 작성을 시작하려면 **콘텐츠 편집** 버튼을 클릭합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Android 또는 iOS에 대한 푸시 알림의 콘텐츠를 정의하고 메시지를 수신자의 장치에 맞게 조정할 수 있도록 각 플랫폼에 대한 고급 설정을 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 알림 콘텐츠 정의 {#push-message}
 

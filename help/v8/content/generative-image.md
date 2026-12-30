@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1255'
+source-wordcount: '1294'
 ht-degree: 2%
 ---
 # 이미지 생성 {#generative-image}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign 웹에서 전자 메일 및 랜딩 페이지에 대한 AI 이미지 생성을 구성하고, 변형 및 브랜드 정렬을 검토하고, 푸시 알림용 이미지를 생성하여 대상자와 공감하는 온-브랜드 비주얼을 생성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

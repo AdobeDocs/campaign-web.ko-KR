@@ -25,13 +25,19 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '594'
+source-wordcount: '629'
 ht-degree: 3%
 ---
 
 # LINE 메시지 보내기 {#send-line}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** LINE 게재를 만들고 대상을 선택하고 텍스트, 이미지 또는 비디오 콘텐츠를 정의하고 예약 및 보내는 방법을 배웁니다. 그러면 올바른 메시지로 LINE 구독자에게 연락할 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 텍스트, 이미지 또는 비디오 콘텐츠를 사용하여 LINE 메시지를 만들어 구독자에게 보낼 수 있습니다. LINE 게재를 독립 실행형 게재로 생성하거나 워크플로우에 추가할 수 있습니다.
 

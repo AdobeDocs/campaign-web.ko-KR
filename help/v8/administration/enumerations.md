@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '646'
-ht-degree: 25%
+source-wordcount: '679'
+ht-degree: 24%
 ---
 # 열거 관리 {#enumerations}
 
@@ -37,6 +37,12 @@ ht-degree: 25%
 >id="acw_enumerations_values"
 >title="열거 값 목록"
 >abstract="열거에 값을 추가하려면 **[!UICONTROL 값 추가]** 버튼을 클릭한 다음 필요에 따라 구성합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 열거형을 사용하여 Adobe Campaign의 필드 값을 표준화하고, 올바른 형식의 열거형을 만들고, 사전 정의된 값을 추가하여 데이터 입력 및 쿼리에 도움을 주는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 열거형이란 무엇입니까? {#about}
 

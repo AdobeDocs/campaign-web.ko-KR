@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '389'
-ht-degree: 42%
+source-wordcount: '422'
+ht-degree: 40%
 ---
 # 글로벌 보고서 시작하기 {#global-report-gs}
 
@@ -30,6 +30,12 @@ ht-degree: 42%
 >id="acw_campaign_reporting_global_report"
 >title="글로벌 보고서"
 >abstract="글로벌 보고서는 캠페인 성과를 분석하는 강력하고 효율적인 방법을 제공합니다. 이들 보고서는 캠페인 내 각 채널에 대한 주요 트래픽 및 참여 지표에 대한 통합 보기를 제공합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!UICONTROL 보고서]에서 대시보드에 액세스하고 통합된 채널 지표를 검토한 다음 시간 범위, 폴더 또는 쿼리 규칙별로 보고 데이터를 필터링하여 중요한 사항에 대한 분석에 집중하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **글로벌 보고서**&#x200B;는 Campaign 인스턴스 내의 각 채널에 대한 트래픽 및 참여 지표에 대한 통합된 전체 요약을 제공하는 효과적인 도구 역할을 합니다. 이러한 보고서는 다양한 위젯으로 구성되어 있으며, 각 위젯은 캠페인 또는 게재 성과에 대한 고유한 관점을 제공합니다.
 

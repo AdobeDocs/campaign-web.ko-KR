@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1057'
+source-wordcount: '1094'
 ht-degree: 2%
 ---
 # 오퍼 만들기 및 게시 {#create-offer}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 수신자에게 관련 제안을 제공할 수 있도록 오퍼 카탈로그에 액세스하고, 해당 자격 및 콘텐츠를 사용하여 오퍼를 만들고, 오퍼를 미리 보고, 승인하고, 배포하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **오퍼**&#x200B;는 자체 자격 기간, 대상 필터, 가중치 및 콘텐츠를 가진 개별 제안입니다. 오퍼는 **카테고리**&#x200B;를 통해 오퍼 카탈로그에 구성되어 있으며 **오퍼 공간**&#x200B;을 통해 수신자에게 제공됩니다.
 

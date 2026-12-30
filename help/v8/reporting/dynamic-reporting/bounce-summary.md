@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '290'
-ht-degree: 8%
+source-wordcount: '324'
+ht-degree: 7%
 ---
 # 이탈 요약{#bounce-summary}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보낸 캠페인의 게재 오류를 조사할 수 있도록 격리가 가장 많은 5개의 게재를 찾고, 반송 이유를 해석하고, 받는 사람 도메인별로 게재 문제를 분석하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 보고서에는 반송 자동 처리뿐만 아니라 게재 중에 발생한 전체 하드 및 소프트 오류에 대해 자세히 설명되어 있습니다.
 

@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1500'
+source-wordcount: '1533'
 ht-degree: 24%
 ---
 # 비즈니스 규칙 작업 (유형화) {#typologies}
@@ -34,6 +34,12 @@ ht-degree: 24%
 >id="acw_business_rules_typology_rules_type"
 >title="필터링"
 >abstract=" 사용 가능한 유형 규칙에는 두 가지가 있습니다. <br/><br/>**제어** 규칙은 문자 표시, SMS 길이, 주소 형식 또는 URL 단축과 같이 메시지 품질과 유효성을 전송 전에 보장하는 규칙입니다. <br/><br/>**필터링** 규칙은 연령, 지역, 국가 또는 전화번호와 같은 특정 기준에 따라 타깃 대상자 세그먼트를 제외합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 비즈니스 규칙을 그룹화하고, 유형화 및 유형화 규칙을 만들고, 메시지에 적용하여 게재 전송을 제어하고, 필터링하고, 모니터링하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 유형화 기본 정보
 

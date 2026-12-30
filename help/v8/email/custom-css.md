@@ -36,9 +36,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '692'
+source-wordcount: '735'
 ht-degree: 10%
 ---
 # 이메일 콘텐츠에 사용자 정의 CSS 추가 {#email-metadata}
@@ -47,6 +47,12 @@ ht-degree: 10%
 >id="ac_edition_css"
 >title="자체 CSS 입력"
 >abstract="콘텐츠의 모양을 보다 유연하게 제어하려면 이메일 디자이너 내에서 사용자 정의 CSS를 직접 추가하여 고급 및 특정 스타일을 적용할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 Designer에서 전자 메일 콘텐츠에 대한 사용자 지정 CSS를 정의하는 방법에 대해 알아보고, CSS가 유효한지 확인하고, 전자 메일에 고급 및 특정 스타일을 적용할 수 있도록 전역 스타일이 HTML에 삽입되는 방법을 이해합니다.
+
+>[!ENDSHADEBOX]
 
 전자 메일을 디자인할 때 [전자 메일 Designer](get-started-email-designer.md) 내에서 직접 사용자 지정 CSS를 추가할 수 있습니다. 이 기능을 사용하면 고급 및 특정 스타일을 적용하여 콘텐츠의 유연성을 높이고 외관을 제어할 수 있습니다.
 

@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '449'
-ht-degree: 5%
+source-wordcount: '485'
+ht-degree: 4%
 ---
 # 오퍼 스키마에 편집 가능한 목록 추가 {#offer-editable-list}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!DNL nms:offer] 스키마에 컬렉션 링크 필드를 추가하고 편집 가능한 목록을 구성한 다음 오퍼에서 사용하는 방법을 알아봅니다. 그러면 오퍼 세부 정보 화면에서 직접 관련 레코드를 관리할 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 오퍼에 연결된 세그먼트 집합과 같은 사용자 지정 컬렉션 링크로 [스키마](../administration/schemas.md)를 확장하면 오퍼의 **[!UICONTROL 사용자 지정 옵션]** 섹션에서 바로 편집 가능한 목록으로 표시할 수 있습니다.  [!DNL nms:offer] 별도의 화면을 통해 관련 레코드를 관리하는 대신, 컬렉션이 오퍼 세부 정보의 목록으로 렌더링되며 전용 대화 상자를 통해 인라인으로 새 관련 레코드를 만들 수 있습니다.
 

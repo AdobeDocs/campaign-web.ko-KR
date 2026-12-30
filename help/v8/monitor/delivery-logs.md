@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '456'
-ht-degree: 54%
+source-wordcount: '489'
+ht-degree: 50%
 ---
 # 게재 로그 모니터링 {#delivery-logs}
 
@@ -22,6 +22,12 @@ ht-degree: 54%
 >id="acw_deliveries_email_preparation_logs"
 >title="게재 로그"
 >abstract="게재 로그에는 전송 세부 정보가 표시됩니다. 여기에는 전송 세부 정보와 제외된 대상 및 그 이유와 함께 열람 및 클릭 등의 추적 정보가 표시됩니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전송 후 경고, 오류 및 상태를 확인할 수 있도록 게재 로그, 제외 및 그 원인, 추적된 URL 및 게재 대시보드의 추적 데이터에 액세스하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재가 준비되고 **보내기** 단추를 클릭하면 게재 로그를 찾아 경고, 오류, 상태, 제외 및 추적 데이터를 확인합니다. 메시지 대시보드에서 로그에 직접 액세스할 수 있습니다. 여기에는 전송 세부 정보와 제외된 대상 및 그 이유와 함께 열람 및 클릭 등의 추적 정보가 표시됩니다.
 
@@ -50,13 +56,13 @@ ht-degree: 54%
 * 노란색 아이콘은 중요하지 않은 처리 오류를 나타냅니다.
 * 빨간색 아이콘은 게재 전송을 방해하는 심각한 오류를 나타냅니다. 게재를 보내려면 중대 오류를 수정해야 합니다.
 
-![&#x200B; 유효성 검사 단계, 경고 및 오류를 표시하는 로그 탭과 메시지 유형을 나타내는 컬러 아이콘](assets/logs.png){zoomable="yes"}
+![ 유효성 검사 단계, 경고 및 오류를 표시하는 로그 탭과 메시지 유형을 나타내는 컬러 아이콘](assets/logs.png){zoomable="yes"}
 
 ## 게재 {#deliveries-tab}
 
 **전송 로그** 탭에는 이 게재의 모든 발생 내역이 표시됩니다. 보낸 메시지 및 상태 목록이 여기에 저장됩니다. 여기에서 각 수신자에 대한 게재 상태를 볼 수 있습니다.
 
-보낸 메시지의 기록 및 상태를 표시하는 ![&#x200B; 게재 탭.](assets/logs2.png){zoomable="yes"}
+보낸 메시지의 기록 및 상태를 표시하는 ![ 게재 탭.](assets/logs2.png){zoomable="yes"}
 
 ## 제외 {#exclusion-tab}
 

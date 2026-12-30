@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/6CerJ1hOBDDc3gAN-AQFuxkiBpbcxH-2YLPAXaB
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
-source-git-commit: 1c4cdd5164d0cf572e9b88881bbe240b06308866
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '528'
-ht-degree: 50%
+source-wordcount: '566'
+ht-degree: 46%
 ---
 # 대상자 빌드 {#build-audience}
 
@@ -18,6 +18,12 @@ ht-degree: 50%
 >id="acw_orchestration_build_audience"
 >title="대상자 빌드 활동"
 >abstract="**대상자 빌드** 활동을 통해 워크플로에 참여할 대상자를 정의할 수 있습니다. 워크플로 컨텍스트에서 메시지를 전송할 때 메시지 대상자는 채널 활동에서 정의되지 않고 **대상자 빌드** 활동에서 정의됩니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 빌드 대상으로 워크플로우에 들어가는 모집단을 정의하고 기존 대상 또는 쿼리 기반 선택을 선택하고 대상을 채널 게재와 결합하여 올바른 프로필에 도달하는 예제를 검토하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **대상자 빌드** 활동은 **타겟팅** 활동입니다. 이 활동을 통해 워크플로에 참여할 대상자를 정의할 수 있습니다. 워크플로 컨텍스트에서 메시지를 전송할 때 메시지 대상자는 채널 활동에서 정의되지 않고 **대상자 빌드** 활동에서 정의됩니다.
 

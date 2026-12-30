@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '377'
-ht-degree: 24%
+source-wordcount: '410'
+ht-degree: 22%
 ---
 # 캠페인 보고서 시작하기 {#campaign-reports}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!UICONTROL 캠페인]에서 캠페인 대시보드를 열고 채널별로 보고 데이터를 탐색한 다음 선택한 게재, 시간 범위, 폴더 또는 쿼리 규칙별로 결과를 필터링하여 분석에 집중하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **캠페인 보고서**&#x200B;는 다양한 게재와 관련된 모든 정보를 통합하여 **캠페인**&#x200B;에 대한 포괄적인 개요를 제공합니다. 이러한 보고서는 성공률, 대상 참여 및 기타 주요 지표를 포함하여 채널당 각 게재의 성능에 대한 자세한 분석을 제공합니다. 캠페인의 전반적인 효과와 영향을 평가하는 데 도움이 됩니다.
 

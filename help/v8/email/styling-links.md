@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 43%
+source-wordcount: '209'
+ht-degree: 35%
 ---
 # 링크 스타일 정의 {#styling-links}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 Designer 텍스트 구성 요소에서 링크를 선택하고 밑줄 및 대상 동작을 구성하며 링크를 원하는 대로 표시하고 열 수 있도록 [!UICONTROL 스타일] 탭에서 색상을 변경하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이메일 디자이너에서 링크에 밑줄을 긋고 해당 색상과 대상을 선택할 수 있습니다.
 

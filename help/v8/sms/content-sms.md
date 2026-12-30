@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '278'
-ht-degree: 50%
+source-wordcount: '308'
+ht-degree: 45%
 ---
 # SMS 게재 디자인 {#design-sms}
 
@@ -30,6 +30,12 @@ ht-degree: 50%
 >id="acw_deliveries_sms_msg"
 >title="SMS 메시지 내용"
 >abstract="SMS의 내용을 정의합니다. 메시지를 작성하려면 **메시지** 필드를 클릭하고 메시지 내용을 입력합니다. 표현식 편집기를 사용하여 개인화된 데이터와 동적 콘텐츠를 추가합니다. 발신자 이름을 사용자 정의할 수도 있습니다. 기본적으로 모든 SMS 게재에 대해 추적이 활성화되어 있으므로 수신자가 링크를 클릭하는 시점을 측정할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보낸 사람 이름을 사용자 지정하고, 개인 맞춤화된 메시지 콘텐츠를 작성하고, 추적 설정을 검토하여 SMS를 시뮬레이션하고 전송할 준비가 된 상태로 저장하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 SMS 게재 콘텐츠를 디자인하려면 다음 단계를 따르십시오.
 

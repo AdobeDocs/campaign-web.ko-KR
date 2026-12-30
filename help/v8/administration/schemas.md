@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '307'
-ht-degree: 21%
+source-wordcount: '342'
+ht-degree: 19%
 ---
 # 스키마 정보 {#schemas}
 
@@ -30,6 +30,12 @@ ht-degree: 21%
 >id="acw_schema"
 >title="스키마"
 >abstract="Adobe Campaign은 XML 기반 스키마를 사용하여 애플리케이션 내 데이터의 물리적, 논리적 구조를 정의합니다. 이 화면에서는 웹 사용자 인터페이스에서 기존 스키마를 모두 보고, 스키마 세부 정보에 액세스하며, 사용자 정의 양식을 구성하고, 스키마를 직접 만들거나 확장할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 응용 프로그램 데이터가 저장되는 방법을 확인할 수 있도록 SQL 테이블 구조 및 XML 데이터 구조를 정의하고 데이터 개체 간의 관계를 설명하는 [!DNL Adobe Campaign] 스키마를 읽고 해석하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!DNL Adobe Campaign]**&#x200B;의 경우 XML 기반 스키마를 사용하여 애플리케이션 내 데이터의 물리적, 논리적 구조를 정의합니다. 스키마는 다음을 정의하는 데이터베이스 테이블에 연결된 XML 문서입니다.
 
@@ -60,4 +66,4 @@ Adobe Campaign의 각 엔티티에는 전용 스키마가 있어 데이터 일�
 >
 >스키마를 관리하려면 관리자 권한이 있어야 합니다.
 
-스키마에 대한 자세한 내용은 [Campaign 콘솔 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/shemas-forms/schemas){target="_blank"}를 참조하세요.
+스키마에 대한 자세한 내용은 [Campaign 콘솔 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/shemas-forms/schemas){target="_blank"}를 참조하세요.

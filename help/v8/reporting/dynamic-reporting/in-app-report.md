@@ -13,12 +13,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '297'
-ht-degree: 2%
+source-wordcount: '335'
+ht-degree: 1%
 ---
 # 인앱 보고서{#in-app-report}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!UICONTROL 메시지 유형]을(를) 사용하여 인앱 게재를 격리하고, 참여 요약을 검토하고, 일일, 모바일 앱 또는 개별 게재별로 클릭 및 취소를 분석하여 인앱 메시지의 성공 여부를 측정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!CAUTION]
 >

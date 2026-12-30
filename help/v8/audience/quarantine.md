@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '431'
-ht-degree: 2%
+source-wordcount: '469'
+ht-degree: 1%
 ---
 # 격리 관리 {#quarantines}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 배달 대상에서 잘못된 주소를 제외하는 격리를 사용하는 방법, 주소가 격리로 전송되는 이유, 격리된 전자 메일 주소, 전화 번호 및 장치 토큰을 찾아 보낸 사람의 평판을 보호하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign은 이메일, 푸시 및 SMS 채널에 대한 격리 주소를 관리합니다.
 
@@ -39,7 +45,7 @@ Adobe Campaign에서 주소가 격리되면 게재 분석 중에 프로필이 �
 
 격리는 잘못된 전화번호를 게재에서 제외하여 SMS 전송 비용을 줄입니다.
 
-[Campaign v8(콘솔) 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/failures/quarantines){target="_blank"}에서 격리에 대해 자세히 알아보세요.
+[Campaign v8(콘솔) 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/failures/quarantines){target="_blank"}에서 격리에 대해 자세히 알아보세요.
 
 ## 주소가 격리되는 이유 {#quarantines-why}
 
@@ -50,7 +56,7 @@ Adobe Campaign에서 주소가 격리되면 게재 분석 중에 프로필이 �
 * 이메일의 경우, 메시지가 스팸으로 보고되는 경우입니다. 메시지는 Adobe에서 관리하는 기술 사서함으로 자동으로 리디렉션됩니다. 그러면 사용자의 이메일 주소가 자동으로 차단 목록에 추가된 상태로 격리됩니다.
 * 예를 들어, 사서함이 가득 찼거나 주소가 존재하지 않거나 이메일 서버를 사용할 수 없는 경우 이메일 주소를 격리할 수 있습니다.
 
-[Campaign v8(콘솔) 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/failures/delivery-failures){target="_blank"}에서 게재 실패에 대해 자세히 알아보세요.
+[Campaign v8(콘솔) 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/failures/delivery-failures){target="_blank"}에서 게재 실패에 대해 자세히 알아보세요.
 
 ## 격리 주소를 찾을 위치 {#quarantines-where}
 
@@ -66,4 +72,4 @@ Adobe Campaign에서 주소가 격리되면 게재 분석 중에 프로필이 �
 
 ![격리된 주소를 표시하는 게재 요약 보고서](assets/quarantine_delivery.png){zoomable="yes"}
 
-Adobe Campaign 콘솔에서 격리 주소를 관리하는 추가 옵션을 탐색할 수 있습니다. [자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/failures/quarantines#access-quarantined-addresses).
+Adobe Campaign 콘솔에서 격리 주소를 관리하는 추가 옵션을 탐색할 수 있습니다. [자세히 알아보기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/failures/quarantines#access-quarantined-addresses).

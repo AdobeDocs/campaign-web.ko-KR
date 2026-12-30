@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '648'
-ht-degree: 18%
+source-wordcount: '681'
+ht-degree: 17%
 ---
 # 추출 파일 설계 {#design-direct-mail}
 
@@ -35,6 +35,12 @@ ht-degree: 18%
 >id="acw_directmail_properties_content"
 >title="콘텐츠"
 >abstract="이 섹션에서는 추출 파일에 표시할 열을 지정합니다. 완료하면 **콘텐츠 시뮬레이션** 버튼을 사용하여 추출 파일을 미리보기할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터베이스 특성으로 개인화된 파일 이름과 DM 공급자에 필요한 데이터가 파일에 포함되도록 해당 열을 포함하여 추출 파일 속성을 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 DM 게재에서 생성된 추출 파일의 콘텐츠를 디자인하려면 게재 페이지에서 **[!UICONTROL 콘텐츠 편집]** 단추를 클릭한 다음 파일 속성 및 콘텐츠를 구성하십시오.
 

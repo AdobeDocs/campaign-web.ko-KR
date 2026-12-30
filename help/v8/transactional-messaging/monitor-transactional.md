@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '301'
-ht-degree: 15%
+source-wordcount: '333'
+ht-degree: 14%
 ---
 # 트랜잭션 메시지 모니터링
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게시된 메시지의 실행 및 상태와 이를 트리거한 이벤트를 확인할 수 있도록 트랜잭션 메시지 로그, 메시지 기록 및 이벤트 기록에 액세스하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 트랜잭션 메시지를 게시하고 보낸 후, 관련된 보고 및 로그에 액세스할 수 있습니다.
 

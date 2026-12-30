@@ -14,9 +14,9 @@ product_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1018'
+source-wordcount: '1053'
 ht-degree: 15%
 ---
 # 대상자 만들기 {#create-audiences}
@@ -25,6 +25,12 @@ ht-degree: 15%
 >id="acw_audiences_list"
 >title="대상자"
 >abstract="이 화면에서 워크플로 또는 독립 실행형 게재에서 타기팅할 수 있는 모든 대상자 목록에 액세스할 수 있습니다. 시각적 캔버스에 새 대상자를 만들려면 **만들기**&#x200B;를 클릭합니다.<br/><br/>처음부터 시작하여 간단한 대상자를 만드는 것 외에도 워크플로 활동을 활용하여 대상자를 세분화할 수도 있습니다. 예를 들어 여러 대상자를 하나로 결합할 수 있으며 외부 속성으로 대상자를 강화하거나 선택한 규칙에 따라 여러 개로 대상자로 나눌 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 워크플로 또는 게재에서 프로필을 타겟팅할 수 있도록 시각적 캔버스에서 대상자를 만들고, 사용자 지정 연산자 그룹의 권한을 검토하고, 워크플로 활동을 통해 첫 번째 대상자를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 <!--
 [!CONTEXTUALHELP]
@@ -118,4 +124,4 @@ Campaign 웹을 사용하면 시각적 워크플로우 캔버스에서 새 대�
 
 대상자를 작성 및 관리하는 방법, 게재할 대상자를 선택하는 방법, 컨트롤 그룹을 정의하는 방법을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3453209?captions=kor&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425861?quality=12)

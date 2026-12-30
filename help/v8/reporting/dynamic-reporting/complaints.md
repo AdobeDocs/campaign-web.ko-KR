@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '90'
-ht-degree: 17%
+source-wordcount: '127'
+ht-degree: 12%
 ---
 # 컴플레인{#complaints}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지:** 스팸으로 보고된 게재를 찾고, 받는 사람 도메인 결과를 분석하여 Flop 테이블에서 게재된 내용과 차단 목록에 추가하다 테이블에서 게재된 내용 수준 컴플레인을 비교하여 어떤 게재가 이루어졌는지 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 컴플레인]** 보고는 스팸으로 가장 많이 신고된 게재 항목을 식별합니다.
 

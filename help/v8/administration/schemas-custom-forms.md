@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '442'
+source-wordcount: '477'
 ht-degree: 1%
 ---
 # 사용자 정의 양식 작업 {#custom-forms}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자 지정 스키마를 만들고 게시하는 방법, 화면 정의를 구성하는 방법, 탐색 항목을 추가하여 웹 사용자 인터페이스에서 사용자 지정 스키마의 레코드를 만들고 편집하고 검색하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 사용자 정의 양식은 웹 사용자 인터페이스에서 직접 사용자 정의 스키마의 레코드를 관리할 수 있는 데이터 입력 인터페이스입니다. 각 사용자 정의 양식은 특정 사용자 정의 스키마에 해당하며 레코드를 검색할 수 있는 목록 보기와 레코드를 생성, 편집 및 삭제할 수 있는 세부 사항 보기를 제공합니다.
 

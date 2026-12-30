@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '805'
-ht-degree: 23%
+source-wordcount: '842'
+ht-degree: 22%
 ---
 # 메시지에 오퍼 추가 {#offers-content}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 클라이언트 콘솔로 전환하지 않고 Campaign Web UI에서 직접 수신자에게 관련 오퍼를 제공할 수 있도록 오퍼를 제안하고 게재에 삽입하도록 구성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign 웹 UI에서 직접 게재에 오퍼를 추가할 수 있습니다. 이러한 오퍼는 오퍼 목록에 액세스할 수 있는 **오퍼** 왼쪽 메뉴에서 사용할 수 있습니다.
 
@@ -114,7 +120,7 @@ Adobe Campaign을 사용하면 하나 또는 여러 개의 특정 오퍼를 제�
 
    >[!NOTE]
    >
-   >사용 가능한 제안 수는 엔진 호출이 구성되는 방식에 따라 다르며, 순서는 오퍼의 우선 순위에 따라 다릅니다. 자세한 내용은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html?lang=ko){target="_blank"}를 참조하세요.
+   >사용 가능한 제안 수는 엔진 호출이 구성되는 방식에 따라 다르며, 순서는 오퍼의 우선 순위에 따라 다릅니다. 자세한 내용은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html){target="_blank"}를 참조하세요.
 
 1. 변경 내용을 저장합니다.
 

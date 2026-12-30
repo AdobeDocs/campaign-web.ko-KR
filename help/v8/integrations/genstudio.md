@@ -27,10 +27,10 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '562'
-ht-degree: 7%
+source-wordcount: '596'
+ht-degree: 6%
 ---
 # GenStudio for Performance Marketing 작업 {#genstudio}
 
@@ -39,9 +39,15 @@ ht-degree: 7%
 >title="GenStudio에서 제작된 템플릿 사용하기"
 >abstract="Adobe GenStudio for Performance Marketing과의 원활한 통합 덕분에 Adobe AI 기술로 향상된 GenStudio 템플릿을 손쉽게 가져올 수 있습니다."
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 기술 및 성능 마케터가 브랜드 전자 메일에 대해 공동 작업할 수 있도록 [!DNL GenStudio for Performance Marketing]과의 통합을 사용하고, [!DNL Adobe Campaign]에서 HTML 템플릿을 내보내고, 생성된 전자 메일 변형을 게재로 가져오는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
+
 ## GenStudio 시작 {#gs-genstudio}
 
-[Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/ko/docs/genstudio-for-performance-marketing/user-guide/home){target="_blank"}은(는) 마케팅 팀이 고유한 광고 및 이메일을 만들어 브랜드 표준을 준수하고 엔터프라이즈 정책을 준수하는 영향력이 크고 개인화된 마케팅 캠페인을 유도할 수 있는 생성 AI 우선 애플리케이션입니다. Adobe AI 기술을 활용하여 컨텐츠 생성 및 관리의 복잡성을 간소화하여 크리에이티브가 혁신에 집중할 수 있는 포괄적인 도구 모음을 제공합니다.
+[Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/home){target="_blank"}은(는) 마케팅 팀이 고유한 광고 및 이메일을 만들어 브랜드 표준을 준수하고 엔터프라이즈 정책을 준수하는 영향력이 크고 개인화된 마케팅 캠페인을 유도할 수 있는 생성 AI 우선 애플리케이션입니다. Adobe AI 기술을 활용하여 컨텐츠 생성 및 관리의 복잡성을 간소화하여 크리에이티브가 혁신에 집중할 수 있는 포괄적인 도구 모음을 제공합니다.
 
 >[!AVAILABILITY]
 >
@@ -51,7 +57,7 @@ ht-degree: 7%
 
 >[!INFO]
 >
->더 자세히 알아보려면 이 [개요](https://business.adobe.com/kr/products/genstudio-for-performance-marketing.html#watch-overview){target="_blank"}와 [!DNL Adobe GenStudio for Performance Marketing]의 [데모](https://business.adobe.com/kr/products/genstudio-for-performance-marketing.html#demo){target="_blank"}을(를) 확인하십시오.
+>더 자세히 알아보려면 이 [개요](https://business.adobe.com/products/genstudio-for-performance-marketing.html#watch-overview){target="_blank"}와 [!DNL Adobe GenStudio for Performance Marketing]의 [데모](https://business.adobe.com/products/genstudio-for-performance-marketing.html#demo){target="_blank"}을(를) 확인하십시오.
 
 ## Adobe Campaign에서 GenStudio 기능 사용 {#use-genstudio}
 
@@ -75,13 +81,13 @@ ht-degree: 7%
 
    >[!NOTE]
    >
-   >[HTML 사용 안내서](https://experienceleague.adobe.com/ko/docs/genstudio-for-performance-marketing/user-guide/content/templates/use-templates#templates-from-ajo-and-marketo){target="_blank"} 전용 섹션에서 [!DNL GenStudio]에 Adobe GenStudio for Performance Marketing 템플릿을 업로드하는 방법을 알아봅니다.<!--GenStudio doc to be updated with Campaign-->
+   >[HTML 사용 안내서](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/content/templates/use-templates#templates-from-ajo-and-marketo){target="_blank"} 전용 섹션에서 [!DNL GenStudio]에 Adobe GenStudio for Performance Marketing 템플릿을 업로드하는 방법을 알아봅니다.<!--GenStudio doc to be updated with Campaign-->
 
 1. GenStudio에서 이 템플릿을 사용하여 AI 프롬프트가 있는 여러 이메일 변형을 만들고 저장합니다.
 
    >[!NOTE]
    >
-   >GenStudio 전용 [섹션](https://experienceleague.adobe.com/ko/docs/genstudio-for-performance-marketing/user-guide/create/create-email-experience){target="_blank"}에서 전자 메일 경험을 만드는 방법을 알아봅니다.
+   >GenStudio 전용 [섹션](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/create/create-email-experience){target="_blank"}에서 전자 메일 경험을 만드는 방법을 알아봅니다.
 
 ### Adobe Campaign에서 GenStudio 경험 활용 {#leverage-genstudio-experiences}
 
@@ -113,7 +119,7 @@ ht-degree: 7%
 
    >[!NOTE]
    >
-   > [!DNL Adobe Campaign] 템플릿[&#128279;](#export-from-ajo-to-genstudio)에서 만든 GenStudio 경험 을(를) 이메일 Designer으로 직접 가져옵니다. [!DNL Adobe Campaign] 템플릿 없이 만든 GenStudio 경험을 [호환성 모드](../email/existing-content.md)(으)로 가져옵니다.
+   > [!DNL Adobe Campaign] 템플릿](#export-from-ajo-to-genstudio)에서 만든 GenStudio 경험 [을(를) 이메일 Designer으로 직접 가져옵니다. [!DNL Adobe Campaign] 템플릿 없이 만든 GenStudio 경험을 [호환성 모드](../email/existing-content.md)(으)로 가져옵니다.
 
    [전자 메일 콘텐츠 편집 도구](../email/create-email-content.md) 및 [개인화 필드](../personalization/personalize.md)를 사용하여 전자 메일을 원하는 대로 편집하세요. 콘텐츠를 저장합니다.
 
@@ -125,6 +131,6 @@ ht-degree: 7%
 
 Discover the process of exporting an email template from Adobe Campaign to GenStudio for Performance Marketing, crafting brand-compliant emails using the template in GenStudio, and importing them seamlessly back into Adobe Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3456056/?captions=kor&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3456038/?quality=12)
 TO REPLACE WITH CAMPAIGN VIDEO WHEN/IF RELEASED
 -->

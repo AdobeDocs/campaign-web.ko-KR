@@ -10,9 +10,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1170'
+source-wordcount: '1208'
 ht-degree: 10%
 ---
 # 콘텐츠 실험 만들기 {#content-experiment}
@@ -21,6 +21,12 @@ ht-degree: 10%
 >id="acw_deliveries_email_content_experiment"
 >title="콘텐츠 실험"
 >abstract="콘텐츠 실험을 통해 목표 대상자에게 가장 적합한 성과를 측정하기 위해 여러 A/B 테스트 게재 변형을 정의할 수 있습니다. 게재 콘텐츠, 제목 또는 발신자를 다양화하여 여러 가지 버전을 테스트하고 최선의 결과를 도출하는 변형을 결정할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 대상 대상에 가장 적합한 변형을 측정할 수 있도록 Adobe Campaign 웹에서 전자 메일 콘텐츠 실험을 만들고, 대상 할당 및 성공 전략을 구성하고, 콘텐츠 처리를 정의하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 콘텐츠 실험 정보 {#about-content-experiment}
 

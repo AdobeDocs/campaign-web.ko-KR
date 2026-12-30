@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '418'
-ht-degree: 26%
+source-wordcount: '453'
+ht-degree: 24%
 ---
 # 대상자 시작하기 {#monitor-manage}
 
@@ -38,15 +38,21 @@ ht-degree: 26%
 >title="대상자 오류"
 >abstract="대상자 데이터를 사용할 수 없습니다. 워크플로 실행이 종료될 때까지 기다려 주십시오."
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign 웹에서 사용 가능한 대상 및 해당 원본을 찾아보고, 대상 속성 및 프로필 수를 검사하고, 각 대상에 속하는 사용자를 검사할 수 있도록 데이터 보기를 사용자 지정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
+
 대상자는 게재의 주요 타겟인 메시지를 받는 프로필입니다. Campaign 웹에서 사용할 수 있는 대상자 목록은 **[!UICONTROL 대상자]** 메뉴에서 액세스할 수 있습니다.
 
 ![Campaign 웹에서 사용할 수 있는 대상자 목록을 보여 주는 스크린샷](assets/audiences-list.png){zoomable="yes"}
 
 대상은 여러 소스에서 발생할 수 있습니다. **[!UICONTROL 원본]** 열은 지정된 대상이 만들어진 위치를 나타냅니다.
 
-* **[!UICONTROL Adobe Campaign]**: 이러한 대상은 [Adobe Campaign 웹 사용자 인터페이스](create-audience.md) 또는 [Adobe Campaign v8 클라이언트 콘솔](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/create-audiences/create-audiences.html?lang=ko){target="_blank"}에서 만들어졌습니다.
+* **[!UICONTROL Adobe Campaign]**: 이러한 대상은 [Adobe Campaign 웹 사용자 인터페이스](create-audience.md) 또는 [Adobe Campaign v8 클라이언트 콘솔](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/create-audiences/create-audiences.html){target="_blank"}에서 만들어졌습니다.
 
-* **[!UICONTROL Adobe Experience Platform:]** 이러한 대상은 Adobe Experience Platform 내에서 만들어졌으며 Adobe 소스 및 대상 통합을 사용하여 Campaign 웹에 통합됩니다. [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html?lang=ko){target="_blank"}에서 이 통합을 설정하는 방법을 알아봅니다.
+* **[!UICONTROL Adobe Experience Platform:]** 이러한 대상은 Adobe Experience Platform 내에서 만들어졌으며 Adobe 소스 및 대상 통합을 사용하여 Campaign 웹에 통합됩니다. [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html){target="_blank"}에서 이 통합을 설정하는 방법을 알아봅니다.
 
   ➡️ [비디오에서 이 기능 살펴보기](#video)
 
@@ -66,4 +72,4 @@ Adobe Campaign 웹 사용자 인터페이스에서 Experience Platform 대상을
 
 >[!VIDEO](https://video.tv.adobe.com/v/3427635?quality=12)
 
-Adobe 소스 및 대상 통합을 설정하는 방법에 대한 자세한 내용은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html?lang=ko){target="_blank"}를 참조하세요.
+Adobe 소스 및 대상 통합을 설정하는 방법에 대한 자세한 내용은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html){target="_blank"}를 참조하세요.

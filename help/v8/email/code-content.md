@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 12%
+source-wordcount: '209'
+ht-degree: 10%
 ---
 # 자체 이메일 콘텐츠 코딩 {#code-content}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 Designer에서 [!UICONTROL 직접 코드 작성]을 사용하여 원시 HTML을 입력하고 왼쪽 창에서 개인화를 추가하고 테스트 프로필로 결과를 미리 보기하여 코드에서 직접 전자 메일 콘텐츠를 빌드하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 원시 HTML을 가져오고 이메일 콘텐츠를 코딩하려면 **[!UICONTROL 나만의 코드 작성]** 모드를 사용하십시오.
 

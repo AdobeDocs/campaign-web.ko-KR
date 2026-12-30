@@ -14,9 +14,9 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '806'
+source-wordcount: '842'
 ht-degree: 18%
 ---
 # 워크플로 만들기 {#create-first-workflow}
@@ -25,6 +25,12 @@ ht-degree: 18%
 >id="acw_campaign_creation_workflow"
 >title="캠페인의 워크플로 목록"
 >abstract="**워크플로** 탭에는 현재 캠페인에 연결된 워크플로가 모두 나열됩니다. 편집하려면 워크플로 이름을 클릭합니다. **워크플로 만들기** 버튼을 사용하여 이 캠페인에 새 워크플로를 추가합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 템플릿을 선택하고 일반 속성을 정의하여 독립 실행형 워크플로 또는 캠페인 워크플로를 만든 다음 워크플로 템플릿을 사용하여 미리 구성된 설정 및 활동을 새 워크플로에서 다시 사용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 독립 실행형 워크플로우 또는 캠페인 내에서 워크플로우를 만들 수 있습니다. 첫 번째 단계는 템플릿을 선택하고 일반 속성을 정의하는 것입니다. 그런 다음 필요에 따라 추가 설정을 구성합니다.
 

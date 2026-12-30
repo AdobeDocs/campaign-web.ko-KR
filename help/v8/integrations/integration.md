@@ -36,18 +36,24 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '283'
+source-wordcount: '321'
 ht-degree: 2%
 ---
 # Campaign을 비롯한 Adobe 솔루션 사용 {#gs-integration}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign 웹의 자산 및 템플릿을 위해 Adobe Experience Manager을 연결하는 방법과 GenStudio for Performance Marketing에서 이메일 콘텐츠에 대한 공동 작업을 지원하여 Adobe 솔루션 및 응용 프로그램 간의 기능을 결합하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign 환경을 [!DNL Adobe CX Enterprise] 솔루션 및 응용 프로그램과 연결하여 기능을 결합할 수 있습니다.
 
 Adobe Campaign에는 외부 애플리케이션과의 통신, 데이터베이스 엔진에 대한 연결 및 데이터 공유 및 동기화를 가능하게 하는 여러 커넥터가 포함되어 있습니다. Adobe은 이러한 연결을 구성합니다.
 
-[Campaign v8(콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/integration.html?lang=ko){target="_blank"}에서 관련 사용 사례와 함께 Campaign과 연결할 수 있는 솔루션 및 애플리케이션을 알아봅니다.
+[Campaign v8(콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/integration.html){target="_blank"}에서 관련 사용 사례와 함께 Campaign과 연결할 수 있는 솔루션 및 애플리케이션을 알아봅니다.
 
 ## Adobe Experience Manager {#integration-aem}
 

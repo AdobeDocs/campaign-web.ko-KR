@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '987'
-ht-degree: 41%
+source-wordcount: '1022'
+ht-degree: 39%
 ---
 # 이메일, SMS, 푸시, DM 활동 {#channel}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재에 필요한 타겟팅 및 예약 활동을 준비하고, 채널 활동을 구성하고, 다중 메시지 캠페인을 만들기 위해 대상자 세분화를 게재와 결합하는 크로스 채널 예제를 탐색하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 웹을 사용하면 이메일, SMS, DM 및 푸시 채널에서 마케팅 캠페인을 자동화하고 실행할 수 있습니다. 채널 활동을 워크플로 캔버스에 결합하여 고객 행동 및 데이터에 따라 작업을 트리거하는 크로스 채널 워크플로를 만들 수 있습니다.
 

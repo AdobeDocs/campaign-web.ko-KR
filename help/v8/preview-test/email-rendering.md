@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '245'
+source-wordcount: '282'
 ht-degree: 2%
 ---
 # 이메일 렌더링 테스트 {#email-rendering}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!DNL Adobe Campaign]에서 전자 메일 렌더링을 위한 필수 조건을 충족하고, Litmus 계정을 연결하고, 데스크톱, 모바일 및 웹 기반 클라이언트 간에 미리 보기를 표시하는 테스트를 실행하여 메시지가 수신자에게 최적으로 표시되도록 하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이메일을 보내기 전에 메시지가 다양한 웹 클라이언트 및 장치에서 수신자에게 최적으로 표시되는지 확인하십시오.
 

@@ -19,12 +19,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '630'
+source-wordcount: '666'
 ht-degree: 5%
 ---
 # 플랜 및 프로그램 {#plan-and-programs}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 계획을 만들고 구성하는 방법, 자체 설정을 사용하여 프로그램을 추가하는 방법, 새 캠페인이나 기존 캠페인을 프로그램에 연결하는 방법에 대해 알아보세요. 이를 통해 명확한 계층 구조에서 마케팅 작업을 구성할 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하면 마케팅 플랜 및 프로그램에 대한 폴더 계층 구조를 구성할 수 있습니다.
 

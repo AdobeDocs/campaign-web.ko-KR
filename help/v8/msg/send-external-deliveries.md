@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '466'
+source-wordcount: '502'
 ht-degree: 8%
 ---
 # 외부 게재 전송 {#gs-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 공급자가 추출 파일에서 개인화된 전자 메일, SMS 또는 푸시 메시지를 대량 게재할 수 있도록 전용 [!UICONTROL 라우팅] 외부 계정을 만든 다음 외부 게재를 만들어 보내는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하면 Campaign 외부에서 만든 게재를 관리하여 외부 시스템을 통해 개인화된 이메일, SMS 메시지 또는 푸시 알림(iOS 및 Android)을 대량으로 전달할 수 있습니다.
 

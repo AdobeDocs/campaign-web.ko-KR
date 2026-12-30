@@ -9,9 +9,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '723'
+source-wordcount: '759'
 ht-degree: 8%
 ---
 # 승인 {#approval}
@@ -20,6 +20,12 @@ ht-degree: 8%
 >id="acw_orchestration_approval"
 >title="승인 활동"
 >abstract="**승인** 활동에는 운영자의 참여가 필요합니다. 그룹 또는 개인 운영자에게 작업을 할당하고, 알림 제목과 메시지를 사용자 정의하고, 가능한 답변을 출력 분기로 정의합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 승인 프로세스를 따르고, 운영자 또는 그룹을 할당하고, 알림 메시지를 사용자 지정한 다음 각 회신에 대해 워크플로가 반응할 수 있도록 응답 분기 및 선택적 만료를 정의하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **승인** 워크플로우 활동을 통해 그룹 또는 개별 운영자에게 작업을 할당하고, 알림 전자 메일 제목과 메시지를 사용자 지정하고, 가능한 답변(예: 예/아니요)을 출력 분기로 정의할 수 있습니다.
 

@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '667'
-ht-degree: 13%
+source-wordcount: '701'
+ht-degree: 12%
 ---
 # 브랜드 할당 {#branding-assign}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 메시지를 구성된 브랜드 데이터를 사용하도록 브랜딩을 게재 템플릿에 연결하고, 개별 게재에 브랜드를 할당하고, 브랜딩 트랜잭션 메시지를 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 템플릿에 브랜드 연결 {#linking-a-brand-to-a-template}
 
@@ -58,7 +64,7 @@ ht-degree: 13%
 
 >[!TAB Adobe Campaign V8]
 
-게재 템플릿을 만들려면 기본 제공 템플릿을 복제하거나, 기존 게재를 템플릿으로 변환하거나, 처음부터 게재 템플릿을 만들 수 있습니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/create-templates.html?lang=ko)
+게재 템플릿을 만들려면 기본 제공 템플릿을 복제하거나, 기존 게재를 템플릿으로 변환하거나, 처음부터 게재 템플릿을 만들 수 있습니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/create-templates.html)
 
 일단 템플릿이 생성되면 브랜드에 연결할 수 있습니다. 방법은 다음과 같습니다.
 

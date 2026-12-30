@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '571'
-ht-degree: 21%
+source-wordcount: '610'
+ht-degree: 20%
 ---
 # 링크 추가 및 메시지 추적 {#tracking}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 Designer을 사용하여 전자 메일 콘텐츠에 링크를 삽입하고, [!UICONTROL 링크] 창에서 추적된 URL을 검토하고, 개별 링크에 대한 추적 설정을 조정하여 받는 사람의 동작을 모니터링할 수 있는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이메일 Designer을 사용하여 콘텐츠에 링크를 추가하고 전송된 메시지를 추적하여 수신자의 동작을 모니터링할 수 있습니다.
 

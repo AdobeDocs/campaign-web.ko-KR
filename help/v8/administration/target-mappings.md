@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '918'
-ht-degree: 10%
+source-wordcount: '952'
+ht-degree: 9%
 ---
 # 대상 매핑 관리 {#target-mappings}
 
@@ -30,6 +30,12 @@ ht-degree: 10%
 >id="acw_targetmapping_list"
 >title="대상 매핑 "
 >abstract="대상 매핑"
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 통신 채널을 받는 사람 데이터에 연결하고, 기존 매핑을 확인하고, 새 매핑을 만들어 필요에 맞는 모집단을 타깃팅하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 대상 매핑 정보 {#about}
 
@@ -39,7 +45,7 @@ ht-degree: 10%
 
 ![사용 가능한 매핑을 보여 주는 대상 매핑 목록 화면](assets/target-mappings-list.png)
 
-Adobe Campaign과 함께 제공되는 기본 제공 대상 매핑에 대한 자세한 내용은 [Campaign v8 클라이언트 콘솔 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/target-mappings.html?lang=ko){target="_blank"}를 참조하십시오.
+Adobe Campaign과 함께 제공되는 기본 제공 대상 매핑에 대한 자세한 내용은 [Campaign v8 클라이언트 콘솔 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/target-mappings.html){target="_blank"}를 참조하십시오.
 
 ## 대상 매핑 만들기 {#create-mapping}
 

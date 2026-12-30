@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Customer journeys
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1317'
-ht-degree: 96%
+source-wordcount: '1346'
+ht-degree: 94%
 ---
 # 새로운 기능 {#new}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!DNL Adobe CX Enterprise], 워크플로우 및 콘텐츠 기능, 쿼리 모델러와 연결된 Adobe Campaign Web User Interface 탐색 기능을 사용하여 대상과 필터링 규칙을 정의하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **Adobe Campaign Web 사용자 인터페이스**&#x200B;의 새로운 버전을 소개합니다. 최신 릴리스에는 맞춤형 크로스 채널 캠페인 만들기를 간소화하고, 탁월한 결과를 도출하며, 모든 채널에서 경쟁 우위를 확보하도록 설계된 직관적인 기능이 포함되어 있습니다. Campaign Web 사용자 인터페이스(UI)는 통합된 경험을 위해 Adobe Experience Platform과 연결된 캔버스를 제공합니다.
 

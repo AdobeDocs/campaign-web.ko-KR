@@ -15,16 +15,22 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ac71499967647b9e0b51b504669e917c157cf62
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '794'
+source-wordcount: '828'
 ht-degree: 5%
 ---
 # 외부 계정 데이터 전송 {#transfer-external-account}
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign을 사용하여 데이터를 가져오거나 내보낼 수 있도록 Amazon Simple Storage Service(S3), Azure Blob Storage, SFTP, HTTP 및 FTP에 대한 데이터 전송 외부 계정을 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
+
 ## Amazon Simple Storage Service (S3) {#amazon-simple-storage-service--s3--external-account}
 
-Amazon Simple Storage Service (S3) 커넥터를 사용하여 데이터를 Adobe Campaign으로 가져오거나 내보낼 수 있습니다. 워크플로우 활동에서 설정할 수 있습니다. 자세한 정보는 이 [페이지](https://experienceleague.adobe.com/ko/docs/campaign-web/v8/wf/design-workflows/transfer-file){target=_blank}를 참조하십시오.
+Amazon Simple Storage Service (S3) 커넥터를 사용하여 데이터를 Adobe Campaign으로 가져오거나 내보낼 수 있습니다. 워크플로우 활동에서 설정할 수 있습니다. 자세한 정보는 이 [페이지](https://experienceleague.adobe.com/en/docs/campaign-web/v8/wf/design-workflows/transfer-file){target=_blank}를 참조하십시오.
 
 ![Amazon Simple Storage Service S3 외부 계정 구성 필드를 보여주는 스크린샷입니다.](assets/external-AWS.png)
 
@@ -54,7 +60,7 @@ Amazon Simple Storage Service (S3) 커넥터를 사용하여 데이터를 Adobe 
 
 ## Azure Blob 스토리지 {#azure-blob-external-account}
 
-**[!UICONTROL Azure Blob 저장소]** 외부 계정을 사용하여 **[!UICONTROL 파일 전송]** 워크플로우 활동을 사용하여 Adobe Campaign으로 데이터를 가져오거나 내보낼 수 있습니다. 이 작업에 대한 자세한 정보는 [이 섹션](https://experienceleague.adobe.com/ko/docs/campaign-web/v8/wf/design-workflows/transfer-file){target=_blank}을 참조하십시오.
+**[!UICONTROL Azure Blob 저장소]** 외부 계정을 사용하여 **[!UICONTROL 파일 전송]** 워크플로우 활동을 사용하여 Adobe Campaign으로 데이터를 가져오거나 내보낼 수 있습니다. 이 작업에 대한 자세한 정보는 [이 섹션](https://experienceleague.adobe.com/en/docs/campaign-web/v8/wf/design-workflows/transfer-file){target=_blank}을 참조하십시오.
 
 ![Azure Blob 저장소 외부 계정 구성 필드를 보여주는 스크린샷입니다.](assets/external-azure.png)
 

@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '119'
-ht-degree: 6%
+source-wordcount: '158'
+ht-degree: 5%
 ---
 # URL 및 클릭 스트림{#urls-and-click-streams}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재, 캠페인 또는 프로그램에서 자주 클릭되는 URL을 찾고 가장 많이 방문한 링크 테이블을 사용하여 콘텐츠를 클릭한 수신자와 총 클릭 수를 비교하여 가장 성과가 좋은 링크를 확인할 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 **URL 및 클릭 스트림**&#x200B;은 게재 중 가장 많이 클릭한 URL을 보여주거나 캠페인 또는 프로그램에 연결되어 있는 경우 여러 게재를 보여줍니다.
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '734'
-ht-degree: 33%
+source-wordcount: '777'
+ht-degree: 32%
 ---
 # 이메일 콘텐츠 구성 {#edit-content}
 
@@ -41,6 +41,12 @@ ht-degree: 33%
 >title="추적 편집"
 >abstract="기본적으로 게재에 대한 추적이 활성화됩니다. 즉, 메시지 콘텐츠에 포함된 모든 링크가 추적됩니다. 여기에서 이 옵션을 비활성화할 수 있습니다."
 >additional-url="https://experienceleague.adobe.com/ko/docs/campaign-web/v8/content/email-design/design-content/message-tracking" text="링크 추가 및 메시지 추적"
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보낸 사람 세부 정보와 전자 메일 게재 대시보드의 제목 줄을 구성한 다음 전자 메일 Designer을 열어 전자 메일 본문을 구조화하고 디자인하여 전자 메일 콘텐츠를 한 곳에서 설정하고 편집하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 전자 메일 **[!UICONTROL 콘텐츠 편집]** 화면에서 다음을 수행할 수 있습니다.
 

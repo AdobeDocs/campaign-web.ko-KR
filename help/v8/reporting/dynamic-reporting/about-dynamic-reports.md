@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '201'
-ht-degree: 33%
+source-wordcount: '234'
+ht-degree: 28%
 ---
 # 동적 보고서 시작하기 {#about-dynamic-reports}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 프로필 차원과 전자 메일 참여 데이터를 사용하여 캠페인 성과를 살펴볼 수 있도록 캠페인 또는 게재에서 동적 보고서에 액세스하고 템플릿 또는 사용자 지정 보고서로 작업하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Dynamic Reporting은 완전히 맞춤화가 가능한 실시간 보고서를 제공합니다. 이 기능은 프로필 데이터에 대한 액세스를 추가하여 열기 및 클릭과 같은 기능적 이메일 캠페인 데이터 외에도 성별, 도시, 연령과 같은 프로필 차원별로 인구통계 분석을 지원합니다. 끌어서 놓기 인터페이스에서 데이터를 살펴보고 가장 중요한 고객 세그먼트에 대한 이메일 캠페인의 성과를 확인하고 수신자에게 미치는 영향을 측정할 수 있습니다.
 

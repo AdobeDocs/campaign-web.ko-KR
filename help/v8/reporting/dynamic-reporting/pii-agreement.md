@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '541'
+source-wordcount: '575'
 ht-degree: 2%
 ---
 # 동적 보고 사용 계약 {#pii-agreement}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 개인 정보 수집에 대한 관리자 동의 옵션을 설정하고, 보고 및 Microsoft Dynamics 365에 대한 지역 처리 차이를 비교하고, 필요할 때마다 [!UICONTROL realtimeReporting_collectPII]를 통해 선택을 변경하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 동적 보고 사용 계약의 목적은 데이터 처리에 대한 팝업 동의로 작동하는 것입니다. 기본적으로 계약은 표시만 되며 관리 권한이 할당된 사용자만 수락하거나 거부할 수 있습니다.
 

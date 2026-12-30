@@ -9,10 +9,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 54%
+source-wordcount: '233'
+ht-degree: 45%
 ---
 # 종료 {#end}
 
@@ -30,6 +30,12 @@ ht-degree: 54%
 >id="acw_orchestration_signal"
 >title="외부 신호"
 >abstract="종료 활동 매개변수에서 외부 신호 섹션의 플레이스홀더. 오케스트레이션된 캠페인에만 사용할 수 있습니다. DELETE 금지"
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 선택적 종료 활동으로 워크플로우의 끝을 표시하고 설정을 사용하여 선택한 이전 활동을 인바운드 전환으로 연결하여 캔버스에 프로세스가 완료된 위치를 명확하게 표시하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **End** 활동은 **흐름 제어** 활동입니다. 워크플로우의 끝을 그래픽으로 표시할 수 있습니다. 이 활동은 선택 사항입니다.
 

@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '863'
+source-wordcount: '894'
 ht-degree: 1%
 ---
 # CRM 외부 계정 {#external-crm}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 인증 및 연결 설정을 통해 Microsoft Dynamics CRM 및 Salesforce 외부 계정을 구성하여 외부 CRM 시스템에 연결할 수 있는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 외부 CRM 유형 계정을 사용하여 Adobe Campaign을 서드파티 데이터베이스와 연결합니다.
 

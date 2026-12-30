@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: c7d04a2c-412a-4c9d-9d7a-4456eaa5adeb
     internal-label: Governance
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1244'
-ht-degree: 30%
+source-wordcount: '1280'
+ht-degree: 29%
 ---
 # 이메일 템플릿의 콘텐츠 잠금 {#lock-content-email-templates}
 
@@ -63,6 +63,12 @@ ht-degree: 30%
 >id="ajo_email_locking_read_only"
 >title="읽기 전용"
 >abstract="이 콘텐츠는 읽기 전용 모드이므로 수정할 수 없습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 Designer에서 컨텐츠 잠금을 활성화하고, 구조 및 구성 요소를 잠그고, 잠긴 컨텐츠를 식별하여 선택한 영역을 편집 가능하게 유지하면서 템플릿의 의도하지 않은 편집 또는 삭제를 방지하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign을 사용하면 전체 템플릿 또는 특정 구조 및 구성 요소를 잠궈 이메일 템플릿의 콘텐츠를 잠글 수 있습니다. 이렇게 하면 의도하지 않은 편집 또는 삭제가 방지되므로 템플릿 사용자 지정을 보다 세밀하게 제어할 수 있고 이메일 캠페인의 효율성과 안정성이 향상됩니다.
 <!--
@@ -225,5 +231,5 @@ TO REPLACE WITH VIDEO FOR CAMPAIGN IF/WHEN CREATED
 
 Learn how to lock content in email templates.
 
->[!VIDEO](https://video.tv.adobe.com/v/3451614?captions=kor&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3451591?quality=12)
 -->

@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '111'
+source-wordcount: '151'
 ht-degree: 0%
 ---
 # 게재 수신자 선택 {#add-audience}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 기존 대상을 선택하거나, 일회성 대상을 만들거나, 외부 파일을 로드하여 게재 받는 사람을 정의하는 방법과 적절한 사람에게 연결할 수 있도록 컨트롤 그룹을 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재 수신자를 정의하려면 다음 작업을 수행할 수 있습니다.
 

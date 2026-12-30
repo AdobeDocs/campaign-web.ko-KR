@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1076'
-ht-degree: 72%
+source-wordcount: '1111'
+ht-degree: 70%
 ---
 # 분할 {#split}
 
@@ -22,6 +22,12 @@ ht-degree: 72%
 >id="acw_orchestration_split"
 >title="분할 활동"
 >abstract="**분할** 활동은 필터링 규칙 또는 집단 크기와 같은 다양한 선택 기준에 따라 수신 집단을 여러 하위 집합으로 세그먼트화할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 들어오는 워크플로 모집단을 필터링 규칙이나 크기 제한이 있는 하위 집합으로 분할하고, 출력 전환을 구성하고, 모든 프로필이 처리되도록 나머지 레코드에 대한 보조 레코드를 선택적으로 생성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **Split** 활동은 필터링 규칙 또는 모집단 크기와 같은 다양한 선택 기준을 기반으로 들어오는 모집단을 여러 하위 집합으로 분할하는 **Targeting** 활동입니다.
 

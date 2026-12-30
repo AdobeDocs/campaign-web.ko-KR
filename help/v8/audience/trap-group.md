@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '429'
+source-wordcount: '469'
 ht-degree: 4%
 ---
 # 트랩 그룹 사용 {#trap-group}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 대상 지정 기준 외부에 수신자를 추가하고, 보고 동작을 해석하고, 선택 또는 조건별로 게재에 테스트 프로필을 포함하여 메일 그룹을 확인하고 메일링 목록을 보호하는 트랩 그룹 작업 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 트랩 그룹]**(**[!UICONTROL 시드 목록]**&#x200B;이라고도 함)은 정의된 대상 기준과 일치하지 않는 프로필을 대상으로 하여 배포 프로세스를 모니터링하고 확인하는 데 게재에 특정 주소를 포함하는 데 사용됩니다. 이렇게 하면 게재 범위를 벗어난 수신자는 다른 대상 수신자와 마찬가지로 게재를 받을 수 있습니다.
 

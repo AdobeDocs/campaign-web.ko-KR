@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '470'
+source-wordcount: '506'
 ht-degree: 11%
 ---
 # 프로필 데이터를 사용하여 트랜잭션 메시지 강화{#profile-enrichment}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 확인 및 보내기 전에 Adobe Campaign 데이터베이스 데이터를 사용하여 메시지를 개인화할 수 있도록 트랜잭션 메시지를 만들고, 이벤트 유형을 정의하고, 데이터 보강 설정을 설정하고, 콘텐츠를 정의하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 기능을 사용하면 Adobe Campaign 데이터베이스 필드를 메시지 콘텐츠에 연결하여 트랜잭션 메시지를 개인화할 수 있습니다. 대상 매핑, 데이터 보강 열 및 조정 키를 선택하여 성능 임계값을 유지하면서 정확한 실시간 개인화를 보장할 수 있습니다.
 

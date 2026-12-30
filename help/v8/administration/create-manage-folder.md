@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '205'
-ht-degree: 42%
+source-wordcount: '240'
+ht-degree: 36%
 ---
 # 폴더 만들기 및 관리
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign 탐색 트리에서 폴더를 만드는 방법을 배우고, 상위 항목에서 상속된 폴더 형식을 검토하고, 다른 형식을 선택하여 콘텐츠를 구성할 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign에서 새 폴더를 만들어 탐색 트리를 관리할 수 있습니다. **[!UICONTROL 탐색기]**&#x200B;에서 새 폴더를 만들고자 하는 폴더로 이동합니다.
 

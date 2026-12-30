@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '295'
-ht-degree: 10%
+source-wordcount: '335'
+ht-degree: 13%
 ---
 # 읽기 전용 워크플로 정보 {#readonly-workflows}
 
@@ -25,6 +25,12 @@ ht-degree: 10%
 >id="acw_wf_read_only_canvas"
 >title="이 워크플로는 읽기 전용입니다."
 >abstract="귀하의 권리 또는 워크플로 유형으로 인해 이 워크플로를 편집할 수 없습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 읽기 전용 캠페인 워크플로우 및 기본 제공 기술 워크플로우로 작업하는 방법을 배우고, 액세스 제한을 찾고, 사용 가능한 일시 중지 및 중지 동작을 식별하여 각 유형에 대해 수행할 수 있는 작업을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 일부 워크플로우는 읽기 전용입니다. 기본 제공 기술 워크플로우는 항상 읽기 전용이지만 다른 유형의 워크플로에도 이 제한이 적용될 수 있습니다.
 

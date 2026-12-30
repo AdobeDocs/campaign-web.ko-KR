@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '624'
-ht-degree: 22%
+source-wordcount: '658'
+ht-degree: 21%
 ---
 # 푸시 채널에 대한 글로벌 보고서 {#campaign-reports-push}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 인스턴스에 대해 성공적인 알림, 오류 및 격리를 따를 수 있도록 채널 전반에서 푸시 게재 요약 지표를 읽고, 타깃팅된 대상 데이터를 분석하고, 게재 통계를 해석하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 글로벌 보고서는 채널 수준의 트래픽 및 참여 지표에 대한 포괄적인 개요를 사용자에게 제공합니다.
 
@@ -94,7 +100,7 @@ ht-degree: 22%
 
 * **[!UICONTROL 새 격리]**: 배달할 메시지 수와 관련하여 배달 실패(잘못된 등록, 메시지 거부, 페이로드 오류 등) 후에 격리된 총 주소 수입니다.
 
-  푸시 알림 오류 유형은 [Adobe Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=ko#push-error-types){target="_blank"}에 나와 있습니다.
+  푸시 알림 오류 유형은 [Adobe Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#push-error-types){target="_blank"}에 나와 있습니다.
 
 +++
 
@@ -107,7 +113,7 @@ ht-degree: 22%
 
 **[!UICONTROL 제외 이유]** 그래프 및 표에는 대상 프로필에서 제외된 사용자 프로필이 메시지를 받지 못하는 이유가 표시됩니다.
 
-푸시 알림 오류 유형은 [Adobe Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=ko#push-error-types){target="_blank"}에 나와 있습니다.
+푸시 알림 오류 유형은 [Adobe Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#push-error-types){target="_blank"}에 나와 있습니다.
 
 ## 게재 처리량 {#delivery-throughput-sms}
 

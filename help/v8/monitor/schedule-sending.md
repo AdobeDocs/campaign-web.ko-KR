@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '534'
-ht-degree: 8%
+source-wordcount: '568'
+ht-degree: 7%
 ---
 # 게재 전송 예약 {#schedule-sending}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 독립 실행형 이메일, SMS 및 푸시 게재를 예약하는 방법과 캠페인 워크플로우에서 메시지를 예약하여 선택한 날짜와 시간에 메시지를 보내는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재 전송을 예약할 수 있습니다. 단계는 독립 실행형(일회성) 게재인지 또는 캠페인 워크플로우의 컨텍스트에서 작업 중인지 여부에 따라 다릅니다.
 

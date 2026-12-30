@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '346'
-ht-degree: 25%
+source-wordcount: '383'
+ht-degree: 23%
 ---
 # 차원 변경 {#change-dimension}
 
@@ -27,6 +27,12 @@ ht-degree: 25%
 >id="acw_orchestration_change_dimension"
 >title="차원 활동 변경"
 >abstract="이 활동을 통해 대상자를 빌드하면서 타기팅 차원을 변경할 수 있습니다. 데이터 템플릿과 입력 차원에 따라 축이 이동됩니다. 예를 들어 &#39;계약&#39; 차원에서 &#39;클라이언트&#39; 차원으로 전환할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 워크플로우를 새 타겟팅 차원으로 전환하고, 변경하는 동안 해당 레코드를 유지하고, 구매자를 타겟팅하는 예제를 통해 전환 데이터를 비교하여 올바른 수신자에게 도달하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **차원 변경** 활동은 **타깃팅** 활동입니다. 이 활동을 사용하면 워크플로우를 빌드할 때 타겟팅 차원을 변경할 수 있습니다. 데이터 템플릿과 입력 차원에 따라 축이 이동됩니다. [타겟팅 차원에 대해 자세히 알아보세요](../../audience/about-recipients.md#targeting-dimensions).
 

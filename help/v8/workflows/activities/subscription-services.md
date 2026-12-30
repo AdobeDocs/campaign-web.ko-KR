@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1135'
-ht-degree: 28%
+source-wordcount: '1171'
+ht-degree: 27%
 ---
 # 구독 서비스 {#subscription-services}
 
@@ -40,6 +40,12 @@ ht-degree: 28%
 >id="acw_orchestration_subscription_additionalinfo"
 >title="추가 정보"
 >abstract="각 레코드에 대한 구독의 데이터와 원본을 지정합니다. 이 섹션을 비워두면 워크플로를 실행할 때 날짜나 원본이 설정되지 않습니다. 인바운드 데이터에 해당 서비스에 대한 프로필 구독일을 나타내는 열이 포함되어 있는 경우 **[!UICONTROL 날짜]** 필드에서 해당 열을 선택할 수 있습니다. **[!UICONTROL 원본 경로]** 필드에서 구독의 원본을 정의합니다. **[!UICONTROL 상수를 원본으로 설정]** 옵션을 확인하여 인바운드 데이터의 필드 중 하나 또는 선택한 상수 값으로 설정할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 워크플로 모집단을 구독하거나 구독을 취소하도록 구독 서비스를 구성하는 방법을 알아보고, 특정 서비스에 대한 예제를 따라 가져온 파일에서 여러 구독 업데이트를 수행하여 구독을 최신 상태로 유지합니다.
+
+>[!ENDSHADEBOX]
 
 **구독 서비스** 활동은 **데이터 관리** 활동입니다. 전환에 지정된 모집단에 대한 정보 서비스 구독을 만들거나 삭제할 수 있습니다.
 

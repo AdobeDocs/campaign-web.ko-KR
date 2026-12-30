@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1450'
+source-wordcount: '1490'
 ht-degree: 2%
 ---
 # 텍스트 생성 {#generative-text}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign 웹의 전자 메일 및 랜딩 페이지에 대한 프롬프트 및 텍스트 설정을 구성하고, 생성된 변형을 세분화하고, 브랜드 및 커뮤니케이션 목표에 맞는 푸시 알림 및 SMS 메시지에 대한 텍스트를 생성하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

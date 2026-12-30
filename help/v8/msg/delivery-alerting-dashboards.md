@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1130'
-ht-degree: 27%
+source-wordcount: '1164'
+ht-degree: 26%
 ---
 # 게재 알림 대시보드 {#delivery-alerting-dashboards}
 
@@ -22,6 +22,12 @@ ht-degree: 27%
 >id="acw_delivery_alerting_dashboards"
 >title="게재 알림 대시보드"
 >abstract="게재 경고 기능은 사용자 그룹이 게재 실행에 대한 정보가 포함된 이메일 알림을 자동으로 수신할 수 있는 경고 관리 시스템입니다. 게재 경고 대시보드를 사용하면 이메일 경고의 수신자를 지정하고, 해당 경고를 보내는 데 사용할 경고 기준을 선택 및 구성하고, 전송된 경고 알림의 기록에 액세스할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 알림 대시보드를 만들고 기존 알림 대시보드를 관리하여 전자 메일 알림을 받는 사용자를 선택하고 알림 기준을 구성하며 전송된 알림 기록에 액세스하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재 경고 대시보드를 사용하면 이메일 경고의 수신자를 지정하고, 해당 경고를 보내는 데 사용할 경고 기준을 선택 및 구성하고, 전송된 경고 알림의 기록에 액세스할 수 있습니다. 왼쪽 탐색 창의 **대시보드** 탭 아래에 있는 **게재 경고** 메뉴에서 액세스할 수 있습니다.
 

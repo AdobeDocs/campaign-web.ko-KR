@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '278'
-ht-degree: 6%
+source-wordcount: '313'
+ht-degree: 5%
 ---
 # 이메일 콘텐츠 템플릿 사용 {#use-email-templates}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 Designer에서 [!UICONTROL 샘플 템플릿]과(와) [!UICONTROL 저장된 템플릿] 중 하나를 선택하고, 사용 가능한 디자인을 미리 보고, 템플릿에서 전자 메일 콘텐츠 작성을 시작할 수 있도록 적용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 [전자 메일을 만들](../email/create-email.md)때 **[!UICONTROL 전자 메일 만들기]** 인터페이스의 **[!UICONTROL 디자인 템플릿 선택]** 섹션을 사용하여 템플릿에서 콘텐츠 빌드를 시작하십시오.
 

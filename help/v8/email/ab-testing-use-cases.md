@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '23'
+source-wordcount: '63'
 ht-degree: 0%
 ---
 # 콘텐츠 실험 사용 사례 {#content-experiment-use-cases}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 각 목표에 적합한 실험 설정을 선택하고 성공적인 실험을 계획할 수 있도록 Adobe Campaign 웹에서 홍보 제목 줄, call-to-action 단추 및 보낸 사람 구성에 대한 A/B 테스트 예제를 적용하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 <!--
 This page provides practical examples and use cases for implementing content experiments with A/B testing in Adobe Campaign Web.

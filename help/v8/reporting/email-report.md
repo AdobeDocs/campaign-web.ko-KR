@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2481'
-ht-degree: 38%
+source-wordcount: '2514'
+ht-degree: 37%
 ---
 # 이메일 게재 보고서 {#email-report}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보고 대시보드에서 각 메시지가 수행되는 방식을 이해할 수 있도록 전자 메일 게재 요약을 읽고, 지정된 기간 동안 게재 처리량을 분석하고, 브로드캐스트 통계를 해석하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **전자 메일 게재 보고서**&#x200B;는 전자 메일 채널과 관련된 포괄적인 통찰력과 데이터를 제공합니다. 개별 게재의 성과, 효율성 및 결과에 대해 자세한 정보와 함께 포괄적인 개요를 제공합니다.
 
@@ -93,7 +99,7 @@ ht-degree: 38%
 >title="제외 이유 게재"
 >abstract="**제외 이유** 그래프와 테이블에는 게재 준비 단계에서 거부된 메시지 규칙당 분류가 표시됩니다."
 
-**[!UICONTROL 제외 이유]** 그래프와 테이블에는 게재 준비 단계에서 거부된 메시지 규칙당 분류가 표시됩니다. 제외 규칙은 [Campaign v8(콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=ko#email-error-types){_blank}에 자세히 설명되어 있습니다.
+**[!UICONTROL 제외 이유]** 그래프와 테이블에는 게재 준비 단계에서 거부된 메시지 규칙당 분류가 표시됩니다. 제외 규칙은 [Campaign v8(콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#email-error-types){_blank}에 자세히 설명되어 있습니다.
 
 ![제외 그래프 및 표의 스크린샷](assets/reporting_email_3.png){zoomable="yes"}{align="center" zoomable="yes"}
 
@@ -171,7 +177,7 @@ ht-degree: 38%
 
 **[!UICONTROL 유형별 오류 분석]** 테이블 및 그래프에 오류 유형에 사용할 수 있는 데이터가 포함되어 있습니다. 지표는 아래에 자세히 설명되어 있습니다.
 
-이 보고서에 표시된 오류는 격리 프로세스를 트리거합니다. 격리 관리에 대한 자세한 내용은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/failures/delivery-failures.html?lang=ko){target="_blank"}를 참조하세요.
+이 보고서에 표시된 오류는 격리 프로세스를 트리거합니다. 격리 관리에 대한 자세한 내용은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/failures/delivery-failures.html){target="_blank"}를 참조하세요.
 
 ![유형별 오류 중단의 스크린샷](assets/campaign_report_email_6.png){zoomable="yes"}{align="left" zoomable="yes"}
 

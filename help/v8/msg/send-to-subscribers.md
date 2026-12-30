@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '296'
+source-wordcount: '330'
 ht-degree: 0%
 ---
 # 서비스 구독자에게 메시지 보내기 {#send-to-subscribers}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 서비스 구독자에게 메시지를 보낼 수 있도록 서비스 구독자를 식별하는 대상을 만들고 구독(nms:subscriptions) 대상 매핑을 사용하여 게재를 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign에서 구독 서비스를 만들고 구독자에게 메시지를 보낼 수 있습니다. [이 페이지](../audience//manage-services.md#create-service)에서 구독 서비스를 만드는 방법을 알아보세요.
 

@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '537'
+source-wordcount: '573'
 ht-degree: 1%
 ---
 # 스키마 만들기 및 게시 {#create-publish}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자 지정 데이터가 데이터베이스와 동기화되어 Adobe Campaign에 연결할 수 있도록 스키마를 만들거나 확장하고, 화면 버전을 정의하고, 탐색 항목으로 스키마 변경 사항을 게시하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 스키마 만들기 및 관리 {#create-schemas}
 
@@ -32,7 +38,7 @@ ht-degree: 1%
 1. 스키마의 네임스페이스를 입력하십시오(예: 사용자 지정 스키마의 경우 `cus`).
 1. 고유한 이름과 레이블을 입력하고 새 스키마를 만들거나 기존 스키마를 확장할지 선택합니다.
 
-1. **[!UICONTROL 만들기]**&#x200B;를 클릭합니다.
+1. **[!UICONTROL 만들기]**를 클릭합니다.
    ![스키마 만들기 대화 상자](assets/schemas-create2.png)
 
 스키마가 생성되고 생성된 스키마 구조가 표시됩니다.
@@ -98,7 +104,7 @@ ht-degree: 1%
 사용자 지정 스키마를 게시한 후 탐색기에서 탐색 항목을 만들어 사용자 지정 데이터에 액세스할 수 있습니다.
 
 1. **[!UICONTROL 탐색기]** 메뉴로 이동한 다음 사용자 지정 스키마를 저장할 폴더를 선택합니다.
-1. 줄임표 아이콘을 클릭하고 **[!UICONTROL 새 폴더 만들기]**&#x200B;를 클릭합니다.
+1. 줄임표 아이콘을 클릭하고 **[!UICONTROL 새 폴더 만들기]**를 클릭합니다.
    ![사용자 지정 스키마에 대한 탐색 항목 만들기](assets/schemas-publish3.png)
 1. 레이블을 추가하고 **[!UICONTROL 폴더 유형]** 필드에서 스키마를 선택합니다.
    ![사용자 지정 스키마에 대한 탐색 항목 만들기](assets/schemas-publish5.png)

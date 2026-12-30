@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '676'
-ht-degree: 49%
+source-wordcount: '718'
+ht-degree: 46%
 ---
 # 이메일 콘텐츠를 처음부터 시작 {#create-email-content}
 
@@ -60,6 +60,12 @@ ht-degree: 49%
 >id="ac_edition_columns_template"
 >title="템플릿 열 정의"
 >abstract="이메일 디자이너를 통해 열 구조를 정의하여 템플릿 레이아웃을 쉽게 정의할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 Designer에서 드래그 앤 드롭 구조로 전자 메일 레이아웃을 만들고, 해당 콘텐츠 구성 요소를 사용자 지정하고, 개인 설정 필드를 추가하여 전자 메일 본문을 처음부터 디자인하고 결과를 미리 보는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이메일 디자이너를 통해 이메일 구조를 쉽게 정의할 수 있습니다. 간단한 드래그 앤 드롭 작업으로 구조 요소를 추가 및 이동하여 이메일 본문을 몇 초 이내에 디자인할 수 있습니다.
 
@@ -121,4 +127,4 @@ ht-degree: 49%
 
 이메일 디자이너를 탐색하는 방법을 이해합니다. 이메일을 처음부터 구성하고 디자인하고, 개인화하고, 테스트하는 방법에 대해 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3453572/?captions=kor&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425867/?quality=12)

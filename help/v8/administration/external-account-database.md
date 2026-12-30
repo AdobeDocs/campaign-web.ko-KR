@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3911'
+source-wordcount: '3945'
 ht-degree: 1%
 ---
 # 외부 데이터베이스 계정 {#external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 공급자별 설정을 사용하여 Amazon Redshift, Azure Synapse Analytics 및 Databricks와 같은 데이터베이스에 대해 외부 계정을 구성하여 Adobe Campaign을 타사 데이터베이스에 연결하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 외부 데이터베이스 유형 외부 계정을 사용하여 Adobe Campaign을 타사 데이터베이스에 연결합니다.
 

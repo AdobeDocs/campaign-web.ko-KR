@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 16%
+source-wordcount: '398'
+ht-degree: 15%
 ---
 # 워크플로 액세스 및 관리 {#access-monitor}
 
@@ -22,6 +22,12 @@ ht-degree: 16%
 >id="acw_targeting_workflow_list"
 >title="워크플로"
 >abstract="이 화면에서 독립형 및 캠페인 워크플로의 전체 목록에 액세스하고, 현재 상태와 마지막/다음 실행 날짜를 확인하며, 새 워크플로를 만들 수 있습니다. 사용 가능한 워크플로 템플릿에 액세스하려면 [템플릿] 탭으로 이동합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [워크플로] 메뉴에서 독립 실행형 및 캠페인 워크플로를 탐색하고, 실행 상태를 검토하고, [템플릿] 탭에서 워크플로 템플릿을 열어 필요한 항목을 빠르게 찾는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 워크플로]** 메뉴에서는 전체 워크플로 목록에 액세스할 수 있습니다. 이 목록에는 이 화면에서 만든 **독립 실행형 워크플로**&#x200B;와 캠페인 내에서 만든 **캠페인 워크플로**&#x200B;가 모두 포함됩니다.
 

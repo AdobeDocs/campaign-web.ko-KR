@@ -30,9 +30,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2032'
+source-wordcount: '2073'
 ht-degree: 2%
 ---
 # 이메일 콘텐츠에 테마 적용 {#apply-email-themes}
@@ -41,6 +41,12 @@ ht-degree: 2%
 >id="acw_email_apply_theme"
 >title="이메일에 테마 적용"
 >abstract="이메일 테마를 선택하여 브랜드와 디자인에 맞는 특정 스타일을 빠르게 적용할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 테마 제한 내에서 작업하고, 콘텐츠 템플릿에서 다시 사용할 수 있는 스타일 테마를 만들고, 기본 또는 사용자 지정 테마를 전자 메일 및 템플릿에 적용하여 브랜드 일관성을 유지하는 디자인을 더 빠르고 적은 노력으로 제공할 수 있는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

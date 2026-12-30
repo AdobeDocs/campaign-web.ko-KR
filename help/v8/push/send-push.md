@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '392'
-ht-degree: 2%
+source-wordcount: '425'
+ht-degree: 1%
 ---
 # 푸시 게재 미리보기 및 보내기 {#send-push-delivery}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 테스트 구독자를 통해 푸시 알림을 미리 보고, 증명을 보내고, 게재를 보내는 방법을 배움으로써 개인화된 콘텐츠가 주 대상자에게 도달하기 전에 표시되는 방식을 확인할 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 ## 푸시 알림 게재 미리 보기 {#preview-push}
 

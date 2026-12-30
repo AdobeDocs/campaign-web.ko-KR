@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '236'
+source-wordcount: '270'
 ht-degree: 2%
 ---
 # 도메인별 분류{#breakdown-by-domains}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 배달 오류에 대한 브로드캐스트 통계와 열기, 클릭 수 및 스팸 선언에 대한 추적 통계를 사용하여 받는 사람 도메인별로 전자 메일 성능을 분석하여 각 고객 도메인이 응답하는 방식을 확인합니다.
+
+>[!ENDSHADEBOX]
 
 이 보고서에는 이메일 게재 대상자에 표시된 각 도메인의 성능 데이터가 포함됩니다. 캠페인 또는 프로그램 보고서인 경우, 여러 대상에 대해 성과 데이터를 사용할 수 있습니다. 이 데이터를 사용하면 특정 이벤트에 대한 반응으로 각 도메인의 동작을 분석할 수 있습니다. 예를 들어 링크 표시, URL on 차단 목록 등이 있습니다.
 

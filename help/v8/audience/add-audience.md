@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 18%
+source-wordcount: '416'
+ht-degree: 17%
 ---
 # 기존 대상자 선택 {#add-audience}
 
@@ -25,6 +25,12 @@ ht-degree: 18%
 >id="acw_deliveries_email_audience_select"
 >title="기존 대상자 선택"
 >abstract="목록을 찾아 기존 대상자를 선택합니다. “필터 표시” 아이콘을 사용하여 목록을 필터링하거나 특정 폴더를 선택합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 메시지를 받는 사람을 정의할 수 있도록 게재를 위한 기존 대상을 선택하고, 폴더 선택 및 필터를 사용하여 목록의 범위를 좁히고, 대상 모집단을 검토하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이 섹션에서는 게재의 대상 모집단을 정의할 때 기존 대상자를 선택하는 방법을 설명합니다. 게재의 기본 대상을 정의할 때 다음을 수행할 수도 있습니다.
 * 쿼리 모델러를 사용하여 [일회성 대상자를 만듭니다](one-time-audience.md).

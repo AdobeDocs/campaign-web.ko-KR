@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '455'
-ht-degree: 40%
+source-wordcount: '489'
+ht-degree: 37%
 ---
 # 첫 캠페인 만들기 {#create-first-campaigns}
 
@@ -30,6 +30,12 @@ ht-degree: 40%
 >id="acw_campaign_properties"
 >title="캠페인 속성"
 >abstract="이 화면에서 캠페인 설정(레이블, 내부 이름, 폴더, 설명)을 확인하고 업데이트할 수 있습니다. 어떤 사용자에게 할당되었는지도 확인할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 캠페인을 만들고, 모니터링하고, 추적하고, 일정을 정의하고, 크로스채널 캠페인에서 채널을 결합하여 단일 위치에서 조정된 통신을 실행하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 새 캠페인을 만들려면 해당 설정 및 일정을 정의하고 워크플로우 및 게재를 포함하십시오.
 

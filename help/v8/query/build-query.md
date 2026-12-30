@@ -7,12 +7,18 @@ TQID: https://experienceleague.adobe.com/s8cjbxjs-71srb0hufQBlBgqJhUxBHFSHhBsxID
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
-source-git-commit: 73553f19c6e88256f0e9f38479bdfc292a3221f8
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3041'
-ht-degree: 7%
+source-wordcount: '3080'
+ht-degree: 6%
 ---
 # 첫 번째 쿼리 작성 {#build-query}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 쿼리를 세분화하고 유효성을 검사할 수 있도록 쿼리 모델러에서 필드 값 분포를 검사하고, 사용자 지정 조건, 대상 또는 사전 정의된 필터를 사용하여 필터링 구성 요소를 추가하고, 캔버스에서 구성 요소를 다시 정렬하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 쿼리 작성을 시작하려면 수행할 작업에 따라 선택한 위치에서 쿼리 모델러에 액세스합니다. 쿼리 모델러가 빈 캔버스로 열립니다. 쿼리의 첫 번째 노드를 구성하려면 **+** 단추를 클릭하십시오.
 
@@ -71,7 +77,7 @@ ht-degree: 7%
 >
 >* 값이 많은 필드의 경우 처음 20개 값만 표시됩니다. 이러한 경우 **[!UICONTROL 부분 로드]** 알림이 경고합니다.
 >* **[!UICONTROL 값 배포]** 옵션은 모든 특성 선택기에서 액세스할 수 있습니다. [특성을 선택하는 방법 알아보기](../get-started/attributes.md)
->* **[ !A고급 필터]**&#x200B;를 사용하여 결과에 조건을 추가할 수 있습니다. [여기에서 자세히 알아보십시오](../get-started/work-with-folders.md#filter-values).
+>* **[!A고급 필터]**&#x200B;를 사용하여 결과에 조건을 추가할 수 있습니다. [여기에서 자세히 알아보십시오](../get-started/work-with-folders.md#filter-values).
 
 ## 필터링 구성 요소 추가 {#filtering}
 
@@ -104,7 +110,7 @@ ht-degree: 7%
 
    +++사용 가능한 연산자 목록
 
-   | 운영자 | 목적 | 예제 |
+   | 운영자 | 용도 | 예제 |
    |---|---|---|
    | 다음과 같음 | 두 번째 값 열에 입력한 데이터와 동일한 결과를 반환합니다. | 성(@lastName)이 &#39;Jones&#39;와 같으면 성이 Jones인 수신자만 반환됩니다. |
    | 다음과 같지 않음 | 입력한 값과 동일하지 않은 모든 값을 반환합니다. | 언어(@language)가 &#39;English&#39;와 같지 않습니다. |
@@ -187,7 +193,7 @@ ht-degree: 7%
 
 **1-N 링크**&#x200B;의 경우 다음 두 가지 방법으로 조건을 정의할 수 있습니다.
 
-* **컬렉션 자체를 선택합니다**(예: **구매**). 이렇게 하면 하위 조건을 추가할 수 있는 **조건과 같은**&#x200B;이(가) 만들어집니다.
+* **컬렉션 자체를 선택합니다**(예: **구매**). 이렇게 하면 하위 조건을 추가할 수 있는 ]**조건과 같은**[!UICONTROL &#x200B;이(가) 만들어집니다.
 
   +++쿼리 예제
 

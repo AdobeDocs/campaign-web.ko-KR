@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '424'
+source-wordcount: '460'
 ht-degree: 4%
 ---
 # 보고 인터페이스{#reporting-interface}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 패널, 시각화 및 구성 요소에 대한 탭을 사용한 다음 도구 모음 컨트롤을 적용하여 보고서를 관리하고, 편집을 실행 취소하며, 표 또는 그래프를 삽입하여 작업 영역을 안전하게 탐색하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 예를 들어, 상단 도구 모음을 사용하여 보고서를 수정, 저장 또는 인쇄할 수 있습니다.
 

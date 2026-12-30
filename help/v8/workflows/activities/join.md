@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '427'
-ht-degree: 29%
+source-wordcount: '463'
+ht-degree: 27%
 ---
 # 조인 {#join}
 
@@ -26,6 +26,12 @@ ht-degree: 29%
 >id="acw_orchestration_join"
 >title="조인 활동"
 >abstract="**조인** 활동을 통해 여러 개의 인바운드 전환을 병합할 수 있습니다. 모든 인바운드 전환이 완료된 경우(및) 또는 인바운드 전환 중 하나라도 완료된 경우(또는)에 계속 진행할지 선택할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 워크플로우 분기를 Join과 동기화하는 방법을 알아보고, AND 또는 OR이 들어오는 전환을 평가하는지 여부를 선택하고, 푸시 알림이 전송될 때 제어하여 분기가 의도한 대로 수렴되도록 하는 배달 예제를 따르십시오.
+
+>[!ENDSHADEBOX]
 
 **Join** 활동은 **흐름 제어** 활동입니다. 워크플로우의 여러 실행 분기를 동기화합니다.
 인바운드 전환을 평가하는 방법을 선택할 수 있습니다.

@@ -19,12 +19,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1707'
+source-wordcount: '1740'
 ht-degree: 23%
 ---
 # 이메일 채널에 대한 캠페인 보고서 {#campaign-reports-email-channel}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 캠페인 게재 결과를 분석하고, 오류 유형 및 도메인별로 게재가 되지 않은 항목을 조사하고, 추적 지표를 검토하여 받는 사람이 메시지에 어떻게 참여하는지를 이해할 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 각 캠페인 보고서는 캠페인의 성공 및 오류를 자세히 설명하는 다양한 위젯으로 나뉩니다. 이메일 채널의 경우 보고서 및 지표가 아래에 자세히 설명되어 있습니다. [이 페이지](campaign-reports.md)에서 캠페인 보고서에 액세스하는 방법을 알아보세요.
 
@@ -97,7 +103,7 @@ ht-degree: 23%
 
 * **[!UICONTROL 새 격리]**: 배달할 메시지 수와 관련하여 배달 실패(사용자 알 수 없음, 잘못된 도메인) 후에 격리된 총 주소 수입니다.
 
-  전자 메일 오류 유형은 [Adobe Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=ko#email-error-types){target="_blank"}에 나와 있습니다.
+  전자 메일 오류 유형은 [Adobe Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#email-error-types){target="_blank"}에 나와 있습니다.
 
 +++
 
@@ -157,7 +163,7 @@ ht-degree: 23%
 
 **[!UICONTROL 유형별 오류 분석]** 테이블 및 그래프에는 각 도메인 유형에 대해 발생할 수 있는 오류에 대한 사용 가능한 데이터가 포함되어 있습니다. 지표는 아래에 자세히 설명되어 있습니다.
 
-이 보고서에 표시된 오류는 격리 프로세스를 트리거합니다. 격리 관리에 대한 자세한 내용은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/failures/delivery-failures.html?lang=ko){target="_blank"}를 참조하세요.
+이 보고서에 표시된 오류는 격리 프로세스를 트리거합니다. 격리 관리에 대한 자세한 내용은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/failures/delivery-failures.html){target="_blank"}를 참조하세요.
 
 ![유형 그래프 및 테이블당 오류 분류의 스크린샷](assets/campaign_report_email_6.png){zoomable="yes"}
 

@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '998'
-ht-degree: 33%
+source-wordcount: '1031'
+ht-degree: 32%
 ---
 # 이메일 준비 및 전송 {#prepare-send}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일을 준비하여 즉시 또는 일정에 따라 보내고, 전송을 일시 중단하거나 중지하고, 배달 실행을 제어할 수 있도록 KPI를 확인하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 전송 준비 {#prepare}
 
@@ -24,7 +30,7 @@ ht-degree: 33%
 
 게재를 준비하는 동안 대상 모집단을 계산하고 대상에 포함된 각 프로필에 대해 메시지 콘텐츠를 생성합니다. 준비가 완료되면 메시지를 즉시 또는 예약된 날짜 및 시간에 보낼 준비가 됩니다.
 
-게재를 준비하는 동안 사용되는 유효성 검사 규칙은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/send.html?lang=ko){target="_blank"}에 설명되어 있습니다.
+게재를 준비하는 동안 사용되는 유효성 검사 규칙은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/send.html){target="_blank"}에 설명되어 있습니다.
 
 전송을 준비하는 주요 단계는 아래에 나와 있습니다.
 

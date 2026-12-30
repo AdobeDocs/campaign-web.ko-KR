@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 44%
+source-wordcount: '416'
+ht-degree: 40%
 ---
 # 게재 보고서 시작하기 {#reports}
 
@@ -27,6 +27,12 @@ ht-degree: 44%
 >id="acw_campaign_reporting_deliveries_selection"
 >title="집계된 게재 보고"
 >abstract="집계된 데이터 보고서를 표시하려면 두 개 이상의 게재를 선택합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 대시보드에서 보고서에 액세스하고 표시할 보고서를 선택한 다음 특정 게재 또는 연락 날짜를 선택하여 되풀이되는 게재 결과의 범위를 좁히는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **게재 보고서**&#x200B;는 각 채널 전반의 **게재**&#x200B;에만 초점을 맞춘 심층적인 인사이트와 데이터를 제공합니다. 이러한 보고서는 개별 게재의 성능, 효율성 및 결과에 대한 자세한 정보를 제공하며 포괄적인 개요를 제공합니다.
 

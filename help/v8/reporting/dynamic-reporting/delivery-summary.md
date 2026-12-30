@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '228'
+source-wordcount: '265'
 ht-degree: 1%
 ---
 # 게재 요약{#delivery-summary}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 게재 통계를 통해 전자 메일 전송 결과를 분석하고, 열기 및 클릭을 통해 수신자 참여를 추적하고, 도메인 다시 파티션을 사용하여 받는 사람 도메인 간 게재 상태를 비교하여 게재의 성공 여부를 측정하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 게재 요약]** 보고서에는 전자 메일 또는 여러 전자 메일과 관련된 기본 정보가 자세히 설명되어 있습니다.
 

@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '378'
-ht-degree: 1%
+source-wordcount: '409'
+ht-degree: 0%
 ---
 # 패널 추가{#adding-panels}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 구성 요소 및 세그먼트를 포함하는 빈 패널 및 자유 형식 테이블을 추가한 다음 열 설정을 조정하여 선택한 행에서 시각화를 만들기 전에 보고서 데이터를 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## 빈 패널 추가 {#adding-a-blank-panel}
 

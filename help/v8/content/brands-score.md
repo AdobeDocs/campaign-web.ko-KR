@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '510'
+source-wordcount: '547'
 ht-degree: 4%
 ---
 # 콘텐츠 평가 {#brands-score}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!UICONTROL 브랜드 정렬]을 사용하여 게시된 브랜드 지침에 따라 캠페인 콘텐츠를 평가한 다음 콘텐츠 품질을 독립적으로 평가하여, 이메일 콘텐츠가 나가기 전에 브랜드에 맞게 조정되는지 확인할 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

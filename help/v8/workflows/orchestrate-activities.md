@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1827'
+source-wordcount: '1862'
 ht-degree: 9%
 ---
 # 활동 조율 {#orchestrate}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 시각적 워크플로 캔버스에서 활동을 추가 및 연결하고, 도구 모음을 사용하여 다이어그램을 탐색 및 조작하고, 변경 사항을 저장하거나 버려서 워크플로우를 구성하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 [워크플로우를 만든](create-workflow.md)후에는 워크플로우 메뉴에서든 캠페인 내에서든 다른 작업을 조정할 수 있습니다. 이를 위해 워크플로 다이어그램을 구성할 수 있는 시각적 캔버스가 제공됩니다. 이 다이어그램 내에서 다양한 활동을 추가하고 순차적 순서로 연결할 수 있습니다. 가로 및 세로 스크롤 막대가 캔버스 주위에 표시되므로 보려는 영역으로 직접 드래그하여 큰 워크플로를 탐색할 수 있습니다.
 

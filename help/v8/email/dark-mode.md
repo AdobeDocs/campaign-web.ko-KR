@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1519'
-ht-degree: 10%
+source-wordcount: '1557'
+ht-degree: 9%
 ---
 # 다크 모드 콘텐츠 관리 {#dark-mode}
 
@@ -48,6 +48,12 @@ ht-degree: 10%
 >id="ac_edition_darkmode_preview"
 >title="다크 모드로 전환"
 >abstract="다크 모드로 전환하여 지원되는 이메일 클라이언트에서 어떻게 렌더링되는지 미리 확인합니다. <br>최종 렌더링은 수신자의 이메일 클라이언트에 따라 다릅니다. 모든 이메일 클라이언트가 다크 모드를 지원하지 않음에 유의하여 주십시오."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 다크 모드 동작 및 전자 메일 클라이언트 제한을 처리하고, [!DNL Adobe Campaign] 전자 메일 Designer에서 기본 렌더링을 미리 보고, 지원 클라이언트를 위한 사용자 지정 스타일을 정의하면 다크 모드가 켜져 있을 때 전자 메일을 읽을 수 있습니다.
+
+>[!ENDSHADEBOX]
 
 전자 메일을 디자인할 때 [!DNL Adobe Campaign] [전자 메일 Designer](get-started-email-designer.md)을(를) 사용하면 **[!UICONTROL 어두운 모드]** 보기로 전환할 수 있습니다.
 

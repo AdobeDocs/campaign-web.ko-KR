@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1500'
+source-wordcount: '1533'
 ht-degree: 24%
 ---
 # 비즈니스 규칙 작업 (유형화) {#typologies}
@@ -35,6 +35,12 @@ ht-degree: 24%
 >title="필터링"
 >abstract=" 사용 가능한 유형 규칙에는 두 가지가 있습니다. <br/><br/>**제어** 규칙은 문자 표시, SMS 길이, 주소 형식 또는 URL 단축과 같이 메시지 품질과 유효성을 전송 전에 보장하는 규칙입니다. <br/><br/>**필터링** 규칙은 연령, 지역, 국가 또는 전화번호와 같은 특정 기준에 따라 타깃 대상자 세그먼트를 제외합니다."
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 비즈니스 규칙을 그룹화하고, 유형화 및 유형화 규칙을 만들고, 메시지에 적용하여 게재 전송을 제어하고, 필터링하고, 모니터링하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
+
 ## 유형화 기본 정보
 
 유형화를 통해 모든 게재에서 비즈니스 사례를 표준화할 수 있습니다. **유형화**&#x200B;은(는) 게재 전송을 제어하고, 필터링하고, 우선 순위를 지정할 수 있는 **유형화 규칙**&#x200B;의 컬렉션입니다. 유형화 규칙 내의 기준과 일치하는 프로필은 준비 단계에 게재 대상자에서 제외됩니다.
@@ -47,7 +53,7 @@ ht-degree: 24%
 
 >[!NOTE]
 >
->**[!UICONTROL 유형화 규칙]** 목록에는 지금까지 웹 사용자 인터페이스 또는 클라이언트 콘솔에서 만든 모든 기존 규칙이 표시됩니다. 그러나 웹 사용자 인터페이스에서는 **컨트롤** 및 **필터링** 규칙만 만들 수 있습니다. 압력 또는 용량 규칙과 같은 다른 유형의 유형화 규칙을 만들려면 Campaign v8 클라이언트 콘솔을 사용하십시오. [클라이언트 콘솔에서 유형화 규칙을 만드는 방법을 알아봅니다](https://experienceleague.adobe.com/ko/docs/campaign/automation/campaign-optimization/campaign-typologies){target="_blank"}
+>**[!UICONTROL 유형화 규칙]** 목록에는 지금까지 웹 사용자 인터페이스 또는 클라이언트 콘솔에서 만든 모든 기존 규칙이 표시됩니다. 그러나 웹 사용자 인터페이스에서는 **컨트롤** 및 **필터링** 규칙만 만들 수 있습니다. 압력 또는 용량 규칙과 같은 다른 유형의 유형화 규칙을 만들려면 Campaign v8 클라이언트 콘솔을 사용하십시오. [클라이언트 콘솔에서 유형화 규칙을 만드는 방법을 알아봅니다](https://experienceleague.adobe.com/en/docs/campaign/automation/campaign-optimization/campaign-typologies){target="_blank"}
 
 메시지에 유형화를 적용하는 주요 단계는 다음과 같습니다.
 
@@ -103,7 +109,7 @@ ht-degree: 24%
 
 >[!NOTE]
 >
->현재 웹 사용자 인터페이스에서 **컨트롤** 및 **필터링** 유형화 규칙만 만들 수 있습니다. 다른 유형의 규칙을 만들려면 클라이언트 콘솔을 사용하십시오. [클라이언트 콘솔에서 유형화 규칙을 만드는 방법을 알아봅니다](https://experienceleague.adobe.com/ko/docs/campaign/automation/campaign-optimization/campaign-typologies){target="_blank"}
+>현재 웹 사용자 인터페이스에서 **컨트롤** 및 **필터링** 유형화 규칙만 만들 수 있습니다. 다른 유형의 규칙을 만들려면 클라이언트 콘솔을 사용하십시오. [클라이언트 콘솔에서 유형화 규칙을 만드는 방법을 알아봅니다](https://experienceleague.adobe.com/en/docs/campaign/automation/campaign-optimization/campaign-typologies){target="_blank"}
 
 유형화 규칙을 만들려면 다음 단계를 수행합니다.
 

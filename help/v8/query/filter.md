@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '450'
+source-wordcount: '487'
 ht-degree: 0%
 ---
 # 필터 목록 {#filter-lists}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 상황에 맞는 필터를 Adobe Campaign 웹 목록에 적용한 다음 쿼리 모델러를 사용하여 사용자 지정 필터링 규칙을 만들어 목록에 표시되는 정보를 나만의 기준으로 구체화하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 웹은 각 객체 목록 내에 필터를 제공하므로 특정 컨텍스트 기준에 따라 정보를 필터링할 수 있습니다. 예를 들어 상태, 채널, 연락 날짜 또는 폴더를 기반으로 게재를 필터링할 수 있습니다. 증명을 숨길 수도 있습니다.
 

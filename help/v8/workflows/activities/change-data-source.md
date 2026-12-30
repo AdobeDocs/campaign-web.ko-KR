@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '395'
-ht-degree: 13%
+source-wordcount: '431'
+ht-degree: 12%
 ---
 # 데이터 소스 변경 {#change-data-source}
 
@@ -23,13 +23,19 @@ ht-degree: 13%
 >title="데이터 소스 변경"
 >abstract="**데이터 소스 변경** 활동을 사용하면 워크플로의 작업 테이블에 대해 다른 데이터 소스를 선택할 수 있습니다."
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 데이터 원본 변경을 사용하여 다른 데이터베이스에서 워크플로 작업 테이블을 처리하고, 활동을 구성하고, VIP 고객을 대상으로 하는 예제에 따라 데이터베이스 전반의 데이터를 관리하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
+
 **데이터 원본 변경** 활동은 **타깃팅** 활동입니다. 이 활동을 사용하면 워크플로우의 작업 테이블에서 사용되는 데이터 소스를 변경할 수 있습니다. 이를 통해 다양한 데이터베이스에서 데이터를 관리하고 성능을 향상시킬 수 있으므로 보다 유연하게 작업할 수 있습니다.
 
 워크플로우에서 전환을 통해 한 활동에서 다른 활동으로 전송된 데이터는 임시 **작업 테이블**&#x200B;에 저장됩니다. 기본적으로 작업 테이블은 처리된 데이터의 소스와 동일한 데이터베이스에 생성됩니다. 예를 들어 클라우드 데이터베이스에 저장된 &quot;프로필&quot; 테이블을 쿼리할 때 동일한 클라우드 데이터베이스에 작업 테이블이 만들어집니다.
 
 경우에 따라 현재 데이터베이스에서 데이터를 사용할 수 없거나 단일 작업을 수행하기에 충분히 효율적이지 않습니다. 따라서 워크플로우가 **[!UICONTROL 데이터 원본 변경]** 활동을 추가하여 다른 데이터베이스를 사용하여 이러한 작업을 수행하도록 해야 할 수 있습니다.
 
-Campaign 아키텍처에 대한 자세한 내용은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/config/architecture/architecture.html?lang=ko)를 참조하세요.
+Campaign 아키텍처에 대한 자세한 내용은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/config/architecture/architecture.html)를 참조하세요.
 
 >[!IMPORTANT]
 >

@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '661'
-ht-degree: 27%
+source-wordcount: '694'
+ht-degree: 25%
 ---
 # DM 채널에 대한 전역 보고서 {#global-report-direct}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign 인스턴스 전체의 성공적인 게재 및 오류를 이해할 수 있도록 채널 수준 DM 게재 지표를 읽고, 타깃팅된 대상 데이터를 분석하고, 게재 통계를 해석하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 DM 글로벌 보고서는 채널 수준의 트래픽 및 참여 지표에 대한 포괄적인 개요를 사용자에게 제공합니다.
 
@@ -74,7 +80,7 @@ DM 글로벌 보고서는 채널 수준의 트래픽 및 참여 지표에 대한
 
 * **[!UICONTROL 게재할 메시지]**: 게재를 준비한 후 게재할 총 메시지 수입니다.
 
-* **&#x200B;**: 주소 누락, 격리 또는 차단 목록 제외 등 규칙을 적용할 때 분석 중에 무시된 총 주소 수입니다.
+* ****: 주소 누락, 격리 또는 차단 목록 제외 등 규칙을 적용할 때 분석 중에 무시된 총 주소 수입니다.
 
 +++
 

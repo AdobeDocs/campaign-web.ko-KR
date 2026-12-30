@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '689'
-ht-degree: 26%
+source-wordcount: '722'
+ht-degree: 25%
 ---
 # SMS 채널에 대한 전역 보고서 {#campaign-reports-sms}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Campaign 인스턴스에서 성공적인 메시지, 오류 및 격리를 이해할 수 있도록 채널 수준 SMS 게재 요약을 읽고, 타깃팅된 대상 데이터를 분석하고, 게재 통계를 해석하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 글로벌 보고서는 채널 수준의 트래픽 및 참여 지표에 대한 포괄적인 개요를 사용자에게 제공합니다.
 
@@ -69,7 +75,7 @@ ht-degree: 26%
 
 * **[!UICONTROL 게재할 메시지]**: 게재를 준비한 후 게재할 총 메시지 수입니다.
 
-* **&#x200B;**: 주소 누락, 격리 또는 차단 목록 제외 등 규칙을 적용할 때 분석 중에 무시된 총 주소 수입니다.
+* ****: 주소 누락, 격리 또는 차단 목록 제외 등 규칙을 적용할 때 분석 중에 무시된 총 주소 수입니다.
 
 +++
 
@@ -94,7 +100,7 @@ ht-degree: 26%
 
 * **[!UICONTROL 새 격리]**: 배달할 메시지 수와 관련하여 배달 실패 후 격리된 총 주소 수(예: 사용자 알 수 없음, 잘못된 도메인)입니다.
 
-  SMS 오류 유형은 [Adobe Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=ko#sms-quarantines){target="_blank"}에 나와 있습니다.
+  SMS 오류 유형은 [Adobe Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#sms-quarantines){target="_blank"}에 나와 있습니다.
 
 +++
 
@@ -107,7 +113,7 @@ ht-degree: 26%
 
 **[!UICONTROL 제외 이유]** 그래프 및 표에는 대상 프로필에서 제외된 사용자 프로필이 SMS 게재를 받지 못하는 이유가 표시됩니다.
 
-오류 유형은 [Adobe Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=ko#email-error-types){target="_blank"}에 나와 있습니다.
+오류 유형은 [Adobe Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#email-error-types){target="_blank"}에 나와 있습니다.
 
 ![SMS 게재 제외의 이유를 보여 주는 제외 원인 보고서의 스크린샷입니다.](assets/global_report_sms_causes_exclusion.png){zoomable="yes"}
 

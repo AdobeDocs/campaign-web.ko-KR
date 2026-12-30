@@ -22,18 +22,24 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 2%
+source-wordcount: '358'
+ht-degree: 1%
 ---
 # 게재 알림 시작하기 {#gs-delivery-alerting}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자 그룹이 게재 실행을 모니터링하고 문제에 신속하게 대응할 수 있도록 게재 경고 전자 메일 알림의 내용을 읽고 게재 경고를 설정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 게재 경고는 사용자 그룹이 게재 실행에 대한 정보가 포함된 이메일 알림을 자동으로 수신할 수 있는 경고 관리 시스템입니다. 수신자는 Adobe Campaign에서 처리하는 진행 중인 게재를 모니터링하고 문제가 발생하는 경우 적절한 조치를 취합니다.
 
 알림은 Adobe Campaign 웹 사용자 인터페이스를 통해 정의된 특정 경고 기준에 따라 사용자 정의됩니다.
 
-게재 실패 관리에 대한 자세한 내용은 [Adobe Campaign v8(콘솔) 설명서](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/send/failures/delivery-failures#send){target="_blank"}를 참조하세요.
+게재 실패 관리에 대한 자세한 내용은 [Adobe Campaign v8(콘솔) 설명서](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/failures/delivery-failures#send){target="_blank"}를 참조하세요.
 
 ## 이메일 알림 콘텐츠 {#content}
 

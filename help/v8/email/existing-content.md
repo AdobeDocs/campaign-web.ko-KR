@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '330'
-ht-degree: 26%
+source-wordcount: '370'
+ht-degree: 23%
 ---
 # 이메일 콘텐츠 가져오기 {#existing-content}
 
@@ -22,6 +22,12 @@ ht-degree: 26%
 >id="acw_deliveries_email_import_content"
 >title="기존 이메일 콘텐츠 사용"
 >abstract="이메일 디자이너를 사용하면 기존 HTML 콘텐츠를 가져올 수 있습니다. 이 콘텐츠는 스타일 시트가 통합된 HTML 파일이거나 HTML 파일, 스타일 시트(.css) 및 이미지가 있는 .zip 폴더일 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** HTML 파일 또는 ZIP 패키지를 이메일 Designer으로 가져오고, 편집할 콘텐츠를 변환하고, 결과 이메일을 템플릿으로 저장하여 이미 가지고 있는 HTML 콘텐츠를 다시 사용하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이메일 Designer에서 기존 HTML 콘텐츠를 가져올 수 있습니다. 이 콘텐츠는 다음 중 하나일 수 있습니다.
 
@@ -66,4 +72,4 @@ HTML 콘텐츠가 포함된 파일을 가져오려면 아래 단계를 따르십
 
 HTML을 업로드하여 이메일을 만들고, 이메일 Designer과 호환되도록 하며, 템플릿으로 변환하는 방법에 대해 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3447039/?captions=kor&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3427633/?quality=12)

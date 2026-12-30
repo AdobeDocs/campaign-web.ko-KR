@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '441'
-ht-degree: 14%
+source-wordcount: '478'
+ht-degree: 13%
 ---
 # 프로필 시작하기 {#profiles}
 
@@ -24,6 +24,12 @@ ht-degree: 14%
 >id="acw_recipients_list"
 >title="프로필"
 >abstract="프로필은 Adobe Campaign에서 전송된 메시지를 수신하기 위해 타기팅된 기록입니다. 권한에 따라 이 목록에서 프로필의 세부 정보를 볼 수 있습니다. 필터링 옵션을 사용하여 이 목록을 찾아볼 수 있습니다. 일부 프로필 속성을 편집하고 업데이트할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 대상 만들기 및 개인화에 프로필을 사용하는 방법을 알아보고, 프로필 목록을 열어 레코드를 필터링하고 액세스가 허용된 데이터를 모니터링하고 관리할 수 있도록 세부 정보를 검토하십시오.
+
+>[!ENDSHADEBOX]
 
 ## 프로필이란? {#what}
 
@@ -55,4 +61,4 @@ ht-degree: 14%
 
 Campaign 웹 사용자 인터페이스를 사용하여 프로필에 액세스, 관리 및 탐색하는 방법을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3448371?captions=kor&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3427293?quality=12)

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '161'
-ht-degree: 26%
+source-wordcount: '199'
+ht-degree: 21%
 ---
 # 표현식 편집기에서 표현식 조각 추가 {#expression}
 
@@ -25,6 +25,12 @@ ht-degree: 26%
 >id="acw_fragments_list"
 >title="조각"
 >abstract="현재 샌드박스에서 생성된 모든 표현식 조각이 이 목록에 표시됩니다. 조각을 사용하려면 + 버튼을 클릭하여 조각 ID를 편집기에 추가합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!UICONTROL 조각] 메뉴에서 식 조각을 선택하고 해당 ID를 콘텐츠에 삽입하며 [!UICONTROL 초안] 게재 간에 편집이 동기화되어 조각을 사용하는 모든 게재가 최신 상태로 유지되는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 <!-- pas vu dans l'UI-->
 

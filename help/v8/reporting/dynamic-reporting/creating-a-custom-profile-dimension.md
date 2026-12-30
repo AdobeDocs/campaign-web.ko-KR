@@ -15,12 +15,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '517'
+source-wordcount: '554'
 ht-degree: 2%
 ---
 # 프로필 차원 만들기{#creating-a-custom-profile-dimension}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 사용자 지정 필드로 받는 사람 및 게재 로그 스키마를 확장하고 해당 필드를 보고 차원에 연결하고 차원을 사용하여 사용자 프로필 데이터로 동적 보고서를 분류하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 수신자 스키마 확장 중에 생성된 프로필 데이터를 기반으로 보고서를 만들고 관리할 수도 있습니다.
 
@@ -36,7 +42,7 @@ ht-degree: 2%
 
    ![](assets/custom_field_1.png)
 
-1. 사용자 지정 수신자 스키마를 식별하고 선택합니다. 기본 제공 nms:recipient 스키마를 아직 확장하지 않은 경우 [이 절차](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema)를 참조하십시오.
+1. 사용자 지정 수신자 스키마를 식별하고 선택합니다. 기본 제공 nms:recipient 스키마를 아직 확장하지 않은 경우 [이 절차](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema)를 참조하십시오.
 
 1. 스키마 편집기에 사용자 정의 필드를 추가합니다.
 
@@ -50,7 +56,7 @@ ht-degree: 2%
 
 1. **[!UICONTROL 저장]**&#x200B;을 클릭합니다.
 
-1. 그런 다음 사용자 정의 broadLogRcp 스키마를 식별하고 선택합니다. 기본 제공 게재 로그 스키마를 아직 확장하지 않은 경우 [이 절차](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema)를 참조하세요.
+1. 그런 다음 사용자 정의 broadLogRcp 스키마를 식별하고 선택합니다. 기본 제공 게재 로그 스키마를 아직 확장하지 않은 경우 [이 절차](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema)를 참조하세요.
 
 1. 스키마 편집기에 수신자 스키마와 동일한 사용자 지정 필드를 추가합니다.
 
@@ -58,7 +64,7 @@ ht-degree: 2%
 
 1. **[!UICONTROL 저장]**&#x200B;을 클릭합니다.
 
-1. 스키마에 수정 사항을 적용하려면 **[!UICONTROL 도구]** > **[!UICONTROL 고급]** > **[!UICONTROL 데이터베이스 구조 업데이트]**&#x200B;를 통해 데이터베이스 업데이트 마법사를 시작하고 데이터베이스 구조 업데이트를 실행하십시오. [자세히 알아보기](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/developer/shemas-forms/update-database-structure)
+1. 스키마에 수정 사항을 적용하려면 **[!UICONTROL 도구]** > **[!UICONTROL 고급]** > **[!UICONTROL 데이터베이스 구조 업데이트]**&#x200B;를 통해 데이터베이스 업데이트 마법사를 시작하고 데이터베이스 구조 업데이트를 실행하십시오. [자세히 알아보기](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/shemas-forms/update-database-structure)
 
    ![](assets/custom_field_4.png)
 

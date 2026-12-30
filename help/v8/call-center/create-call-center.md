@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '759'
+source-wordcount: '795'
 ht-degree: 4%
 ---
 # 콜센터 게재 만들기 및 전송 {#create-call-center}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 독립 실행형 콜센터 게재를 만들고, 대상자를 정의하고, 콘텐츠를 편집한 다음, 연락처 센터에 대한 추출 파일을 생성할 수 있도록 미리 보고, 테스트하고, 전송하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 독립 실행형 콜 센터 게재를 만들거나 캠페인 워크플로우의 컨텍스트에서 콜 센터 게재를 만들 수 있습니다. 아래 단계에서는 독립 실행형(일회성) 게재 절차를 자세히 설명합니다. 캠페인 워크플로우의 컨텍스트에서 작업하는 경우 만들기 단계는 [이 섹션](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow)에 자세히 설명되어 있습니다.
 

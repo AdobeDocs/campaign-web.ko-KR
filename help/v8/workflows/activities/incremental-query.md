@@ -14,9 +14,9 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '717'
+source-wordcount: '753'
 ht-degree: 11%
 ---
 # 증분 쿼리 {#incremental-query}
@@ -35,6 +35,12 @@ ht-degree: 11%
 >id="acw_orchestration_incrementalquery_processeddata"
 >title="증분 쿼리 처리된 데이터"
 >abstract="증분 쿼리 처리된 데이터"
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 이전 결과를 제외하는 예약된 증분 쿼리 실행을 사용하여 새 레코드만 타겟팅하는 방법에 대해 알아보고, 활동을 구성하고, 주간 뉴스레터 구독 예제를 따라 동일한 프로필에 두 번 도달하지 않도록 합니다.
+
+>[!ENDSHADEBOX]
 
 **증분 쿼리** 활동은 일정에 따라 데이터베이스를 쿼리할 수 있는 **타깃팅** 활동입니다. 이 활동이 실행될 때마다 이전 실행의 결과가 제외됩니다. 이렇게 하면 새 요소만 타겟팅할 수 있습니다.
 

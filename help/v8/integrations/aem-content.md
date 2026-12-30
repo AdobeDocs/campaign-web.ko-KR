@@ -19,18 +19,24 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '615'
-ht-degree: 5%
+source-wordcount: '649'
+ht-degree: 4%
 ---
 # [!DNL Adobe Experience Manager as a Cloud Service]&#x200B;(으)로 템플릿 관리{#aem-assets}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Experience Manager에서 직접 전자 메일 콘텐츠를 관리할 수 있도록 [!DNL Adobe Experience Manager as a Cloud Service]과(와) Adobe Campaign Web Integration을 사용하고, 템플릿을 만들고, 전자 메일 게재로 가져오는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 ## [!DNL Adobe Experience Manager as a Cloud Service] 시작{#create-aem}
 
 Adobe Campaign 웹 인터페이스와 Adobe Experience Manager의 통합을 통해 Adobe Experience Manager 플랫폼 내에서 직접 이메일 게재 콘텐츠 및 양식을 간소화하고 관리할 수 있습니다.
 
-![](assets/do-not-localize/book.png) [Adobe Experience Manager as a Cloud Service에 대해 자세히 알아보기](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/getting-started/quick-start.html?lang=ko)
+![](assets/do-not-localize/book.png)[Adobe Experience Manager as a Cloud Service에 대해 자세히 알아보기](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/getting-started/quick-start.html?lang=en)
 
 ## [!DNL Adobe Experience Manager as a Cloud Service]에서 템플릿 만들기{#create-aem-template}
 
@@ -46,7 +52,7 @@ Adobe Campaign 웹 인터페이스와 Adobe Experience Manager의 통합을 통�
 
    ![[템플릿 선택 및 이름 지정 필드를 보여주는 &quot;Adobe Campaign 이메일&quot; 스크린샷입니다.]](assets/aem_2.png)
 
-1. Adobe Campaign의 개인화 필드와 같은 구성 요소를 추가하여 이메일 콘텐츠를 사용자 정의합니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/authoring/aem-adobe-campaign/campaign.html?lang=ko#editing-email-content)
+1. Adobe Campaign의 개인화 필드와 같은 구성 요소를 추가하여 이메일 콘텐츠를 사용자 정의합니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/authoring/aem-adobe-campaign/campaign.html?lang=en#editing-email-content)
 
 1. 이메일이 준비되면 **[!UICONTROL 페이지 정보]** 메뉴로 이동한 다음 **[!UICONTROL 워크플로우 시작]**&#x200B;을 클릭합니다.
 

@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '286'
-ht-degree: 4%
+source-wordcount: '322'
+ht-degree: 3%
 ---
 # 구성 요소 추가{#adding-components}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 질문에 답변하는 동적 보고서를 작성할 수 있도록 차원, 지표, 세그먼트 및 기간을 선택하고, 패널로 끌어서 놓고, 행 설정 및 검색을 사용하여 자유 형식 테이블을 구체화하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 구성 요소를 사용하여 다양한 차원, 지표 및 기간을 사용하여 보고서를 사용자 지정할 수 있습니다.
 

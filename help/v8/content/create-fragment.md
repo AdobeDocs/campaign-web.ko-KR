@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1038'
-ht-degree: 23%
+source-wordcount: '1078'
+ht-degree: 22%
 ---
 # 콘텐츠 조각 만들기 {#fragments}
 
@@ -25,6 +25,12 @@ ht-degree: 23%
 >id="acw_fragments_create"
 >title="자신만의 콘텐츠 조각 정의"
 >abstract="조각 속성과 만들고자 하는 조각의 유형을 정의합니다. 그런 다음 이메일 디자이너나 표현식 편집기를 사용하여 조각의 내용을 구성할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전용 메뉴에서 콘텐츠 조각을 만들고, 전자 메일 콘텐츠의 일부를 시각적 조각으로 저장하고, 저장된 조각을 모든 게재 또는 콘텐츠 템플릿에서 사용할 수 있도록 편집, 삭제, 보관 또는 복제하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 <!-- pas vu dans l'UI-->
 
@@ -53,7 +59,7 @@ ht-degree: 23%
 
 콘텐츠 조각을 처음부터 만들려면 아래 단계를 수행합니다.
 
-1. [콘텐츠 관리&#x200B;]&#x200B;**>**&#x200B;[!UICONTROL &#x200B;조각&#x200B;]&#x200B;**왼쪽 메뉴를 통해 조각 목록에 액세스(#access-manage-fragments)하고**&#x200B;[!UICONTROL &#x200B;조각 만들기&#x200B;]&#x200B;**를 선택합니다.**
+1. [콘텐츠 관리&#x200B;]**>**[!UICONTROL &#x200B;조각&#x200B;]**왼쪽 메뉴를 통해 조각 목록에 액세스](#access-manage-fragments)하고**[!UICONTROL &#x200B;조각 만들기&#x200B;]**를 선택합니다.**[!UICONTROL 
 
    ![조각 만들기 옵션을 표시하는 조각 목록 화면](assets/fragments-list.png)
 

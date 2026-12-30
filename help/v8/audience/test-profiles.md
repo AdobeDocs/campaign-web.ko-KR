@@ -42,10 +42,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '645'
-ht-degree: 15%
+source-wordcount: '682'
+ht-degree: 14%
 ---
 # 테스트 프로필 만들기 및 관리 {#create-test-profiles}
 
@@ -54,11 +54,17 @@ ht-degree: 15%
 >title="테스트 프로필 만들기"
 >abstract="테스트 프로필은 메시지를 보내기 전에 개인화 및 렌더링을 미리 보고 테스트할 수 있도록 해 주는 추가 수신자입니다. 메시지 내용을 미리 볼 때 테스트 프로필을 선택하고 테스트 프로필에 교정쇄를 보내 메시지 내용과 설정을 제어하고 검증할 수 있습니다."
 
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 테스트 프로필에 액세스하고 관리하는 방법, 제어된 연락처 정보를 사용하여 프로필을 만드는 방법, 개인화를 미리 보고 증명을 받는 방법 등을 배워 대상자에게 메시지를 보내기 전에 유효성을 검사할 수 있습니다.
+
+>[!ENDSHADEBOX]
+
 테스트 프로필은 증명을 보내고 메시지 콘텐츠와 설정을 확인하는 데 사용됩니다. 이러한 프로필은 메시지를 보내기 전에 개인화 및 렌더링을 미리 보고 테스트할 수 있는 추가 수신자입니다. 메시지 콘텐츠를 미리 볼 때 테스트 프로필을 선택하고 테스트 프로필에 증명을 전송하여 메시지 콘텐츠와 설정을 제어하고 확인할 수 있습니다.
 
 ➡️ [비디오에서 이 기능 살펴보기](#video)
 
-<!--Learn more about test profiles in the [Campaign v8 (client console) documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/test-profiles.html?lang=ko){target="_blank"}.-->
+<!--Learn more about test profiles in the [Campaign v8 (client console) documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/test-profiles.html){target="_blank"}.-->
 
 테스트 프로필에 증명을 보내는 단계는 [이 섹션](../preview-test/test-deliveries.md#test-profiles)에 자세히 설명되어 있습니다.
 
@@ -147,4 +153,4 @@ You do not need to enter all fields of each tab when creating a seed address. Mi
 
 Campaign 웹 사용자 인터페이스를 사용하여 테스트 프로필을 만들고 관리하는 방법을 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3442902?captions=kor&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3442844?quality=12)

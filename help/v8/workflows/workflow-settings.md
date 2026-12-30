@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1087'
+source-wordcount: '1122'
 ht-degree: 26%
 ---
 # 워크플로 설정 구성 {#workflow-settings}
@@ -22,6 +22,12 @@ ht-degree: 26%
 >id="acw_workflow_creation_properties"
 >title="워크플로 속성"
 >abstract="이 화면에서 워크플로를 만들고 레이블을 지정하는 데 사용할 템플릿을 선택합니다. **추가 옵션** 섹션을 확장하여 워크플로 내부 이름, 해당 폴더, 시간대, 감독자 그룹 등의 추가적인 설정을 구성합니다. 오류 발생 시 운영자에게 알림을 전송할 수 있도록 감독자 그룹을 선택하는 것을 강력히 권장합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 워크플로우 속성을 구성하고, 세그먼테이션 및 실행 설정을 설정하고, 오류 관리 동작을 정의한 다음 초기화 스크립트를 사용하여 변수를 설정하거나 특정 워크플로우의 활동 속성을 수정하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 캔버스에서 워크플로우를 만들거나 워크플로우 활동을 오케스트레이션할 때 워크플로우와 관련된 고급 설정에 액세스합니다. 예를 들어 워크플로우에 대한 특정 시간대를 설정하거나, 오류 발생 시 워크플로우의 동작 방식을 관리하거나, 워크플로우 내역이 삭제되는 지연 시간을 관리합니다.
 
@@ -45,7 +51,7 @@ ht-degree: 26%
 * 목록에 표시되는 워크플로의 **[!UICONTROL 레이블]**.
 * 워크플로의 **[!UICONTROL 내부 이름]**&#x200B;입니다.
 * 워크플로우를 저장할 **[!UICONTROL 폴더]**&#x200B;입니다.
-* 모든 워크플로우의 활동에서 사용할 기본 **[!UICONTROL 시간대]**&#x200B;입니다. 기본적으로 워크플로우의 시간대는 현재 캠페인 연산자에 대해 정의된 시간대입니다.
+* 모든 워크플로우의 활동에서 사용할 기본 **[!UICONTROL 시간대]**입니다. 기본적으로 워크플로우의 시간대는 현재 캠페인 연산자에 대해 정의된 시간대입니다.
 가능한 값:
   * Adobe Campaign 응용 프로그램 서버의 시간대를 사용하려면 **서버 시간대를**&#x200B;하세요.
   * **연산자 시간대** - 클라이언트 콘솔의 연산자 프로필에 정의된 대로 워크플로를 실행하는 Adobe Campaign 연산자의 시간대를 사용합니다.

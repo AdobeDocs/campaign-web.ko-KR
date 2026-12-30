@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '230'
+source-wordcount: '266'
 ht-degree: 3%
 ---
 # 보고서 기간 정의{#defining-the-report-period}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 기본 캠페인 및 게재 날짜 범위를 설정하고 사용자 지정 날짜 또는 사전 설정 기간을 선택하여 선택한 이벤트 날짜가 보고서에 표시되는 데이터에 미치는 영향을 제어할 수 있도록 하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >

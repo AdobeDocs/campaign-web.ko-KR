@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '898'
+source-wordcount: '936'
 ht-degree: 18%
 ---
 # 쿼리 모델러로 작업 {#segment-builder}
@@ -32,6 +32,12 @@ ht-degree: 18%
 >id="acw_deliveries_refine_target"
 >title="대상 조정"
 >abstract="이들 규칙은 클라이언트 콘솔에서만 변경할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 다양한 기준으로 데이터베이스를 필터링할 수 있도록 Adobe Campaign 웹 쿼리 모델러를 찾고, 중앙 캔버스에 필터링 규칙을 빌드하고, [!UICONTROL 규칙 속성] 창에서 쿼리 정보를 검토하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 웹 사용자 인터페이스에는 다양한 기준을 기반으로 데이터베이스를 필터링하는 프로세스를 간소화하는 쿼리 모델러가 포함되어 있습니다. 클라이언트 콘솔에서 생성된 쿼리와 완벽하게 호환되므로 웹 사용자 인터페이스로 원활하게 전환할 수 있습니다.
 

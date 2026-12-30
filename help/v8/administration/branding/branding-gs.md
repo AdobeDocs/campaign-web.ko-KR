@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '448'
-ht-degree: 16%
+source-wordcount: '482'
+ht-degree: 15%
 ---
 # 브랜딩 시작 {#branding-gs}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** Adobe Campaign에서 브랜드 ID를 중앙에서 관리하고, 하위 도메인 및 게재 템플릿을 설정하고, 호환성 메모를 검토하여 메시지 전체에 일관된 브랜드 이미지를 제공하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -36,7 +42,7 @@ ht-degree: 16%
 
 Campaign에서 조직의 새 엔터티를 추가하거나 다른 하위 도메인에서 보내야 하는 새 유형의 이메일을 만들 수 있습니다. 이렇게 하려면 아래 단계를 수행합니다.
 
-1. **새 하위 도메인 구성** - Adobe에서 사용할 새 하위 도메인의 경우 첫 번째 단계는 하위 도메인을 구성하는 것입니다. [Campaign Campaign 컨트롤 패널](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/subdomains-branding.html?lang=ko)를 통해 수행하거나 Adobe 기술 담당자에게 문의할 수 있습니다. 하위 도메인 구성 [에 대한 자세한 내용은 이 페이지](https://experienceleague.adobe.com/ko/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/ac-domain-name-setup)를 참조하세요.
+1. **새 하위 도메인 구성** - Adobe에서 사용할 새 하위 도메인의 경우 첫 번째 단계는 하위 도메인을 구성하는 것입니다. [Campaign Campaign 컨트롤 패널](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/subdomains-branding.html?lang=ko)를 통해 수행하거나 Adobe 기술 담당자에게 문의할 수 있습니다. 하위 도메인 구성 [에 대한 자세한 내용은 이 페이지](https://experienceleague.adobe.com/en/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/ac-domain-name-setup)를 참조하세요.
 
    >[!NOTE]
    >
@@ -48,7 +54,7 @@ Campaign에서 조직의 새 엔터티를 추가하거나 다른 하위 도메�
 
 ## 호환성 정보 {#compatibility-note}
 
-새 중앙 브랜딩 모델은 이전에 클라이언트 콘솔에서 사용된 [레거시 브랜딩](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/additional-configurations.html?lang=ko#configuring-multibranding){target="_blank"} 구성과 호환되지 않습니다.
+새 중앙 브랜딩 모델은 이전에 클라이언트 콘솔에서 사용된 [레거시 브랜딩](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/additional-configurations.html#configuring-multibranding){target="_blank"} 구성과 호환되지 않습니다.
 
 기존 접근 방식에서 고객은 extAccount 양식을 확장하고 **브랜딩** 탭을 사용하여 브랜딩을 구현했습니다.
 

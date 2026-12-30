@@ -36,10 +36,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1109'
-ht-degree: 19%
+source-wordcount: '1144'
+ht-degree: 18%
 ---
 # 게재 템플릿 사용 {#work-with-delivery-templates}
 
@@ -47,6 +47,12 @@ ht-degree: 19%
 >id="acw_delivery_template_for_campaign"
 >title="게재 템플릿"
 >abstract="디자인 프로세스를 가속화 및 개선하려면 캠페인 전반에 걸쳐 사용자 정의 콘텐츠와 설정을 재사용할 수 있는 게재 템플릿을 생성합니다. 이 기능은 창의적인 디자인을 표준화하여 보다 빠른 캠페인 실행 및 시작을 지원합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 캠페인 간에 콘텐츠와 설정을 재사용할 수 있도록 게재 템플릿에 액세스하고 관리하는 방법, 템플릿을 복제하거나 게재를 전환하거나 새로 시작하여 만드는 방법, 테스트하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 디자인 프로세스를 가속화 및 개선하려면 캠페인 전반에 걸쳐 사용자 정의 콘텐츠와 설정을 재사용할 수 있는 게재 템플릿을 생성합니다. 이 기능은 창의적인 디자인을 표준화하여 보다 빠른 캠페인 실행 및 시작을 지원합니다.
 

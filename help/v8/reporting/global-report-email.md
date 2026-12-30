@@ -21,12 +21,18 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1689'
+source-wordcount: '1723'
 ht-degree: 25%
 ---
 # 이메일 채널에 대한 전역 보고서 {#global-report-direct}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 캠페인 및 게재 결과를 평가할 수 있도록 채널 수준에서 전자 메일 게재 요약을 분석하고, 게재 처리량을 검토하고, 오류 유형 및 도메인별로 비게재를 조사하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 글로벌 보고서는 채널 수준의 트래픽 및 참여 지표에 대한 포괄적인 개요를 사용자에게 제공합니다.
 
@@ -115,7 +121,7 @@ ht-degree: 25%
 
 제외 그래프 및 표는 타겟팅된 프로필에서 제외된 사용자 프로필이 메시지를 받지 못하는 이유를 설명합니다.
 
-전자 메일 오류 유형은 [Adobe Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=ko#email-error-types){target="_blank"}에 나와 있습니다.
+전자 메일 오류 유형은 [Adobe Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#email-error-types){target="_blank"}에 나와 있습니다.
 
 ## 게재 처리량 {#delivery-throughput}
 
@@ -149,7 +155,7 @@ ht-degree: 25%
 
 **[!UICONTROL 유형별 오류 분석]** 테이블 및 그래프는 다양한 도메인에서 발생할 수 있는 오류와 관련된 데이터를 나타내며, 아래에 특정 지표가 제공됩니다.
 
-이 보고서에 표시된 오류는 격리 프로세스를 트리거합니다. 격리 관리에 대한 자세한 내용은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/failures/delivery-failures.html?lang=ko){target="_blank"}를 참조하세요.
+이 보고서에 표시된 오류는 격리 프로세스를 트리거합니다. 격리 관리에 대한 자세한 내용은 [Campaign v8(클라이언트 콘솔) 설명서](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/failures/delivery-failures.html){target="_blank"}를 참조하세요.
 
 +++유형별 오류 분류에 대해 자세히 알아보십시오 .
 

@@ -10,9 +10,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 001cd7b1e4d95122acbec01234630963ce58bfeb
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1517'
+source-wordcount: '1551'
 ht-degree: 6%
 ---
 # 다국어 게재 구성 {#multilingual-delivery}
@@ -26,6 +26,12 @@ ht-degree: 6%
 >id="acw_multilingual_file_upload"
 >title="언어 변형 가져오기"
 >abstract="이 대화 상자를 사용하여 CSV 파일을 가져와 언어 변형을 추가할 수 있습니다. 파일은 선택한 언어에 대해 사용 가능한 모든 필드를 자동으로 채웁니다. 확인하기 전에 파일을 끌어다 놓거나 컴퓨터에서 파일을 선택할 수 있습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 각 프로필의 기본 언어로 메시지를 보낼 수 있도록 언어 변형을 추가하고, 각 변형에 대한 콘텐츠를 정의하고, 변형을 관리하고, 푸시 알림을 위해 CSV에서 가져오는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 Campaign 웹 UI에서는 게재를 다국어로 설정하여 프로필의 기본 언어를 기반으로 메시지를 보낼 수 있습니다. 환경 설정이 정의되지 않았거나 프로필의 언어와 일치하는 변형이 없으면 기본 언어로 메시지가 전송됩니다.
 

@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '366'
-ht-degree: 43%
+source-wordcount: '407'
+ht-degree: 39%
 ---
 # 이메일 배경 개인화 {#backgrounds}
 
@@ -22,6 +22,12 @@ ht-degree: 43%
 >id="ac_edition_backgroundimage"
 >title="배경 설정"
 >abstract="콘텐츠 배경색 또는 배경 이미지를 개인화할 수 있습니다. 배경 이미지는 모든 이메일 클라이언트에서 지원되지 않습니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 전자 메일 Designer의 배경 스타일 지정 권장 사항을 따르고, 전자 메일 본문과 구조에 대한 색상을 구성하고, 전자 메일의 모양을 개인화할 수 있도록 열 수준에서 배경 이미지 또는 색상을 추가하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 이메일 Designer으로 배경을 설정할 때 Adobe은 다음 사항을 권장합니다.
 

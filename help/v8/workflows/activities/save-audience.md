@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '439'
-ht-degree: 15%
+source-wordcount: '475'
+ht-degree: 14%
 ---
 # 대상자 저장 {#save-audience}
 
@@ -27,6 +27,12 @@ ht-degree: 15%
 >id="acw_orchestration_saveaudience_outbound"
 >title="아웃바운드 전환 생성"
 >abstract="**대상자 저장** 활동 후에 전환을 추가하려면 이 옵션을 사용합니다."
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 워크플로우 모집단을 재사용 가능한 대상으로 유지하고, 만들기 또는 업데이트 설정을 선택하고, 기존 대상의 구독자를 나중에 캠페인에서 사용할 수 있도록 새로 고치는 반복 예제를 따르는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 **대상자 저장** 활동은 **타깃팅** 활동입니다. 이 활동을 사용하면 워크플로우에서 업스트림으로 계산한 모집단에서 기존 대상자를 업데이트하거나 새 대상자를 만들 수 있습니다. 만들어진 대상은 응용 프로그램 대상자 목록에 추가되며 **대상자** 메뉴를 통해 사용할 수 있습니다.
 
